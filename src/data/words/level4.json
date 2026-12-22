@@ -133,5 +133,1445 @@
     "example": "He is meticulous about his work.",
     "exampleKo": "그는 일에 꼼꼼하다.",
     "level": 4
+  },
+  {
+    "id": "l4-016",
+    "word": "abstract",
+    "pos": "형용사",
+    "meaning": "추상적인",
+    "example": "Love is an abstract concept.",
+    "exampleKo": "사랑은 추상적인 개념이다.",
+    "level": 4
+  },
+  {
+    "id": "l4-017",
+    "word": "acquiesce",
+    "pos": "동사",
+    "meaning": "묵묵히 따르다",
+    "example": "He acquiesced to their demands.",
+    "exampleKo": "그는 그들의 요구에 마지못해 따랐다.",
+    "level": 4
+  },
+  {
+    "id": "l4-018",
+    "word": "adamant",
+    "pos": "형용사",
+    "meaning": "단호한",
+    "example": "She was adamant about leaving.",
+    "exampleKo": "그녀는 떠나겠다고 단호했다.",
+    "level": 4
+  },
+  {
+    "id": "l4-019",
+    "word": "aesthetic",
+    "pos": "형용사",
+    "meaning": "미적인",
+    "example": "The garden has great aesthetic appeal.",
+    "exampleKo": "그 정원은 미적 매력이 크다.",
+    "level": 4
+  },
+  {
+    "id": "l4-020",
+    "word": "alleviate",
+    "pos": "동사",
+    "meaning": "완화하다",
+    "example": "Medicine can alleviate the pain.",
+    "exampleKo": "약은 통증을 완화할 수 있다.",
+    "level": 4
+  },
+  {
+    "id": "l4-021",
+    "word": "altruism",
+    "pos": "명사",
+    "meaning": "이타주의",
+    "example": "Altruism makes society stronger.",
+    "exampleKo": "이타주의는 사회를 더 강하게 만든다.",
+    "level": 4
+  },
+  {
+    "id": "l4-022",
+    "word": "ambivalent",
+    "pos": "형용사",
+    "meaning": "양가적인",
+    "example": "She felt ambivalent about moving.",
+    "exampleKo": "그녀는 이사에 대해 마음이 엇갈렸다.",
+    "level": 4
+  },
+  {
+    "id": "l4-023",
+    "word": "anachronism",
+    "pos": "명사",
+    "meaning": "시대착오",
+    "example": "A sword in a modern film is an anachronism.",
+    "exampleKo": "현대 영화 속 칼은 시대착오다.",
+    "level": 4
+  },
+  {
+    "id": "l4-024",
+    "word": "analogy",
+    "pos": "명사",
+    "meaning": "비유",
+    "example": "He explained it with an analogy.",
+    "exampleKo": "그는 비유로 설명했다.",
+    "level": 4
+  },
+  {
+    "id": "l4-025",
+    "word": "anecdote",
+    "pos": "명사",
+    "meaning": "일화",
+    "example": "She told a funny anecdote.",
+    "exampleKo": "그녀는 재미있는 일화를 말했다.",
+    "level": 4
+  },
+  {
+    "id": "l4-026",
+    "word": "antagonist",
+    "pos": "명사",
+    "meaning": "적대자",
+    "example": "The antagonist of the story is a king.",
+    "exampleKo": "이야기의 적대자는 왕이다.",
+    "level": 4
+  },
+  {
+    "id": "l4-027",
+    "word": "apathy",
+    "pos": "명사",
+    "meaning": "무관심",
+    "example": "Voter apathy is a problem.",
+    "exampleKo": "유권자의 무관심이 문제다.",
+    "level": 4
+  },
+  {
+    "id": "l4-028",
+    "word": "arbitrary",
+    "pos": "형용사",
+    "meaning": "임의의",
+    "example": "The choice seemed arbitrary.",
+    "exampleKo": "그 선택은 임의적으로 보였다.",
+    "level": 4
+  },
+  {
+    "id": "l4-029",
+    "word": "articulate",
+    "pos": "형용사",
+    "meaning": "명확히 표현하는",
+    "example": "She is an articulate speaker.",
+    "exampleKo": "그녀는 말을 또렷하게 잘한다.",
+    "level": 4
+  },
+  {
+    "id": "l4-030",
+    "word": "ascetic",
+    "pos": "형용사",
+    "meaning": "금욕적인",
+    "example": "He lived an ascetic life.",
+    "exampleKo": "그는 금욕적인 삶을 살았다.",
+    "level": 4
+  },
+  {
+    "id": "l4-031",
+    "word": "audacious",
+    "pos": "형용사",
+    "meaning": "대담한",
+    "example": "It was an audacious plan.",
+    "exampleKo": "그것은 대담한 계획이었다.",
+    "level": 4
+  },
+  {
+    "id": "l4-032",
+    "word": "austere",
+    "pos": "형용사",
+    "meaning": "엄격한, 소박한",
+    "example": "The room was austere and bare.",
+    "exampleKo": "방은 소박하고 휑했다.",
+    "level": 4
+  },
+  {
+    "id": "l4-033",
+    "word": "autonomy",
+    "pos": "명사",
+    "meaning": "자율성",
+    "example": "The region wants more autonomy.",
+    "exampleKo": "그 지역은 더 큰 자치를 원한다.",
+    "level": 4
+  },
+  {
+    "id": "l4-034",
+    "word": "benign",
+    "pos": "형용사",
+    "meaning": "양성의, 온화한",
+    "example": "The tumor was benign.",
+    "exampleKo": "종양은 양성이었다.",
+    "level": 4
+  },
+  {
+    "id": "l4-035",
+    "word": "bias",
+    "pos": "명사",
+    "meaning": "편견",
+    "example": "The study showed a bias.",
+    "exampleKo": "그 연구는 편향을 보였다.",
+    "level": 4
+  },
+  {
+    "id": "l4-036",
+    "word": "bureaucracy",
+    "pos": "명사",
+    "meaning": "관료제",
+    "example": "Bureaucracy slows everything down.",
+    "exampleKo": "관료제는 모든 것을 늦춘다.",
+    "level": 4
+  },
+  {
+    "id": "l4-037",
+    "word": "candid",
+    "pos": "형용사",
+    "meaning": "솔직한",
+    "example": "He gave a candid answer.",
+    "exampleKo": "그는 솔직하게 답했다.",
+    "level": 4
+  },
+  {
+    "id": "l4-038",
+    "word": "capricious",
+    "pos": "형용사",
+    "meaning": "변덕스러운",
+    "example": "The weather here is capricious.",
+    "exampleKo": "이곳 날씨는 변덕스럽다.",
+    "level": 4
+  },
+  {
+    "id": "l4-039",
+    "word": "censor",
+    "pos": "동사",
+    "meaning": "검열하다",
+    "example": "The state censors the news.",
+    "exampleKo": "국가가 뉴스를 검열한다.",
+    "level": 4
+  },
+  {
+    "id": "l4-040",
+    "word": "chronic",
+    "pos": "형용사",
+    "meaning": "만성의",
+    "example": "He suffers from chronic pain.",
+    "exampleKo": "그는 만성 통증을 앓는다.",
+    "level": 4
+  },
+  {
+    "id": "l4-041",
+    "word": "coherent",
+    "pos": "형용사",
+    "meaning": "일관성 있는",
+    "example": "Her argument was clear and coherent.",
+    "exampleKo": "그녀의 논거는 명확하고 일관됐다.",
+    "level": 4
+  },
+  {
+    "id": "l4-042",
+    "word": "colloquial",
+    "pos": "형용사",
+    "meaning": "구어체의",
+    "example": "It is a colloquial expression.",
+    "exampleKo": "그것은 구어체 표현이다.",
+    "level": 4
+  },
+  {
+    "id": "l4-043",
+    "word": "compassion",
+    "pos": "명사",
+    "meaning": "연민",
+    "example": "She showed compassion for the sick.",
+    "exampleKo": "그녀는 아픈 이들에게 연민을 보였다.",
+    "level": 4
+  },
+  {
+    "id": "l4-044",
+    "word": "complacent",
+    "pos": "형용사",
+    "meaning": "안주하는",
+    "example": "Don't become complacent.",
+    "exampleKo": "안주하지 마라.",
+    "level": 4
+  },
+  {
+    "id": "l4-045",
+    "word": "comprehensive",
+    "pos": "형용사",
+    "meaning": "포괄적인",
+    "example": "It is a comprehensive guide.",
+    "exampleKo": "그것은 포괄적인 안내서다.",
+    "level": 4
+  },
+  {
+    "id": "l4-046",
+    "word": "conformity",
+    "pos": "명사",
+    "meaning": "순응",
+    "example": "Conformity can limit creativity.",
+    "exampleKo": "순응은 창의성을 제한할 수 있다.",
+    "level": 4
+  },
+  {
+    "id": "l4-047",
+    "word": "connotation",
+    "pos": "명사",
+    "meaning": "함축",
+    "example": "The word has a negative connotation.",
+    "exampleKo": "그 단어는 부정적인 함의가 있다.",
+    "level": 4
+  },
+  {
+    "id": "l4-048",
+    "word": "consensus",
+    "pos": "명사",
+    "meaning": "합의",
+    "example": "They reached a consensus.",
+    "exampleKo": "그들은 합의에 이르렀다.",
+    "level": 4
+  },
+  {
+    "id": "l4-049",
+    "word": "contemplate",
+    "pos": "동사",
+    "meaning": "숙고하다",
+    "example": "He sat and contemplated life.",
+    "exampleKo": "그는 앉아서 삶을 곰곰이 생각했다.",
+    "level": 4
+  },
+  {
+    "id": "l4-050",
+    "word": "contradict",
+    "pos": "동사",
+    "meaning": "모순되다",
+    "example": "Her actions contradict her words.",
+    "exampleKo": "그녀의 행동은 말과 모순된다.",
+    "level": 4
+  },
+  {
+    "id": "l4-051",
+    "word": "controversy",
+    "pos": "명사",
+    "meaning": "논란",
+    "example": "The law caused great controversy.",
+    "exampleKo": "그 법은 큰 논란을 일으켰다.",
+    "level": 4
+  },
+  {
+    "id": "l4-052",
+    "word": "conventional",
+    "pos": "형용사",
+    "meaning": "관습적인",
+    "example": "He has a conventional view.",
+    "exampleKo": "그는 전통적인 견해를 가졌다.",
+    "level": 4
+  },
+  {
+    "id": "l4-053",
+    "word": "cynical",
+    "pos": "형용사",
+    "meaning": "냉소적인",
+    "example": "She is cynical about politics.",
+    "exampleKo": "그녀는 정치에 냉소적이다.",
+    "level": 4
+  },
+  {
+    "id": "l4-054",
+    "word": "debilitate",
+    "pos": "동사",
+    "meaning": "쇠약하게 하다",
+    "example": "The disease can debilitate the body.",
+    "exampleKo": "그 병은 몸을 쇠약하게 할 수 있다.",
+    "level": 4
+  },
+  {
+    "id": "l4-055",
+    "word": "deference",
+    "pos": "명사",
+    "meaning": "존중",
+    "example": "He showed deference to elders.",
+    "exampleKo": "그는 어른들에게 공경을 표했다.",
+    "level": 4
+  },
+  {
+    "id": "l4-056",
+    "word": "deliberate",
+    "pos": "형용사",
+    "meaning": "고의적인",
+    "example": "It was a deliberate choice.",
+    "exampleKo": "그것은 의도적인 선택이었다.",
+    "level": 4
+  },
+  {
+    "id": "l4-057",
+    "word": "demeanor",
+    "pos": "명사",
+    "meaning": "태도",
+    "example": "His calm demeanor helped.",
+    "exampleKo": "그의 침착한 태도가 도움이 됐다.",
+    "level": 4
+  },
+  {
+    "id": "l4-058",
+    "word": "dichotomy",
+    "pos": "명사",
+    "meaning": "이분법",
+    "example": "There is a dichotomy between them.",
+    "exampleKo": "둘 사이에는 이분법이 있다.",
+    "level": 4
+  },
+  {
+    "id": "l4-059",
+    "word": "diligent",
+    "pos": "형용사",
+    "meaning": "부지런한",
+    "example": "She is a diligent student.",
+    "exampleKo": "그녀는 근면한 학생이다.",
+    "level": 4
+  },
+  {
+    "id": "l4-060",
+    "word": "discern",
+    "pos": "동사",
+    "meaning": "분별하다",
+    "example": "It is hard to discern the truth.",
+    "exampleKo": "진실을 가려내기는 어렵다.",
+    "level": 4
+  },
+  {
+    "id": "l4-061",
+    "word": "discrepancy",
+    "pos": "명사",
+    "meaning": "불일치",
+    "example": "There is a discrepancy in the data.",
+    "exampleKo": "데이터에 불일치가 있다.",
+    "level": 4
+  },
+  {
+    "id": "l4-062",
+    "word": "disparity",
+    "pos": "명사",
+    "meaning": "격차",
+    "example": "The disparity in income is growing.",
+    "exampleKo": "소득 격차가 커지고 있다.",
+    "level": 4
+  },
+  {
+    "id": "l4-063",
+    "word": "disseminate",
+    "pos": "동사",
+    "meaning": "퍼뜨리다",
+    "example": "They disseminate information online.",
+    "exampleKo": "그들은 온라인으로 정보를 퍼뜨린다.",
+    "level": 4
+  },
+  {
+    "id": "l4-064",
+    "word": "dogmatic",
+    "pos": "형용사",
+    "meaning": "독단적인",
+    "example": "His dogmatic views annoyed us.",
+    "exampleKo": "그의 독단적인 견해가 우리를 짜증나게 했다.",
+    "level": 4
+  },
+  {
+    "id": "l4-065",
+    "word": "dormant",
+    "pos": "형용사",
+    "meaning": "휴면 상태의",
+    "example": "The volcano is dormant.",
+    "exampleKo": "그 화산은 휴화산이다.",
+    "level": 4
+  },
+  {
+    "id": "l4-066",
+    "word": "dubious",
+    "pos": "형용사",
+    "meaning": "의심스러운",
+    "example": "The claim sounds dubious.",
+    "exampleKo": "그 주장은 의심스럽게 들린다.",
+    "level": 4
+  },
+  {
+    "id": "l4-067",
+    "word": "eccentric",
+    "pos": "형용사",
+    "meaning": "괴짜의",
+    "example": "He is an eccentric artist.",
+    "exampleKo": "그는 괴짜 예술가다.",
+    "level": 4
+  },
+  {
+    "id": "l4-068",
+    "word": "egalitarian",
+    "pos": "형용사",
+    "meaning": "평등주의의",
+    "example": "They built an egalitarian society.",
+    "exampleKo": "그들은 평등한 사회를 세웠다.",
+    "level": 4
+  },
+  {
+    "id": "l4-069",
+    "word": "elaborate",
+    "pos": "형용사",
+    "meaning": "정교한",
+    "example": "She wore an elaborate costume.",
+    "exampleKo": "그녀는 정교한 의상을 입었다.",
+    "level": 4
+  },
+  {
+    "id": "l4-070",
+    "word": "elicit",
+    "pos": "동사",
+    "meaning": "끌어내다",
+    "example": "The joke elicited a laugh.",
+    "exampleKo": "그 농담은 웃음을 이끌어냈다.",
+    "level": 4
+  },
+  {
+    "id": "l4-071",
+    "word": "empathy",
+    "pos": "명사",
+    "meaning": "공감",
+    "example": "Good doctors show empathy.",
+    "exampleKo": "좋은 의사는 공감을 보인다.",
+    "level": 4
+  },
+  {
+    "id": "l4-072",
+    "word": "empirical",
+    "pos": "형용사",
+    "meaning": "경험적인",
+    "example": "We need empirical evidence.",
+    "exampleKo": "경험적 증거가 필요하다.",
+    "level": 4
+  },
+  {
+    "id": "l4-073",
+    "word": "enigma",
+    "pos": "명사",
+    "meaning": "수수께끼",
+    "example": "The man remains an enigma.",
+    "exampleKo": "그 남자는 여전히 수수께끼다.",
+    "level": 4
+  },
+  {
+    "id": "l4-074",
+    "word": "epitome",
+    "pos": "명사",
+    "meaning": "전형",
+    "example": "She is the epitome of grace.",
+    "exampleKo": "그녀는 우아함의 전형이다.",
+    "level": 4
+  },
+  {
+    "id": "l4-075",
+    "word": "equitable",
+    "pos": "형용사",
+    "meaning": "공정한",
+    "example": "We seek an equitable solution.",
+    "exampleKo": "우리는 공정한 해결책을 찾는다.",
+    "level": 4
+  },
+  {
+    "id": "l4-076",
+    "word": "erratic",
+    "pos": "형용사",
+    "meaning": "불규칙한",
+    "example": "His behavior was erratic.",
+    "exampleKo": "그의 행동은 일정하지 않았다.",
+    "level": 4
+  },
+  {
+    "id": "l4-077",
+    "word": "esoteric",
+    "pos": "형용사",
+    "meaning": "난해한",
+    "example": "The topic is too esoteric.",
+    "exampleKo": "그 주제는 너무 난해하다.",
+    "level": 4
+  },
+  {
+    "id": "l4-078",
+    "word": "euphemism",
+    "pos": "명사",
+    "meaning": "완곡어법",
+    "example": "\"Passed away\" is a euphemism.",
+    "exampleKo": "\"돌아가셨다\"는 완곡어법이다.",
+    "level": 4
+  },
+  {
+    "id": "l4-079",
+    "word": "exacerbate",
+    "pos": "동사",
+    "meaning": "악화시키다",
+    "example": "Stress can exacerbate the problem.",
+    "exampleKo": "스트레스는 문제를 악화시킬 수 있다.",
+    "level": 4
+  },
+  {
+    "id": "l4-080",
+    "word": "exemplify",
+    "pos": "동사",
+    "meaning": "예증하다",
+    "example": "Her life will exemplify courage.",
+    "exampleKo": "그녀의 삶은 용기를 보여 줄 것이다.",
+    "level": 4
+  },
+  {
+    "id": "l4-081",
+    "word": "facilitate",
+    "pos": "동사",
+    "meaning": "촉진하다",
+    "example": "Tools facilitate learning.",
+    "exampleKo": "도구는 학습을 촉진한다.",
+    "level": 4
+  },
+  {
+    "id": "l4-082",
+    "word": "fallacy",
+    "pos": "명사",
+    "meaning": "오류",
+    "example": "It is a common fallacy.",
+    "exampleKo": "그것은 흔한 오류다.",
+    "level": 4
+  },
+  {
+    "id": "l4-083",
+    "word": "fastidious",
+    "pos": "형용사",
+    "meaning": "까다로운",
+    "example": "He is fastidious about cleanliness.",
+    "exampleKo": "그는 청결에 까다롭다.",
+    "level": 4
+  },
+  {
+    "id": "l4-084",
+    "word": "feasible",
+    "pos": "형용사",
+    "meaning": "실현 가능한",
+    "example": "The plan is feasible.",
+    "exampleKo": "그 계획은 실행 가능하다.",
+    "level": 4
+  },
+  {
+    "id": "l4-085",
+    "word": "fervent",
+    "pos": "형용사",
+    "meaning": "열렬한",
+    "example": "He is a fervent supporter.",
+    "exampleKo": "그는 열렬한 지지자다.",
+    "level": 4
+  },
+  {
+    "id": "l4-086",
+    "word": "frugal",
+    "pos": "형용사",
+    "meaning": "검소한",
+    "example": "She lives a frugal life.",
+    "exampleKo": "그녀는 검소하게 산다.",
+    "level": 4
+  },
+  {
+    "id": "l4-087",
+    "word": "futile",
+    "pos": "형용사",
+    "meaning": "헛된",
+    "example": "All efforts were futile.",
+    "exampleKo": "모든 노력이 헛되었다.",
+    "level": 4
+  },
+  {
+    "id": "l4-088",
+    "word": "gregarious",
+    "pos": "형용사",
+    "meaning": "사교적인",
+    "example": "She is a gregarious person.",
+    "exampleKo": "그녀는 사교적인 사람이다.",
+    "level": 4
+  },
+  {
+    "id": "l4-089",
+    "word": "hierarchy",
+    "pos": "명사",
+    "meaning": "위계",
+    "example": "The company has a strict hierarchy.",
+    "exampleKo": "그 회사는 위계가 엄격하다.",
+    "level": 4
+  },
+  {
+    "id": "l4-090",
+    "word": "hypothesis",
+    "pos": "명사",
+    "meaning": "가설",
+    "example": "The experiment tested the hypothesis.",
+    "exampleKo": "실험은 그 가설을 검증했다.",
+    "level": 4
+  },
+  {
+    "id": "l4-091",
+    "word": "hypocrisy",
+    "pos": "명사",
+    "meaning": "위선",
+    "example": "He was criticized for his hypocrisy.",
+    "exampleKo": "그는 위선으로 비난받았다.",
+    "level": 4
+  },
+  {
+    "id": "l4-092",
+    "word": "idiosyncrasy",
+    "pos": "명사",
+    "meaning": "특이한 점",
+    "example": "Every artist has an idiosyncrasy.",
+    "exampleKo": "모든 예술가에게는 특이한 점이 있다.",
+    "level": 4
+  },
+  {
+    "id": "l4-093",
+    "word": "impartial",
+    "pos": "형용사",
+    "meaning": "공평한",
+    "example": "A judge must be impartial.",
+    "exampleKo": "판사는 공정해야 한다.",
+    "level": 4
+  },
+  {
+    "id": "l4-094",
+    "word": "implicit",
+    "pos": "형용사",
+    "meaning": "암묵적인",
+    "example": "There was an implicit threat.",
+    "exampleKo": "암묵적인 위협이 있었다.",
+    "level": 4
+  },
+  {
+    "id": "l4-095",
+    "word": "incessant",
+    "pos": "형용사",
+    "meaning": "끊임없는",
+    "example": "The incessant noise was annoying.",
+    "exampleKo": "끊임없는 소음이 거슬렸다.",
+    "level": 4
+  },
+  {
+    "id": "l4-096",
+    "word": "indifferent",
+    "pos": "형용사",
+    "meaning": "무관심한",
+    "example": "He seemed indifferent to the news.",
+    "exampleKo": "그는 소식에 무관심해 보였다.",
+    "level": 4
+  },
+  {
+    "id": "l4-097",
+    "word": "indigenous",
+    "pos": "형용사",
+    "meaning": "토착의",
+    "example": "Indigenous people lived here first.",
+    "exampleKo": "토착민이 먼저 이곳에 살았다.",
+    "level": 4
+  },
+  {
+    "id": "l4-098",
+    "word": "inevitable",
+    "pos": "형용사",
+    "meaning": "불가피한",
+    "example": "Change is inevitable.",
+    "exampleKo": "변화는 불가피하다.",
+    "level": 4
+  },
+  {
+    "id": "l4-099",
+    "word": "infer",
+    "pos": "동사",
+    "meaning": "추론하다",
+    "example": "We can infer his meaning.",
+    "exampleKo": "우리는 그의 뜻을 추론할 수 있다.",
+    "level": 4
+  },
+  {
+    "id": "l4-100",
+    "word": "ingenuity",
+    "pos": "명사",
+    "meaning": "독창성",
+    "example": "Her ingenuity solved the problem.",
+    "exampleKo": "그녀의 재치가 문제를 해결했다.",
+    "level": 4
+  },
+  {
+    "id": "l4-101",
+    "word": "inherent",
+    "pos": "형용사",
+    "meaning": "내재된",
+    "example": "Risk is inherent in business.",
+    "exampleKo": "위험은 사업에 내재되어 있다.",
+    "level": 4
+  },
+  {
+    "id": "l4-102",
+    "word": "innate",
+    "pos": "형용사",
+    "meaning": "타고난",
+    "example": "She has an innate sense of rhythm.",
+    "exampleKo": "그녀는 타고난 리듬감이 있다.",
+    "level": 4
+  },
+  {
+    "id": "l4-103",
+    "word": "integrity",
+    "pos": "명사",
+    "meaning": "청렴",
+    "example": "He is a man of integrity.",
+    "exampleKo": "그는 청렴한 사람이다.",
+    "level": 4
+  },
+  {
+    "id": "l4-104",
+    "word": "intricate",
+    "pos": "형용사",
+    "meaning": "복잡한",
+    "example": "The watch has an intricate design.",
+    "exampleKo": "그 시계는 정교한 구조다.",
+    "level": 4
+  },
+  {
+    "id": "l4-105",
+    "word": "introspection",
+    "pos": "명사",
+    "meaning": "내성",
+    "example": "Quiet time encourages introspection.",
+    "exampleKo": "조용한 시간은 자기 성찰을 돕는다.",
+    "level": 4
+  },
+  {
+    "id": "l4-106",
+    "word": "intuition",
+    "pos": "명사",
+    "meaning": "직관",
+    "example": "Trust your intuition.",
+    "exampleKo": "직관을 믿어라.",
+    "level": 4
+  },
+  {
+    "id": "l4-107",
+    "word": "irony",
+    "pos": "명사",
+    "meaning": "아이러니",
+    "example": "The irony was not lost on him.",
+    "exampleKo": "그는 그 아이러니를 알아챘다.",
+    "level": 4
+  },
+  {
+    "id": "l4-108",
+    "word": "jeopardize",
+    "pos": "동사",
+    "meaning": "위태롭게 하다",
+    "example": "Lies can jeopardize trust.",
+    "exampleKo": "거짓말은 신뢰를 위태롭게 한다.",
+    "level": 4
+  },
+  {
+    "id": "l4-109",
+    "word": "juxtapose",
+    "pos": "동사",
+    "meaning": "병치하다",
+    "example": "The artist juxtaposes old and new.",
+    "exampleKo": "그 예술가는 옛것과 새것을 나란히 놓는다.",
+    "level": 4
+  },
+  {
+    "id": "l4-110",
+    "word": "lethargic",
+    "pos": "형용사",
+    "meaning": "무기력한",
+    "example": "I felt lethargic after lunch.",
+    "exampleKo": "점심 후 나른했다.",
+    "level": 4
+  },
+  {
+    "id": "l4-111",
+    "word": "lucid",
+    "pos": "형용사",
+    "meaning": "명쾌한",
+    "example": "She gave a lucid explanation.",
+    "exampleKo": "그녀는 명쾌하게 설명했다.",
+    "level": 4
+  },
+  {
+    "id": "l4-112",
+    "word": "magnanimous",
+    "pos": "형용사",
+    "meaning": "아량 있는",
+    "example": "The winner was magnanimous.",
+    "exampleKo": "승자는 아량이 있었다.",
+    "level": 4
+  },
+  {
+    "id": "l4-113",
+    "word": "malleable",
+    "pos": "형용사",
+    "meaning": "가단성 있는",
+    "example": "Gold is a malleable metal.",
+    "exampleKo": "금은 가단성이 있는 금속이다.",
+    "level": 4
+  },
+  {
+    "id": "l4-114",
+    "word": "mediocre",
+    "pos": "형용사",
+    "meaning": "평범한",
+    "example": "The meal was mediocre.",
+    "exampleKo": "식사는 평범했다.",
+    "level": 4
+  },
+  {
+    "id": "l4-115",
+    "word": "metaphor",
+    "pos": "명사",
+    "meaning": "은유",
+    "example": "Life is a journey is a metaphor.",
+    "exampleKo": "\"인생은 여행\"은 은유다.",
+    "level": 4
+  },
+  {
+    "id": "l4-116",
+    "word": "mitigate",
+    "pos": "동사",
+    "meaning": "완화하다",
+    "example": "Trees mitigate the heat.",
+    "exampleKo": "나무는 더위를 덜어 준다.",
+    "level": 4
+  },
+  {
+    "id": "l4-117",
+    "word": "mundane",
+    "pos": "형용사",
+    "meaning": "평범한",
+    "example": "He escaped his mundane life.",
+    "exampleKo": "그는 평범한 일상에서 벗어났다.",
+    "level": 4
+  },
+  {
+    "id": "l4-118",
+    "word": "nostalgia",
+    "pos": "명사",
+    "meaning": "향수",
+    "example": "The song filled him with nostalgia.",
+    "exampleKo": "그 노래는 그를 향수에 젖게 했다.",
+    "level": 4
+  },
+  {
+    "id": "l4-119",
+    "word": "notorious",
+    "pos": "형용사",
+    "meaning": "악명 높은",
+    "example": "It is a notorious prison.",
+    "exampleKo": "그곳은 악명 높은 감옥이다.",
+    "level": 4
+  },
+  {
+    "id": "l4-120",
+    "word": "oblivious",
+    "pos": "형용사",
+    "meaning": "의식하지 못하는",
+    "example": "He was oblivious to the danger.",
+    "exampleKo": "그는 위험을 의식하지 못했다.",
+    "level": 4
+  },
+  {
+    "id": "l4-121",
+    "word": "ominous",
+    "pos": "형용사",
+    "meaning": "불길한",
+    "example": "Dark clouds looked ominous.",
+    "exampleKo": "먹구름이 불길해 보였다.",
+    "level": 4
+  },
+  {
+    "id": "l4-122",
+    "word": "optimal",
+    "pos": "형용사",
+    "meaning": "최적의",
+    "example": "This is the optimal solution.",
+    "exampleKo": "이것이 최적의 해법이다.",
+    "level": 4
+  },
+  {
+    "id": "l4-123",
+    "word": "orthodox",
+    "pos": "형용사",
+    "meaning": "정통의",
+    "example": "He holds orthodox views.",
+    "exampleKo": "그는 정통적인 견해를 가진다.",
+    "level": 4
+  },
+  {
+    "id": "l4-124",
+    "word": "ostentatious",
+    "pos": "형용사",
+    "meaning": "과시하는",
+    "example": "The ostentatious house impressed no one.",
+    "exampleKo": "그 과시적인 집은 아무에게도 감동을 주지 못했다.",
+    "level": 4
+  },
+  {
+    "id": "l4-125",
+    "word": "paramount",
+    "pos": "형용사",
+    "meaning": "가장 중요한",
+    "example": "Safety is paramount.",
+    "exampleKo": "안전이 가장 중요하다.",
+    "level": 4
+  },
+  {
+    "id": "l4-126",
+    "word": "paradigm",
+    "pos": "명사",
+    "meaning": "패러다임",
+    "example": "It marks a paradigm shift.",
+    "exampleKo": "그것은 패러다임 전환을 의미한다.",
+    "level": 4
+  },
+  {
+    "id": "l4-127",
+    "word": "partisan",
+    "pos": "형용사",
+    "meaning": "당파적인",
+    "example": "The debate became partisan.",
+    "exampleKo": "토론이 당파적으로 변했다.",
+    "level": 4
+  },
+  {
+    "id": "l4-128",
+    "word": "pervasive",
+    "pos": "형용사",
+    "meaning": "만연한",
+    "example": "Social media is pervasive.",
+    "exampleKo": "소셜 미디어는 만연해 있다.",
+    "level": 4
+  },
+  {
+    "id": "l4-129",
+    "word": "phenomenon",
+    "pos": "명사",
+    "meaning": "현상",
+    "example": "Rainbows are a natural phenomenon.",
+    "exampleKo": "무지개는 자연 현상이다.",
+    "level": 4
+  },
+  {
+    "id": "l4-130",
+    "word": "plausible",
+    "pos": "형용사",
+    "meaning": "그럴듯한",
+    "example": "His story sounds plausible.",
+    "exampleKo": "그의 이야기는 그럴듯하다.",
+    "level": 4
+  },
+  {
+    "id": "l4-131",
+    "word": "poignant",
+    "pos": "형용사",
+    "meaning": "가슴 저린",
+    "example": "It was a poignant farewell.",
+    "exampleKo": "가슴 저린 작별이었다.",
+    "level": 4
+  },
+  {
+    "id": "l4-132",
+    "word": "precedent",
+    "pos": "명사",
+    "meaning": "선례",
+    "example": "The case set a precedent.",
+    "exampleKo": "그 사건은 선례가 되었다.",
+    "level": 4
+  },
+  {
+    "id": "l4-133",
+    "word": "precarious",
+    "pos": "형용사",
+    "meaning": "불안정한",
+    "example": "He sat in a precarious position.",
+    "exampleKo": "그는 위태로운 자세로 앉아 있었다.",
+    "level": 4
+  },
+  {
+    "id": "l4-134",
+    "word": "prejudice",
+    "pos": "명사",
+    "meaning": "편견",
+    "example": "Prejudice divides people.",
+    "exampleKo": "편견은 사람들을 갈라놓는다.",
+    "level": 4
+  },
+  {
+    "id": "l4-135",
+    "word": "prevalent",
+    "pos": "형용사",
+    "meaning": "널리 퍼진",
+    "example": "The flu is prevalent in winter.",
+    "exampleKo": "독감은 겨울에 유행한다.",
+    "level": 4
+  },
+  {
+    "id": "l4-136",
+    "word": "procrastinate",
+    "pos": "동사",
+    "meaning": "미루다",
+    "example": "Don't procrastinate on your homework.",
+    "exampleKo": "숙제를 미루지 마라.",
+    "level": 4
+  },
+  {
+    "id": "l4-137",
+    "word": "prodigy",
+    "pos": "명사",
+    "meaning": "신동",
+    "example": "The boy was a piano prodigy.",
+    "exampleKo": "그 소년은 피아노 신동이었다.",
+    "level": 4
+  },
+  {
+    "id": "l4-138",
+    "word": "profound",
+    "pos": "형용사",
+    "meaning": "깊은",
+    "example": "The book had a profound effect.",
+    "exampleKo": "그 책은 깊은 영향을 주었다.",
+    "level": 4
+  },
+  {
+    "id": "l4-139",
+    "word": "prolific",
+    "pos": "형용사",
+    "meaning": "다작하는",
+    "example": "She is a prolific writer.",
+    "exampleKo": "그녀는 다작하는 작가다.",
+    "level": 4
+  },
+  {
+    "id": "l4-140",
+    "word": "propaganda",
+    "pos": "명사",
+    "meaning": "선전",
+    "example": "The film was used as propaganda.",
+    "exampleKo": "그 영화는 선전에 쓰였다.",
+    "level": 4
+  },
+  {
+    "id": "l4-141",
+    "word": "prudent",
+    "pos": "형용사",
+    "meaning": "신중한",
+    "example": "It is prudent to save money.",
+    "exampleKo": "저축하는 것이 현명하다.",
+    "level": 4
+  },
+  {
+    "id": "l4-142",
+    "word": "quintessential",
+    "pos": "형용사",
+    "meaning": "전형적인",
+    "example": "He is the quintessential gentleman.",
+    "exampleKo": "그는 전형적인 신사다.",
+    "level": 4
+  },
+  {
+    "id": "l4-143",
+    "word": "rebuttal",
+    "pos": "명사",
+    "meaning": "반박",
+    "example": "She offered a strong rebuttal.",
+    "exampleKo": "그녀는 강력한 반박을 했다.",
+    "level": 4
+  },
+  {
+    "id": "l4-144",
+    "word": "reciprocal",
+    "pos": "형용사",
+    "meaning": "상호의",
+    "example": "They have a reciprocal agreement.",
+    "exampleKo": "그들은 상호 합의를 맺었다.",
+    "level": 4
+  },
+  {
+    "id": "l4-145",
+    "word": "redundant",
+    "pos": "형용사",
+    "meaning": "불필요한",
+    "example": "The last sentence is redundant.",
+    "exampleKo": "마지막 문장은 불필요하다.",
+    "level": 4
+  },
+  {
+    "id": "l4-146",
+    "word": "reminiscent",
+    "pos": "형용사",
+    "meaning": "연상시키는",
+    "example": "The scene is reminiscent of home.",
+    "exampleKo": "그 장면은 고향을 떠올리게 한다.",
+    "level": 4
+  },
+  {
+    "id": "l4-147",
+    "word": "repercussion",
+    "pos": "명사",
+    "meaning": "영향, 반향",
+    "example": "The decision had serious repercussions.",
+    "exampleKo": "그 결정은 심각한 파장을 낳았다.",
+    "level": 4
+  },
+  {
+    "id": "l4-148",
+    "word": "resilience",
+    "pos": "명사",
+    "meaning": "회복력",
+    "example": "The town showed great resilience.",
+    "exampleKo": "그 마을은 놀라운 회복력을 보였다.",
+    "level": 4
+  },
+  {
+    "id": "l4-149",
+    "word": "reticent",
+    "pos": "형용사",
+    "meaning": "과묵한",
+    "example": "He was reticent about his past.",
+    "exampleKo": "그는 과거에 대해 말을 아꼈다.",
+    "level": 4
+  },
+  {
+    "id": "l4-150",
+    "word": "rhetoric",
+    "pos": "명사",
+    "meaning": "수사법",
+    "example": "His rhetoric inspired the crowd.",
+    "exampleKo": "그의 수사가 군중을 감동시켰다.",
+    "level": 4
+  },
+  {
+    "id": "l4-151",
+    "word": "rigorous",
+    "pos": "형용사",
+    "meaning": "엄격한",
+    "example": "The test was rigorous.",
+    "exampleKo": "그 시험은 엄격했다.",
+    "level": 4
+  },
+  {
+    "id": "l4-152",
+    "word": "sanction",
+    "pos": "명사",
+    "meaning": "제재",
+    "example": "The country faced sanctions.",
+    "exampleKo": "그 나라는 제재를 받았다.",
+    "level": 4
+  },
+  {
+    "id": "l4-153",
+    "word": "scrupulous",
+    "pos": "형용사",
+    "meaning": "양심적인",
+    "example": "He is scrupulous about details.",
+    "exampleKo": "그는 세부 사항에 철저하다.",
+    "level": 4
+  },
+  {
+    "id": "l4-154",
+    "word": "serendipity",
+    "pos": "명사",
+    "meaning": "뜻밖의 행운",
+    "example": "Finding it was pure serendipity.",
+    "exampleKo": "그것을 발견한 것은 순전히 우연한 행운이었다.",
+    "level": 4
+  },
+  {
+    "id": "l4-155",
+    "word": "solitude",
+    "pos": "명사",
+    "meaning": "고독",
+    "example": "He enjoys solitude.",
+    "exampleKo": "그는 혼자 있는 것을 즐긴다.",
+    "level": 4
+  },
+  {
+    "id": "l4-156",
+    "word": "spontaneous",
+    "pos": "형용사",
+    "meaning": "자발적인",
+    "example": "It was a spontaneous decision.",
+    "exampleKo": "즉흥적인 결정이었다.",
+    "level": 4
+  },
+  {
+    "id": "l4-157",
+    "word": "stagnant",
+    "pos": "형용사",
+    "meaning": "침체된",
+    "example": "The economy is stagnant.",
+    "exampleKo": "경제가 침체되어 있다.",
+    "level": 4
+  },
+  {
+    "id": "l4-158",
+    "word": "stoic",
+    "pos": "형용사",
+    "meaning": "금욕적인",
+    "example": "He remained stoic in pain.",
+    "exampleKo": "그는 고통 속에서도 태연했다.",
+    "level": 4
+  },
+  {
+    "id": "l4-159",
+    "word": "subtle",
+    "pos": "형용사",
+    "meaning": "미묘한",
+    "example": "There is a subtle difference.",
+    "exampleKo": "미묘한 차이가 있다.",
+    "level": 4
+  },
+  {
+    "id": "l4-160",
+    "word": "superficial",
+    "pos": "형용사",
+    "meaning": "피상적인",
+    "example": "Their talk was superficial.",
+    "exampleKo": "그들의 대화는 피상적이었다.",
+    "level": 4
+  },
+  {
+    "id": "l4-161",
+    "word": "tangible",
+    "pos": "형용사",
+    "meaning": "실체가 있는",
+    "example": "We want tangible results.",
+    "exampleKo": "우리는 눈에 보이는 성과를 원한다.",
+    "level": 4
+  },
+  {
+    "id": "l4-162",
+    "word": "tenacious",
+    "pos": "형용사",
+    "meaning": "끈질긴",
+    "example": "She is a tenacious fighter.",
+    "exampleKo": "그녀는 끈질긴 투사다.",
+    "level": 4
+  },
+  {
+    "id": "l4-163",
+    "word": "transient",
+    "pos": "형용사",
+    "meaning": "일시적인",
+    "example": "Joy can be transient.",
+    "exampleKo": "기쁨은 일시적일 수 있다.",
+    "level": 4
+  },
+  {
+    "id": "l4-164",
+    "word": "trivial",
+    "pos": "형용사",
+    "meaning": "사소한",
+    "example": "Don't worry about trivial things.",
+    "exampleKo": "사소한 일을 걱정하지 마라.",
+    "level": 4
+  },
+  {
+    "id": "l4-165",
+    "word": "unanimity",
+    "pos": "명사",
+    "meaning": "만장일치",
+    "example": "The board acted with unanimity.",
+    "exampleKo": "이사회는 만장일치로 행동했다.",
+    "level": 4
+  },
+  {
+    "id": "l4-166",
+    "word": "ubiquity",
+    "pos": "명사",
+    "meaning": "편재",
+    "example": "The ubiquity of phones is striking.",
+    "exampleKo": "전화기의 보급은 놀랍다.",
+    "level": 4
+  },
+  {
+    "id": "l4-167",
+    "word": "vague",
+    "pos": "형용사",
+    "meaning": "모호한",
+    "example": "His answer was vague.",
+    "exampleKo": "그의 대답은 모호했다.",
+    "level": 4
+  },
+  {
+    "id": "l4-168",
+    "word": "venerate",
+    "pos": "동사",
+    "meaning": "숭배하다",
+    "example": "They venerate their ancestors.",
+    "exampleKo": "그들은 조상을 숭배한다.",
+    "level": 4
+  },
+  {
+    "id": "l4-169",
+    "word": "verbose",
+    "pos": "형용사",
+    "meaning": "장황한",
+    "example": "The report was verbose.",
+    "exampleKo": "보고서는 장황했다.",
+    "level": 4
+  },
+  {
+    "id": "l4-170",
+    "word": "vindicate",
+    "pos": "동사",
+    "meaning": "무죄를 입증하다",
+    "example": "New evidence vindicated him.",
+    "exampleKo": "새 증거가 그의 결백을 입증했다.",
+    "level": 4
+  },
+  {
+    "id": "l4-171",
+    "word": "volatile",
+    "pos": "형용사",
+    "meaning": "변동이 심한",
+    "example": "The market is volatile.",
+    "exampleKo": "시장 변동이 크다.",
+    "level": 4
+  },
+  {
+    "id": "l4-172",
+    "word": "vulnerable",
+    "pos": "형용사",
+    "meaning": "취약한",
+    "example": "Children are vulnerable.",
+    "exampleKo": "아이들은 취약하다.",
+    "level": 4
+  },
+  {
+    "id": "l4-173",
+    "word": "whimsical",
+    "pos": "형용사",
+    "meaning": "기발한",
+    "example": "It is a whimsical story.",
+    "exampleKo": "그것은 기발한 이야기다.",
+    "level": 4
+  },
+  {
+    "id": "l4-174",
+    "word": "wary",
+    "pos": "형용사",
+    "meaning": "경계하는",
+    "example": "Be wary of strangers.",
+    "exampleKo": "낯선 사람을 경계해라.",
+    "level": 4
+  },
+  {
+    "id": "l4-175",
+    "word": "zealous",
+    "pos": "형용사",
+    "meaning": "열성적인",
+    "example": "He is a zealous fan.",
+    "exampleKo": "그는 열성적인 팬이다.",
+    "level": 4
   }
 ]
