@@ -133,5 +133,2453 @@
     "example": "We had a wonderful time.",
     "exampleKo": "우리는 멋진 시간을 보냈다.",
     "level": 1
+  },
+  {
+    "id": "l1-016",
+    "word": "book",
+    "pos": "명사",
+    "meaning": "책",
+    "example": "This book is very interesting.",
+    "exampleKo": "이 책은 매우 재미있다.",
+    "level": 1
+  },
+  {
+    "id": "l1-017",
+    "word": "water",
+    "pos": "명사",
+    "meaning": "물",
+    "example": "Please drink more water.",
+    "exampleKo": "물을 더 많이 마셔라.",
+    "level": 1
+  },
+  {
+    "id": "l1-018",
+    "word": "friend",
+    "pos": "명사",
+    "meaning": "친구",
+    "example": "She is my best friend.",
+    "exampleKo": "그녀는 내 가장 친한 친구다.",
+    "level": 1
+  },
+  {
+    "id": "l1-019",
+    "word": "school",
+    "pos": "명사",
+    "meaning": "학교",
+    "example": "I walk to school every day.",
+    "exampleKo": "나는 매일 걸어서 학교에 간다.",
+    "level": 1
+  },
+  {
+    "id": "l1-020",
+    "word": "teacher",
+    "pos": "명사",
+    "meaning": "선생님",
+    "example": "Our teacher is very kind.",
+    "exampleKo": "우리 선생님은 매우 친절하다.",
+    "level": 1
+  },
+  {
+    "id": "l1-021",
+    "word": "family",
+    "pos": "명사",
+    "meaning": "가족",
+    "example": "My family lives in Busan.",
+    "exampleKo": "우리 가족은 부산에 산다.",
+    "level": 1
+  },
+  {
+    "id": "l1-022",
+    "word": "house",
+    "pos": "명사",
+    "meaning": "집",
+    "example": "They bought a small house.",
+    "exampleKo": "그들은 작은 집을 샀다.",
+    "level": 1
+  },
+  {
+    "id": "l1-023",
+    "word": "garden",
+    "pos": "명사",
+    "meaning": "정원",
+    "example": "There are roses in the garden.",
+    "exampleKo": "정원에 장미가 있다.",
+    "level": 1
+  },
+  {
+    "id": "l1-024",
+    "word": "kitchen",
+    "pos": "명사",
+    "meaning": "부엌",
+    "example": "Mom is cooking in the kitchen.",
+    "exampleKo": "엄마는 부엌에서 요리하고 계신다.",
+    "level": 1
+  },
+  {
+    "id": "l1-025",
+    "word": "window",
+    "pos": "명사",
+    "meaning": "창문",
+    "example": "Please open the window.",
+    "exampleKo": "창문을 열어 주세요.",
+    "level": 1
+  },
+  {
+    "id": "l1-026",
+    "word": "door",
+    "pos": "명사",
+    "meaning": "문",
+    "example": "Close the door, please.",
+    "exampleKo": "문을 닫아 주세요.",
+    "level": 1
+  },
+  {
+    "id": "l1-027",
+    "word": "table",
+    "pos": "명사",
+    "meaning": "탁자",
+    "example": "Put the cups on the table.",
+    "exampleKo": "컵을 탁자 위에 놓아라.",
+    "level": 1
+  },
+  {
+    "id": "l1-028",
+    "word": "chair",
+    "pos": "명사",
+    "meaning": "의자",
+    "example": "He sat on a wooden chair.",
+    "exampleKo": "그는 나무 의자에 앉았다.",
+    "level": 1
+  },
+  {
+    "id": "l1-029",
+    "word": "bed",
+    "pos": "명사",
+    "meaning": "침대",
+    "example": "I go to bed at ten.",
+    "exampleKo": "나는 10시에 잠자리에 든다.",
+    "level": 1
+  },
+  {
+    "id": "l1-030",
+    "word": "room",
+    "pos": "명사",
+    "meaning": "방",
+    "example": "My room is on the second floor.",
+    "exampleKo": "내 방은 2층에 있다.",
+    "level": 1
+  },
+  {
+    "id": "l1-031",
+    "word": "city",
+    "pos": "명사",
+    "meaning": "도시",
+    "example": "Seoul is a big city.",
+    "exampleKo": "서울은 큰 도시다.",
+    "level": 1
+  },
+  {
+    "id": "l1-032",
+    "word": "country",
+    "pos": "명사",
+    "meaning": "나라",
+    "example": "Korea is a beautiful country.",
+    "exampleKo": "한국은 아름다운 나라다.",
+    "level": 1
+  },
+  {
+    "id": "l1-033",
+    "word": "street",
+    "pos": "명사",
+    "meaning": "거리",
+    "example": "The street is full of people.",
+    "exampleKo": "거리는 사람들로 가득하다.",
+    "level": 1
+  },
+  {
+    "id": "l1-034",
+    "word": "market",
+    "pos": "명사",
+    "meaning": "시장",
+    "example": "We buy fruit at the market.",
+    "exampleKo": "우리는 시장에서 과일을 산다.",
+    "level": 1
+  },
+  {
+    "id": "l1-035",
+    "word": "station",
+    "pos": "명사",
+    "meaning": "역",
+    "example": "The station is near my house.",
+    "exampleKo": "역은 우리 집 근처에 있다.",
+    "level": 1
+  },
+  {
+    "id": "l1-036",
+    "word": "bus",
+    "pos": "명사",
+    "meaning": "버스",
+    "example": "I take the bus to work.",
+    "exampleKo": "나는 버스를 타고 출근한다.",
+    "level": 1
+  },
+  {
+    "id": "l1-037",
+    "word": "train",
+    "pos": "명사",
+    "meaning": "기차",
+    "example": "The train leaves at nine.",
+    "exampleKo": "기차는 9시에 출발한다.",
+    "level": 1
+  },
+  {
+    "id": "l1-038",
+    "word": "airport",
+    "pos": "명사",
+    "meaning": "공항",
+    "example": "We arrived at the airport early.",
+    "exampleKo": "우리는 공항에 일찍 도착했다.",
+    "level": 1
+  },
+  {
+    "id": "l1-039",
+    "word": "hospital",
+    "pos": "명사",
+    "meaning": "병원",
+    "example": "She works at a hospital.",
+    "exampleKo": "그녀는 병원에서 일한다.",
+    "level": 1
+  },
+  {
+    "id": "l1-040",
+    "word": "restaurant",
+    "pos": "명사",
+    "meaning": "식당",
+    "example": "Let's eat at that restaurant.",
+    "exampleKo": "저 식당에서 먹자.",
+    "level": 1
+  },
+  {
+    "id": "l1-041",
+    "word": "breakfast",
+    "pos": "명사",
+    "meaning": "아침 식사",
+    "example": "I had eggs for breakfast.",
+    "exampleKo": "나는 아침으로 계란을 먹었다.",
+    "level": 1
+  },
+  {
+    "id": "l1-042",
+    "word": "lunch",
+    "pos": "명사",
+    "meaning": "점심",
+    "example": "What did you have for lunch?",
+    "exampleKo": "점심으로 뭘 먹었니?",
+    "level": 1
+  },
+  {
+    "id": "l1-043",
+    "word": "dinner",
+    "pos": "명사",
+    "meaning": "저녁 식사",
+    "example": "Dinner is ready.",
+    "exampleKo": "저녁 식사가 준비됐다.",
+    "level": 1
+  },
+  {
+    "id": "l1-044",
+    "word": "bread",
+    "pos": "명사",
+    "meaning": "빵",
+    "example": "He bought fresh bread.",
+    "exampleKo": "그는 신선한 빵을 샀다.",
+    "level": 1
+  },
+  {
+    "id": "l1-045",
+    "word": "milk",
+    "pos": "명사",
+    "meaning": "우유",
+    "example": "I drink milk every morning.",
+    "exampleKo": "나는 매일 아침 우유를 마신다.",
+    "level": 1
+  },
+  {
+    "id": "l1-046",
+    "word": "rice",
+    "pos": "명사",
+    "meaning": "쌀, 밥",
+    "example": "Koreans eat rice every day.",
+    "exampleKo": "한국인은 매일 밥을 먹는다.",
+    "level": 1
+  },
+  {
+    "id": "l1-047",
+    "word": "fish",
+    "pos": "명사",
+    "meaning": "물고기",
+    "example": "We caught a big fish.",
+    "exampleKo": "우리는 큰 물고기를 잡았다.",
+    "level": 1
+  },
+  {
+    "id": "l1-048",
+    "word": "chicken",
+    "pos": "명사",
+    "meaning": "닭고기",
+    "example": "I like fried chicken.",
+    "exampleKo": "나는 프라이드치킨을 좋아한다.",
+    "level": 1
+  },
+  {
+    "id": "l1-049",
+    "word": "vegetable",
+    "pos": "명사",
+    "meaning": "채소",
+    "example": "Eat more vegetables.",
+    "exampleKo": "채소를 더 많이 먹어라.",
+    "level": 1
+  },
+  {
+    "id": "l1-050",
+    "word": "fruit",
+    "pos": "명사",
+    "meaning": "과일",
+    "example": "Fruit is good for your health.",
+    "exampleKo": "과일은 건강에 좋다.",
+    "level": 1
+  },
+  {
+    "id": "l1-051",
+    "word": "sugar",
+    "pos": "명사",
+    "meaning": "설탕",
+    "example": "Do you take sugar in your tea?",
+    "exampleKo": "차에 설탕 넣으세요?",
+    "level": 1
+  },
+  {
+    "id": "l1-052",
+    "word": "salt",
+    "pos": "명사",
+    "meaning": "소금",
+    "example": "Add a little salt.",
+    "exampleKo": "소금을 조금 넣어라.",
+    "level": 1
+  },
+  {
+    "id": "l1-053",
+    "word": "cheese",
+    "pos": "명사",
+    "meaning": "치즈",
+    "example": "She put cheese on the sandwich.",
+    "exampleKo": "그녀는 샌드위치에 치즈를 올렸다.",
+    "level": 1
+  },
+  {
+    "id": "l1-054",
+    "word": "coffee",
+    "pos": "명사",
+    "meaning": "커피",
+    "example": "He drinks coffee every morning.",
+    "exampleKo": "그는 매일 아침 커피를 마신다.",
+    "level": 1
+  },
+  {
+    "id": "l1-055",
+    "word": "animal",
+    "pos": "명사",
+    "meaning": "동물",
+    "example": "The lion is a wild animal.",
+    "exampleKo": "사자는 야생 동물이다.",
+    "level": 1
+  },
+  {
+    "id": "l1-056",
+    "word": "bird",
+    "pos": "명사",
+    "meaning": "새",
+    "example": "A bird is singing in the tree.",
+    "exampleKo": "새 한 마리가 나무에서 노래하고 있다.",
+    "level": 1
+  },
+  {
+    "id": "l1-057",
+    "word": "horse",
+    "pos": "명사",
+    "meaning": "말",
+    "example": "She likes riding a horse.",
+    "exampleKo": "그녀는 말 타기를 좋아한다.",
+    "level": 1
+  },
+  {
+    "id": "l1-058",
+    "word": "rabbit",
+    "pos": "명사",
+    "meaning": "토끼",
+    "example": "The rabbit ate a carrot.",
+    "exampleKo": "토끼가 당근을 먹었다.",
+    "level": 1
+  },
+  {
+    "id": "l1-059",
+    "word": "tree",
+    "pos": "명사",
+    "meaning": "나무",
+    "example": "The tree is very tall.",
+    "exampleKo": "그 나무는 매우 키가 크다.",
+    "level": 1
+  },
+  {
+    "id": "l1-060",
+    "word": "flower",
+    "pos": "명사",
+    "meaning": "꽃",
+    "example": "She gave me a flower.",
+    "exampleKo": "그녀는 나에게 꽃 한 송이를 주었다.",
+    "level": 1
+  },
+  {
+    "id": "l1-061",
+    "word": "mountain",
+    "pos": "명사",
+    "meaning": "산",
+    "example": "We climbed the mountain.",
+    "exampleKo": "우리는 그 산에 올랐다.",
+    "level": 1
+  },
+  {
+    "id": "l1-062",
+    "word": "beach",
+    "pos": "명사",
+    "meaning": "해변",
+    "example": "The children play on the beach.",
+    "exampleKo": "아이들이 해변에서 논다.",
+    "level": 1
+  },
+  {
+    "id": "l1-063",
+    "word": "sky",
+    "pos": "명사",
+    "meaning": "하늘",
+    "example": "The sky is clear tonight.",
+    "exampleKo": "오늘 밤 하늘은 맑다.",
+    "level": 1
+  },
+  {
+    "id": "l1-064",
+    "word": "sun",
+    "pos": "명사",
+    "meaning": "태양",
+    "example": "The sun rises in the east.",
+    "exampleKo": "해는 동쪽에서 뜬다.",
+    "level": 1
+  },
+  {
+    "id": "l1-065",
+    "word": "moon",
+    "pos": "명사",
+    "meaning": "달",
+    "example": "The moon is bright tonight.",
+    "exampleKo": "오늘 밤은 달이 밝다.",
+    "level": 1
+  },
+  {
+    "id": "l1-066",
+    "word": "star",
+    "pos": "명사",
+    "meaning": "별",
+    "example": "I can see many stars.",
+    "exampleKo": "별이 많이 보인다.",
+    "level": 1
+  },
+  {
+    "id": "l1-067",
+    "word": "rain",
+    "pos": "명사",
+    "meaning": "비",
+    "example": "We stayed home because of the rain.",
+    "exampleKo": "우리는 비 때문에 집에 있었다.",
+    "level": 1
+  },
+  {
+    "id": "l1-068",
+    "word": "snow",
+    "pos": "명사",
+    "meaning": "눈",
+    "example": "It snowed, so the snow is deep.",
+    "exampleKo": "눈이 와서 눈이 깊이 쌓였다.",
+    "level": 1
+  },
+  {
+    "id": "l1-069",
+    "word": "wind",
+    "pos": "명사",
+    "meaning": "바람",
+    "example": "The wind is strong today.",
+    "exampleKo": "오늘은 바람이 세다.",
+    "level": 1
+  },
+  {
+    "id": "l1-070",
+    "word": "cloud",
+    "pos": "명사",
+    "meaning": "구름",
+    "example": "There is not a cloud in the sky.",
+    "exampleKo": "하늘에 구름 한 점 없다.",
+    "level": 1
+  },
+  {
+    "id": "l1-071",
+    "word": "winter",
+    "pos": "명사",
+    "meaning": "겨울",
+    "example": "I like skiing in winter.",
+    "exampleKo": "나는 겨울에 스키 타는 것을 좋아한다.",
+    "level": 1
+  },
+  {
+    "id": "l1-072",
+    "word": "summer",
+    "pos": "명사",
+    "meaning": "여름",
+    "example": "It is very hot in summer.",
+    "exampleKo": "여름에는 매우 덥다.",
+    "level": 1
+  },
+  {
+    "id": "l1-073",
+    "word": "spring",
+    "pos": "명사",
+    "meaning": "봄",
+    "example": "Flowers bloom in spring.",
+    "exampleKo": "봄에는 꽃이 핀다.",
+    "level": 1
+  },
+  {
+    "id": "l1-074",
+    "word": "autumn",
+    "pos": "명사",
+    "meaning": "가을",
+    "example": "The leaves turn red in autumn.",
+    "exampleKo": "가을에는 나뭇잎이 붉게 물든다.",
+    "level": 1
+  },
+  {
+    "id": "l1-075",
+    "word": "morning",
+    "pos": "명사",
+    "meaning": "아침",
+    "example": "I jog every morning.",
+    "exampleKo": "나는 매일 아침 조깅한다.",
+    "level": 1
+  },
+  {
+    "id": "l1-076",
+    "word": "evening",
+    "pos": "명사",
+    "meaning": "저녁",
+    "example": "We walk in the evening.",
+    "exampleKo": "우리는 저녁에 산책한다.",
+    "level": 1
+  },
+  {
+    "id": "l1-077",
+    "word": "night",
+    "pos": "명사",
+    "meaning": "밤",
+    "example": "The stars shine at night.",
+    "exampleKo": "밤에는 별이 빛난다.",
+    "level": 1
+  },
+  {
+    "id": "l1-078",
+    "word": "week",
+    "pos": "명사",
+    "meaning": "주",
+    "example": "I study English twice a week.",
+    "exampleKo": "나는 일주일에 두 번 영어를 공부한다.",
+    "level": 1
+  },
+  {
+    "id": "l1-079",
+    "word": "month",
+    "pos": "명사",
+    "meaning": "달, 월",
+    "example": "There are twelve months in a year.",
+    "exampleKo": "일 년은 열두 달이다.",
+    "level": 1
+  },
+  {
+    "id": "l1-080",
+    "word": "birthday",
+    "pos": "명사",
+    "meaning": "생일",
+    "example": "Today is my birthday.",
+    "exampleKo": "오늘은 내 생일이다.",
+    "level": 1
+  },
+  {
+    "id": "l1-081",
+    "word": "holiday",
+    "pos": "명사",
+    "meaning": "휴일",
+    "example": "We go on holiday in August.",
+    "exampleKo": "우리는 8월에 휴가를 간다.",
+    "level": 1
+  },
+  {
+    "id": "l1-082",
+    "word": "party",
+    "pos": "명사",
+    "meaning": "파티",
+    "example": "She had a party at home.",
+    "exampleKo": "그녀는 집에서 파티를 열었다.",
+    "level": 1
+  },
+  {
+    "id": "l1-083",
+    "word": "music",
+    "pos": "명사",
+    "meaning": "음악",
+    "example": "I listen to music on the bus.",
+    "exampleKo": "나는 버스에서 음악을 듣는다.",
+    "level": 1
+  },
+  {
+    "id": "l1-084",
+    "word": "movie",
+    "pos": "명사",
+    "meaning": "영화",
+    "example": "Let's watch a movie tonight.",
+    "exampleKo": "오늘 밤 영화 보자.",
+    "level": 1
+  },
+  {
+    "id": "l1-085",
+    "word": "game",
+    "pos": "명사",
+    "meaning": "게임, 경기",
+    "example": "We played a game after lunch.",
+    "exampleKo": "우리는 점심 후에 게임을 했다.",
+    "level": 1
+  },
+  {
+    "id": "l1-086",
+    "word": "sport",
+    "pos": "명사",
+    "meaning": "스포츠",
+    "example": "Soccer is my favorite sport.",
+    "exampleKo": "축구는 내가 가장 좋아하는 스포츠다.",
+    "level": 1
+  },
+  {
+    "id": "l1-087",
+    "word": "picture",
+    "pos": "명사",
+    "meaning": "그림, 사진",
+    "example": "He drew a nice picture.",
+    "exampleKo": "그는 멋진 그림을 그렸다.",
+    "level": 1
+  },
+  {
+    "id": "l1-088",
+    "word": "letter",
+    "pos": "명사",
+    "meaning": "편지",
+    "example": "I wrote a letter to my aunt.",
+    "exampleKo": "나는 이모에게 편지를 썼다.",
+    "level": 1
+  },
+  {
+    "id": "l1-089",
+    "word": "phone",
+    "pos": "명사",
+    "meaning": "전화기",
+    "example": "My phone is on the desk.",
+    "exampleKo": "내 전화기는 책상 위에 있다.",
+    "level": 1
+  },
+  {
+    "id": "l1-090",
+    "word": "computer",
+    "pos": "명사",
+    "meaning": "컴퓨터",
+    "example": "He uses a computer at work.",
+    "exampleKo": "그는 직장에서 컴퓨터를 쓴다.",
+    "level": 1
+  },
+  {
+    "id": "l1-091",
+    "word": "money",
+    "pos": "명사",
+    "meaning": "돈",
+    "example": "I saved some money.",
+    "exampleKo": "나는 돈을 좀 모았다.",
+    "level": 1
+  },
+  {
+    "id": "l1-092",
+    "word": "price",
+    "pos": "명사",
+    "meaning": "가격",
+    "example": "The price is too high.",
+    "exampleKo": "가격이 너무 높다.",
+    "level": 1
+  },
+  {
+    "id": "l1-093",
+    "word": "shirt",
+    "pos": "명사",
+    "meaning": "셔츠",
+    "example": "He wore a white shirt.",
+    "exampleKo": "그는 흰 셔츠를 입었다.",
+    "level": 1
+  },
+  {
+    "id": "l1-094",
+    "word": "shoes",
+    "pos": "명사",
+    "meaning": "신발",
+    "example": "I need new shoes.",
+    "exampleKo": "나는 새 신발이 필요하다.",
+    "level": 1
+  },
+  {
+    "id": "l1-095",
+    "word": "hat",
+    "pos": "명사",
+    "meaning": "모자",
+    "example": "She wore a red hat.",
+    "exampleKo": "그녀는 빨간 모자를 썼다.",
+    "level": 1
+  },
+  {
+    "id": "l1-096",
+    "word": "bag",
+    "pos": "명사",
+    "meaning": "가방",
+    "example": "My bag is very heavy.",
+    "exampleKo": "내 가방은 매우 무겁다.",
+    "level": 1
+  },
+  {
+    "id": "l1-097",
+    "word": "umbrella",
+    "pos": "명사",
+    "meaning": "우산",
+    "example": "Take an umbrella with you.",
+    "exampleKo": "우산을 가져가라.",
+    "level": 1
+  },
+  {
+    "id": "l1-098",
+    "word": "clock",
+    "pos": "명사",
+    "meaning": "시계",
+    "example": "The clock on the wall is slow.",
+    "exampleKo": "벽시계가 느리다.",
+    "level": 1
+  },
+  {
+    "id": "l1-099",
+    "word": "hand",
+    "pos": "명사",
+    "meaning": "손",
+    "example": "Wash your hands before dinner.",
+    "exampleKo": "저녁 전에 손을 씻어라.",
+    "level": 1
+  },
+  {
+    "id": "l1-100",
+    "word": "head",
+    "pos": "명사",
+    "meaning": "머리",
+    "example": "I have a headache, my head hurts.",
+    "exampleKo": "머리가 아프다.",
+    "level": 1
+  },
+  {
+    "id": "l1-101",
+    "word": "eye",
+    "pos": "명사",
+    "meaning": "눈",
+    "example": "She has big brown eyes, one eye is a bit red.",
+    "exampleKo": "그녀는 큰 갈색 눈을 가졌다. 한쪽 눈이 약간 빨갛다.",
+    "level": 1
+  },
+  {
+    "id": "l1-102",
+    "word": "mouth",
+    "pos": "명사",
+    "meaning": "입",
+    "example": "Open your mouth wide.",
+    "exampleKo": "입을 크게 벌려라.",
+    "level": 1
+  },
+  {
+    "id": "l1-103",
+    "word": "foot",
+    "pos": "명사",
+    "meaning": "발",
+    "example": "My foot hurts.",
+    "exampleKo": "발이 아프다.",
+    "level": 1
+  },
+  {
+    "id": "l1-104",
+    "word": "doctor",
+    "pos": "명사",
+    "meaning": "의사",
+    "example": "You should see a doctor.",
+    "exampleKo": "병원에 가 보는 게 좋겠다.",
+    "level": 1
+  },
+  {
+    "id": "l1-105",
+    "word": "farmer",
+    "pos": "명사",
+    "meaning": "농부",
+    "example": "The farmer grows rice.",
+    "exampleKo": "농부가 쌀을 기른다.",
+    "level": 1
+  },
+  {
+    "id": "l1-106",
+    "word": "student",
+    "pos": "명사",
+    "meaning": "학생",
+    "example": "She is a college student.",
+    "exampleKo": "그녀는 대학생이다.",
+    "level": 1
+  },
+  {
+    "id": "l1-107",
+    "word": "singer",
+    "pos": "명사",
+    "meaning": "가수",
+    "example": "He wants to be a singer.",
+    "exampleKo": "그는 가수가 되고 싶어 한다.",
+    "level": 1
+  },
+  {
+    "id": "l1-108",
+    "word": "neighbor",
+    "pos": "명사",
+    "meaning": "이웃",
+    "example": "Our neighbor is very friendly.",
+    "exampleKo": "우리 이웃은 매우 다정하다.",
+    "level": 1
+  },
+  {
+    "id": "l1-109",
+    "word": "baby",
+    "pos": "명사",
+    "meaning": "아기",
+    "example": "The baby is sleeping.",
+    "exampleKo": "아기가 자고 있다.",
+    "level": 1
+  },
+  {
+    "id": "l1-110",
+    "word": "uncle",
+    "pos": "명사",
+    "meaning": "삼촌",
+    "example": "My uncle lives in Canada.",
+    "exampleKo": "우리 삼촌은 캐나다에 산다.",
+    "level": 1
+  },
+  {
+    "id": "l1-111",
+    "word": "answer",
+    "pos": "동사",
+    "meaning": "대답하다",
+    "example": "Please answer the question.",
+    "exampleKo": "질문에 대답해 주세요.",
+    "level": 1
+  },
+  {
+    "id": "l1-112",
+    "word": "ask",
+    "pos": "동사",
+    "meaning": "묻다",
+    "example": "May I ask you something?",
+    "exampleKo": "뭐 좀 물어봐도 될까요?",
+    "level": 1
+  },
+  {
+    "id": "l1-113",
+    "word": "begin",
+    "pos": "동사",
+    "meaning": "시작하다",
+    "example": "The class will begin soon.",
+    "exampleKo": "수업이 곧 시작될 것이다.",
+    "level": 1
+  },
+  {
+    "id": "l1-114",
+    "word": "build",
+    "pos": "동사",
+    "meaning": "짓다",
+    "example": "They want to build a bridge.",
+    "exampleKo": "그들은 다리를 짓고 싶어 한다.",
+    "level": 1
+  },
+  {
+    "id": "l1-115",
+    "word": "buy",
+    "pos": "동사",
+    "meaning": "사다",
+    "example": "I want to buy a new bike.",
+    "exampleKo": "나는 새 자전거를 사고 싶다.",
+    "level": 1
+  },
+  {
+    "id": "l1-116",
+    "word": "call",
+    "pos": "동사",
+    "meaning": "부르다, 전화하다",
+    "example": "I will call you tonight.",
+    "exampleKo": "오늘 밤에 전화할게.",
+    "level": 1
+  },
+  {
+    "id": "l1-117",
+    "word": "carry",
+    "pos": "동사",
+    "meaning": "나르다",
+    "example": "Can you carry this box?",
+    "exampleKo": "이 상자를 들어줄 수 있니?",
+    "level": 1
+  },
+  {
+    "id": "l1-118",
+    "word": "catch",
+    "pos": "동사",
+    "meaning": "잡다",
+    "example": "He tried to catch the ball.",
+    "exampleKo": "그는 공을 잡으려 했다.",
+    "level": 1
+  },
+  {
+    "id": "l1-119",
+    "word": "change",
+    "pos": "동사",
+    "meaning": "바꾸다",
+    "example": "I want to change my clothes.",
+    "exampleKo": "나는 옷을 갈아입고 싶다.",
+    "level": 1
+  },
+  {
+    "id": "l1-120",
+    "word": "choose",
+    "pos": "동사",
+    "meaning": "고르다",
+    "example": "You can choose one gift.",
+    "exampleKo": "선물 하나를 고를 수 있다.",
+    "level": 1
+  },
+  {
+    "id": "l1-121",
+    "word": "clean",
+    "pos": "동사",
+    "meaning": "청소하다",
+    "example": "I clean my room on Sundays.",
+    "exampleKo": "나는 일요일마다 방을 청소한다.",
+    "level": 1
+  },
+  {
+    "id": "l1-122",
+    "word": "climb",
+    "pos": "동사",
+    "meaning": "오르다",
+    "example": "We will climb the hill.",
+    "exampleKo": "우리는 언덕에 오를 것이다.",
+    "level": 1
+  },
+  {
+    "id": "l1-123",
+    "word": "close",
+    "pos": "동사",
+    "meaning": "닫다",
+    "example": "Please close your books.",
+    "exampleKo": "책을 덮어 주세요.",
+    "level": 1
+  },
+  {
+    "id": "l1-124",
+    "word": "cook",
+    "pos": "동사",
+    "meaning": "요리하다",
+    "example": "My father likes to cook.",
+    "exampleKo": "아버지는 요리하는 것을 좋아하신다.",
+    "level": 1
+  },
+  {
+    "id": "l1-125",
+    "word": "count",
+    "pos": "동사",
+    "meaning": "세다",
+    "example": "Count from one to ten.",
+    "exampleKo": "하나에서 열까지 세어 봐.",
+    "level": 1
+  },
+  {
+    "id": "l1-126",
+    "word": "cry",
+    "pos": "동사",
+    "meaning": "울다",
+    "example": "The baby began to cry.",
+    "exampleKo": "아기가 울기 시작했다.",
+    "level": 1
+  },
+  {
+    "id": "l1-127",
+    "word": "dance",
+    "pos": "동사",
+    "meaning": "춤추다",
+    "example": "They dance at the party.",
+    "exampleKo": "그들은 파티에서 춤을 춘다.",
+    "level": 1
+  },
+  {
+    "id": "l1-128",
+    "word": "decide",
+    "pos": "동사",
+    "meaning": "결정하다",
+    "example": "I can't decide what to eat.",
+    "exampleKo": "무엇을 먹을지 결정할 수 없다.",
+    "level": 1
+  },
+  {
+    "id": "l1-129",
+    "word": "draw",
+    "pos": "동사",
+    "meaning": "그리다",
+    "example": "She likes to draw animals.",
+    "exampleKo": "그녀는 동물 그리기를 좋아한다.",
+    "level": 1
+  },
+  {
+    "id": "l1-130",
+    "word": "drink",
+    "pos": "동사",
+    "meaning": "마시다",
+    "example": "Drink some water.",
+    "exampleKo": "물 좀 마셔.",
+    "level": 1
+  },
+  {
+    "id": "l1-131",
+    "word": "drive",
+    "pos": "동사",
+    "meaning": "운전하다",
+    "example": "My mother drives to work.",
+    "exampleKo": "어머니는 차를 몰고 출근하신다.",
+    "level": 1
+  },
+  {
+    "id": "l1-132",
+    "word": "enjoy",
+    "pos": "동사",
+    "meaning": "즐기다",
+    "example": "I enjoy reading books.",
+    "exampleKo": "나는 책 읽는 것을 즐긴다.",
+    "level": 1
+  },
+  {
+    "id": "l1-133",
+    "word": "enter",
+    "pos": "동사",
+    "meaning": "들어가다",
+    "example": "Do not enter the room.",
+    "exampleKo": "그 방에 들어가지 마세요.",
+    "level": 1
+  },
+  {
+    "id": "l1-134",
+    "word": "explain",
+    "pos": "동사",
+    "meaning": "설명하다",
+    "example": "Can you explain this word?",
+    "exampleKo": "이 단어를 설명해 줄 수 있니?",
+    "level": 1
+  },
+  {
+    "id": "l1-135",
+    "word": "fall",
+    "pos": "동사",
+    "meaning": "떨어지다",
+    "example": "Leaves fall in autumn.",
+    "exampleKo": "가을에는 나뭇잎이 떨어진다.",
+    "level": 1
+  },
+  {
+    "id": "l1-136",
+    "word": "feel",
+    "pos": "동사",
+    "meaning": "느끼다",
+    "example": "I feel tired today.",
+    "exampleKo": "오늘은 피곤하다.",
+    "level": 1
+  },
+  {
+    "id": "l1-137",
+    "word": "find",
+    "pos": "동사",
+    "meaning": "찾다",
+    "example": "I can't find my keys.",
+    "exampleKo": "열쇠를 못 찾겠다.",
+    "level": 1
+  },
+  {
+    "id": "l1-138",
+    "word": "finish",
+    "pos": "동사",
+    "meaning": "끝내다",
+    "example": "Finish your homework first.",
+    "exampleKo": "숙제부터 끝내라.",
+    "level": 1
+  },
+  {
+    "id": "l1-139",
+    "word": "fly",
+    "pos": "동사",
+    "meaning": "날다",
+    "example": "Birds can fly.",
+    "exampleKo": "새는 날 수 있다.",
+    "level": 1
+  },
+  {
+    "id": "l1-140",
+    "word": "follow",
+    "pos": "동사",
+    "meaning": "따라가다",
+    "example": "Follow me, please.",
+    "exampleKo": "저를 따라오세요.",
+    "level": 1
+  },
+  {
+    "id": "l1-141",
+    "word": "forget",
+    "pos": "동사",
+    "meaning": "잊다",
+    "example": "Don't forget your umbrella.",
+    "exampleKo": "우산을 잊지 마라.",
+    "level": 1
+  },
+  {
+    "id": "l1-142",
+    "word": "give",
+    "pos": "동사",
+    "meaning": "주다",
+    "example": "Give me a hand.",
+    "exampleKo": "좀 도와줘.",
+    "level": 1
+  },
+  {
+    "id": "l1-143",
+    "word": "grow",
+    "pos": "동사",
+    "meaning": "자라다",
+    "example": "Plants grow in the sun.",
+    "exampleKo": "식물은 햇빛 속에서 자란다.",
+    "level": 1
+  },
+  {
+    "id": "l1-144",
+    "word": "guess",
+    "pos": "동사",
+    "meaning": "추측하다",
+    "example": "Guess what I have.",
+    "exampleKo": "내가 뭘 가졌는지 맞혀 봐.",
+    "level": 1
+  },
+  {
+    "id": "l1-145",
+    "word": "hate",
+    "pos": "동사",
+    "meaning": "싫어하다",
+    "example": "I hate being late.",
+    "exampleKo": "나는 늦는 것이 싫다.",
+    "level": 1
+  },
+  {
+    "id": "l1-146",
+    "word": "help",
+    "pos": "동사",
+    "meaning": "돕다",
+    "example": "Can you help me?",
+    "exampleKo": "도와줄 수 있니?",
+    "level": 1
+  },
+  {
+    "id": "l1-147",
+    "word": "hide",
+    "pos": "동사",
+    "meaning": "숨다",
+    "example": "The cat hides under the bed.",
+    "exampleKo": "고양이가 침대 밑에 숨어 있다.",
+    "level": 1
+  },
+  {
+    "id": "l1-148",
+    "word": "hope",
+    "pos": "동사",
+    "meaning": "바라다",
+    "example": "I hope it will be sunny.",
+    "exampleKo": "날씨가 맑기를 바란다.",
+    "level": 1
+  },
+  {
+    "id": "l1-149",
+    "word": "hurry",
+    "pos": "동사",
+    "meaning": "서두르다",
+    "example": "Hurry up, or we'll be late.",
+    "exampleKo": "서둘러, 안 그러면 늦어.",
+    "level": 1
+  },
+  {
+    "id": "l1-150",
+    "word": "invite",
+    "pos": "동사",
+    "meaning": "초대하다",
+    "example": "I want to invite you to dinner.",
+    "exampleKo": "너를 저녁에 초대하고 싶어.",
+    "level": 1
+  },
+  {
+    "id": "l1-151",
+    "word": "jump",
+    "pos": "동사",
+    "meaning": "뛰다",
+    "example": "The dog can jump high.",
+    "exampleKo": "그 개는 높이 뛸 수 있다.",
+    "level": 1
+  },
+  {
+    "id": "l1-152",
+    "word": "keep",
+    "pos": "동사",
+    "meaning": "유지하다",
+    "example": "Keep the door closed.",
+    "exampleKo": "문을 닫아 두세요.",
+    "level": 1
+  },
+  {
+    "id": "l1-153",
+    "word": "kick",
+    "pos": "동사",
+    "meaning": "차다",
+    "example": "He kicked the ball.",
+    "exampleKo": "그는 공을 찼다.",
+    "level": 1
+  },
+  {
+    "id": "l1-154",
+    "word": "laugh",
+    "pos": "동사",
+    "meaning": "웃다",
+    "example": "We laugh at his jokes.",
+    "exampleKo": "우리는 그의 농담에 웃는다.",
+    "level": 1
+  },
+  {
+    "id": "l1-155",
+    "word": "learn",
+    "pos": "동사",
+    "meaning": "배우다",
+    "example": "I learn English at school.",
+    "exampleKo": "나는 학교에서 영어를 배운다.",
+    "level": 1
+  },
+  {
+    "id": "l1-156",
+    "word": "leave",
+    "pos": "동사",
+    "meaning": "떠나다",
+    "example": "We leave at noon.",
+    "exampleKo": "우리는 정오에 떠난다.",
+    "level": 1
+  },
+  {
+    "id": "l1-157",
+    "word": "listen",
+    "pos": "동사",
+    "meaning": "듣다",
+    "example": "Listen to the teacher.",
+    "exampleKo": "선생님 말씀을 들어라.",
+    "level": 1
+  },
+  {
+    "id": "l1-158",
+    "word": "live",
+    "pos": "동사",
+    "meaning": "살다",
+    "example": "They live near the sea.",
+    "exampleKo": "그들은 바다 근처에 산다.",
+    "level": 1
+  },
+  {
+    "id": "l1-159",
+    "word": "look",
+    "pos": "동사",
+    "meaning": "보다",
+    "example": "Look at the sky.",
+    "exampleKo": "하늘을 봐.",
+    "level": 1
+  },
+  {
+    "id": "l1-160",
+    "word": "lose",
+    "pos": "동사",
+    "meaning": "잃다",
+    "example": "I don't want to lose my phone.",
+    "exampleKo": "전화기를 잃어버리고 싶지 않다.",
+    "level": 1
+  },
+  {
+    "id": "l1-161",
+    "word": "love",
+    "pos": "동사",
+    "meaning": "사랑하다",
+    "example": "I love my parents.",
+    "exampleKo": "나는 부모님을 사랑한다.",
+    "level": 1
+  },
+  {
+    "id": "l1-162",
+    "word": "make",
+    "pos": "동사",
+    "meaning": "만들다",
+    "example": "She can make a cake.",
+    "exampleKo": "그녀는 케이크를 만들 수 있다.",
+    "level": 1
+  },
+  {
+    "id": "l1-163",
+    "word": "meet",
+    "pos": "동사",
+    "meaning": "만나다",
+    "example": "Let's meet at noon.",
+    "exampleKo": "정오에 만나자.",
+    "level": 1
+  },
+  {
+    "id": "l1-164",
+    "word": "miss",
+    "pos": "동사",
+    "meaning": "그리워하다, 놓치다",
+    "example": "I miss my old friends.",
+    "exampleKo": "옛 친구들이 그립다.",
+    "level": 1
+  },
+  {
+    "id": "l1-165",
+    "word": "move",
+    "pos": "동사",
+    "meaning": "움직이다",
+    "example": "Don't move!",
+    "exampleKo": "움직이지 마!",
+    "level": 1
+  },
+  {
+    "id": "l1-166",
+    "word": "need",
+    "pos": "동사",
+    "meaning": "필요하다",
+    "example": "I need some help.",
+    "exampleKo": "도움이 좀 필요하다.",
+    "level": 1
+  },
+  {
+    "id": "l1-167",
+    "word": "open",
+    "pos": "동사",
+    "meaning": "열다",
+    "example": "Open your books to page ten.",
+    "exampleKo": "책 10쪽을 펴라.",
+    "level": 1
+  },
+  {
+    "id": "l1-168",
+    "word": "paint",
+    "pos": "동사",
+    "meaning": "칠하다",
+    "example": "They paint the wall white.",
+    "exampleKo": "그들은 벽을 하얗게 칠한다.",
+    "level": 1
+  },
+  {
+    "id": "l1-169",
+    "word": "pass",
+    "pos": "동사",
+    "meaning": "건네주다, 통과하다",
+    "example": "Pass me the salt.",
+    "exampleKo": "소금 좀 건네줘.",
+    "level": 1
+  },
+  {
+    "id": "l1-170",
+    "word": "pick",
+    "pos": "동사",
+    "meaning": "고르다, 따다",
+    "example": "She picked a red apple.",
+    "exampleKo": "그녀는 빨간 사과를 땄다.",
+    "level": 1
+  },
+  {
+    "id": "l1-171",
+    "word": "plan",
+    "pos": "동사",
+    "meaning": "계획하다",
+    "example": "We plan to travel in May.",
+    "exampleKo": "우리는 5월에 여행할 계획이다.",
+    "level": 1
+  },
+  {
+    "id": "l1-172",
+    "word": "play",
+    "pos": "동사",
+    "meaning": "놀다, 하다",
+    "example": "Let's play soccer.",
+    "exampleKo": "축구하자.",
+    "level": 1
+  },
+  {
+    "id": "l1-173",
+    "word": "pull",
+    "pos": "동사",
+    "meaning": "당기다",
+    "example": "Pull the door.",
+    "exampleKo": "문을 당겨라.",
+    "level": 1
+  },
+  {
+    "id": "l1-174",
+    "word": "push",
+    "pos": "동사",
+    "meaning": "밀다",
+    "example": "Push the button.",
+    "exampleKo": "버튼을 눌러라.",
+    "level": 1
+  },
+  {
+    "id": "l1-175",
+    "word": "put",
+    "pos": "동사",
+    "meaning": "놓다",
+    "example": "Put the book on the desk.",
+    "exampleKo": "책을 책상 위에 놓아라.",
+    "level": 1
+  },
+  {
+    "id": "l1-176",
+    "word": "read",
+    "pos": "동사",
+    "meaning": "읽다",
+    "example": "I read a book every week.",
+    "exampleKo": "나는 매주 책을 한 권 읽는다.",
+    "level": 1
+  },
+  {
+    "id": "l1-177",
+    "word": "ride",
+    "pos": "동사",
+    "meaning": "타다",
+    "example": "I ride a bike to school.",
+    "exampleKo": "나는 자전거를 타고 학교에 간다.",
+    "level": 1
+  },
+  {
+    "id": "l1-178",
+    "word": "run",
+    "pos": "동사",
+    "meaning": "달리다",
+    "example": "He can run very fast.",
+    "exampleKo": "그는 매우 빨리 달릴 수 있다.",
+    "level": 1
+  },
+  {
+    "id": "l1-179",
+    "word": "say",
+    "pos": "동사",
+    "meaning": "말하다",
+    "example": "What did you say?",
+    "exampleKo": "뭐라고 했니?",
+    "level": 1
+  },
+  {
+    "id": "l1-180",
+    "word": "see",
+    "pos": "동사",
+    "meaning": "보다",
+    "example": "I see a bird on the roof.",
+    "exampleKo": "지붕 위에 새가 보인다.",
+    "level": 1
+  },
+  {
+    "id": "l1-181",
+    "word": "sell",
+    "pos": "동사",
+    "meaning": "팔다",
+    "example": "They sell fresh fruit.",
+    "exampleKo": "그들은 신선한 과일을 판다.",
+    "level": 1
+  },
+  {
+    "id": "l1-182",
+    "word": "send",
+    "pos": "동사",
+    "meaning": "보내다",
+    "example": "I will send you a message.",
+    "exampleKo": "메시지를 보낼게.",
+    "level": 1
+  },
+  {
+    "id": "l1-183",
+    "word": "share",
+    "pos": "동사",
+    "meaning": "나누다",
+    "example": "Let's share the pizza.",
+    "exampleKo": "피자를 나눠 먹자.",
+    "level": 1
+  },
+  {
+    "id": "l1-184",
+    "word": "shout",
+    "pos": "동사",
+    "meaning": "소리치다",
+    "example": "Don't shout in the library.",
+    "exampleKo": "도서관에서 소리 지르지 마라.",
+    "level": 1
+  },
+  {
+    "id": "l1-185",
+    "word": "show",
+    "pos": "동사",
+    "meaning": "보여주다",
+    "example": "Show me your picture.",
+    "exampleKo": "네 그림을 보여줘.",
+    "level": 1
+  },
+  {
+    "id": "l1-186",
+    "word": "sing",
+    "pos": "동사",
+    "meaning": "노래하다",
+    "example": "She sings very well.",
+    "exampleKo": "그녀는 노래를 매우 잘한다.",
+    "level": 1
+  },
+  {
+    "id": "l1-187",
+    "word": "sit",
+    "pos": "동사",
+    "meaning": "앉다",
+    "example": "Please sit down.",
+    "exampleKo": "앉으세요.",
+    "level": 1
+  },
+  {
+    "id": "l1-188",
+    "word": "sleep",
+    "pos": "동사",
+    "meaning": "자다",
+    "example": "I sleep eight hours a day.",
+    "exampleKo": "나는 하루에 8시간 잔다.",
+    "level": 1
+  },
+  {
+    "id": "l1-189",
+    "word": "smile",
+    "pos": "동사",
+    "meaning": "미소 짓다",
+    "example": "She smiled at me.",
+    "exampleKo": "그녀가 나에게 미소 지었다.",
+    "level": 1
+  },
+  {
+    "id": "l1-190",
+    "word": "speak",
+    "pos": "동사",
+    "meaning": "말하다",
+    "example": "Can you speak English?",
+    "exampleKo": "영어를 할 줄 아니?",
+    "level": 1
+  },
+  {
+    "id": "l1-191",
+    "word": "spend",
+    "pos": "동사",
+    "meaning": "쓰다, 보내다",
+    "example": "I spend an hour on homework.",
+    "exampleKo": "나는 숙제에 한 시간을 쓴다.",
+    "level": 1
+  },
+  {
+    "id": "l1-192",
+    "word": "stand",
+    "pos": "동사",
+    "meaning": "서다",
+    "example": "Please stand up.",
+    "exampleKo": "일어서 주세요.",
+    "level": 1
+  },
+  {
+    "id": "l1-193",
+    "word": "start",
+    "pos": "동사",
+    "meaning": "시작하다",
+    "example": "The game will start at two.",
+    "exampleKo": "경기는 2시에 시작한다.",
+    "level": 1
+  },
+  {
+    "id": "l1-194",
+    "word": "stay",
+    "pos": "동사",
+    "meaning": "머무르다",
+    "example": "Stay here for a minute.",
+    "exampleKo": "잠깐 여기 있어.",
+    "level": 1
+  },
+  {
+    "id": "l1-195",
+    "word": "stop",
+    "pos": "동사",
+    "meaning": "멈추다",
+    "example": "Stop the car.",
+    "exampleKo": "차를 세워라.",
+    "level": 1
+  },
+  {
+    "id": "l1-196",
+    "word": "study",
+    "pos": "동사",
+    "meaning": "공부하다",
+    "example": "I study English every day.",
+    "exampleKo": "나는 매일 영어를 공부한다.",
+    "level": 1
+  },
+  {
+    "id": "l1-197",
+    "word": "swim",
+    "pos": "동사",
+    "meaning": "수영하다",
+    "example": "We swim in the sea.",
+    "exampleKo": "우리는 바다에서 수영한다.",
+    "level": 1
+  },
+  {
+    "id": "l1-198",
+    "word": "take",
+    "pos": "동사",
+    "meaning": "가져가다",
+    "example": "Take an umbrella.",
+    "exampleKo": "우산을 가져가라.",
+    "level": 1
+  },
+  {
+    "id": "l1-199",
+    "word": "talk",
+    "pos": "동사",
+    "meaning": "이야기하다",
+    "example": "We talked for an hour.",
+    "exampleKo": "우리는 한 시간 동안 이야기했다.",
+    "level": 1
+  },
+  {
+    "id": "l1-200",
+    "word": "teach",
+    "pos": "동사",
+    "meaning": "가르치다",
+    "example": "She teaches math.",
+    "exampleKo": "그녀는 수학을 가르친다.",
+    "level": 1
+  },
+  {
+    "id": "l1-201",
+    "word": "tell",
+    "pos": "동사",
+    "meaning": "말해주다",
+    "example": "Tell me the truth.",
+    "exampleKo": "사실을 말해 줘.",
+    "level": 1
+  },
+  {
+    "id": "l1-202",
+    "word": "think",
+    "pos": "동사",
+    "meaning": "생각하다",
+    "example": "I think you are right.",
+    "exampleKo": "네가 옳다고 생각해.",
+    "level": 1
+  },
+  {
+    "id": "l1-203",
+    "word": "throw",
+    "pos": "동사",
+    "meaning": "던지다",
+    "example": "Throw the ball to me.",
+    "exampleKo": "나에게 공을 던져.",
+    "level": 1
+  },
+  {
+    "id": "l1-204",
+    "word": "touch",
+    "pos": "동사",
+    "meaning": "만지다",
+    "example": "Don't touch the hot pan.",
+    "exampleKo": "뜨거운 팬을 만지지 마.",
+    "level": 1
+  },
+  {
+    "id": "l1-205",
+    "word": "travel",
+    "pos": "동사",
+    "meaning": "여행하다",
+    "example": "I love to travel.",
+    "exampleKo": "나는 여행을 좋아한다.",
+    "level": 1
+  },
+  {
+    "id": "l1-206",
+    "word": "try",
+    "pos": "동사",
+    "meaning": "시도하다",
+    "example": "Try this soup.",
+    "exampleKo": "이 수프를 먹어 봐.",
+    "level": 1
+  },
+  {
+    "id": "l1-207",
+    "word": "turn",
+    "pos": "동사",
+    "meaning": "돌다",
+    "example": "Turn left at the corner.",
+    "exampleKo": "모퉁이에서 좌회전하세요.",
+    "level": 1
+  },
+  {
+    "id": "l1-208",
+    "word": "use",
+    "pos": "동사",
+    "meaning": "사용하다",
+    "example": "May I use your pen?",
+    "exampleKo": "펜 좀 써도 될까요?",
+    "level": 1
+  },
+  {
+    "id": "l1-209",
+    "word": "wait",
+    "pos": "동사",
+    "meaning": "기다리다",
+    "example": "Wait for me here.",
+    "exampleKo": "여기서 나를 기다려.",
+    "level": 1
+  },
+  {
+    "id": "l1-210",
+    "word": "wake",
+    "pos": "동사",
+    "meaning": "깨다",
+    "example": "I wake up at seven.",
+    "exampleKo": "나는 7시에 일어난다.",
+    "level": 1
+  },
+  {
+    "id": "l1-211",
+    "word": "walk",
+    "pos": "동사",
+    "meaning": "걷다",
+    "example": "I walk to school.",
+    "exampleKo": "나는 걸어서 학교에 간다.",
+    "level": 1
+  },
+  {
+    "id": "l1-212",
+    "word": "want",
+    "pos": "동사",
+    "meaning": "원하다",
+    "example": "I want some water.",
+    "exampleKo": "물을 좀 원한다.",
+    "level": 1
+  },
+  {
+    "id": "l1-213",
+    "word": "wash",
+    "pos": "동사",
+    "meaning": "씻다",
+    "example": "Wash your face.",
+    "exampleKo": "세수해라.",
+    "level": 1
+  },
+  {
+    "id": "l1-214",
+    "word": "watch",
+    "pos": "동사",
+    "meaning": "지켜보다",
+    "example": "I watch TV after dinner.",
+    "exampleKo": "나는 저녁 후에 TV를 본다.",
+    "level": 1
+  },
+  {
+    "id": "l1-215",
+    "word": "wear",
+    "pos": "동사",
+    "meaning": "입다",
+    "example": "She wears a blue coat.",
+    "exampleKo": "그녀는 파란 코트를 입는다.",
+    "level": 1
+  },
+  {
+    "id": "l1-216",
+    "word": "win",
+    "pos": "동사",
+    "meaning": "이기다",
+    "example": "Our team will win.",
+    "exampleKo": "우리 팀이 이길 것이다.",
+    "level": 1
+  },
+  {
+    "id": "l1-217",
+    "word": "work",
+    "pos": "동사",
+    "meaning": "일하다",
+    "example": "My father works at a bank.",
+    "exampleKo": "아버지는 은행에서 일하신다.",
+    "level": 1
+  },
+  {
+    "id": "l1-218",
+    "word": "write",
+    "pos": "동사",
+    "meaning": "쓰다",
+    "example": "Write your name here.",
+    "exampleKo": "여기에 이름을 쓰세요.",
+    "level": 1
+  },
+  {
+    "id": "l1-219",
+    "word": "angry",
+    "pos": "형용사",
+    "meaning": "화난",
+    "example": "He is angry with me.",
+    "exampleKo": "그는 나에게 화가 나 있다.",
+    "level": 1
+  },
+  {
+    "id": "l1-220",
+    "word": "bad",
+    "pos": "형용사",
+    "meaning": "나쁜",
+    "example": "That is a bad idea.",
+    "exampleKo": "그건 나쁜 생각이다.",
+    "level": 1
+  },
+  {
+    "id": "l1-221",
+    "word": "beautiful",
+    "pos": "형용사",
+    "meaning": "아름다운",
+    "example": "What a beautiful day!",
+    "exampleKo": "정말 아름다운 날이야!",
+    "level": 1
+  },
+  {
+    "id": "l1-222",
+    "word": "big",
+    "pos": "형용사",
+    "meaning": "큰",
+    "example": "They live in a big house.",
+    "exampleKo": "그들은 큰 집에 산다.",
+    "level": 1
+  },
+  {
+    "id": "l1-223",
+    "word": "busy",
+    "pos": "형용사",
+    "meaning": "바쁜",
+    "example": "I am busy today.",
+    "exampleKo": "나는 오늘 바쁘다.",
+    "level": 1
+  },
+  {
+    "id": "l1-224",
+    "word": "careful",
+    "pos": "형용사",
+    "meaning": "조심하는",
+    "example": "Be careful on the stairs.",
+    "exampleKo": "계단에서 조심해라.",
+    "level": 1
+  },
+  {
+    "id": "l1-225",
+    "word": "cheap",
+    "pos": "형용사",
+    "meaning": "싼",
+    "example": "This bag is cheap.",
+    "exampleKo": "이 가방은 싸다.",
+    "level": 1
+  },
+  {
+    "id": "l1-226",
+    "word": "clever",
+    "pos": "형용사",
+    "meaning": "영리한",
+    "example": "He is a clever boy.",
+    "exampleKo": "그는 영리한 소년이다.",
+    "level": 1
+  },
+  {
+    "id": "l1-227",
+    "word": "cold",
+    "pos": "형용사",
+    "meaning": "추운",
+    "example": "It is cold outside.",
+    "exampleKo": "밖은 춥다.",
+    "level": 1
+  },
+  {
+    "id": "l1-228",
+    "word": "cool",
+    "pos": "형용사",
+    "meaning": "시원한",
+    "example": "The water is cool.",
+    "exampleKo": "물이 시원하다.",
+    "level": 1
+  },
+  {
+    "id": "l1-229",
+    "word": "dark",
+    "pos": "형용사",
+    "meaning": "어두운",
+    "example": "It gets dark early in winter.",
+    "exampleKo": "겨울에는 일찍 어두워진다.",
+    "level": 1
+  },
+  {
+    "id": "l1-230",
+    "word": "dirty",
+    "pos": "형용사",
+    "meaning": "더러운",
+    "example": "Your shoes are dirty.",
+    "exampleKo": "네 신발이 더럽다.",
+    "level": 1
+  },
+  {
+    "id": "l1-231",
+    "word": "easy",
+    "pos": "형용사",
+    "meaning": "쉬운",
+    "example": "The test was easy.",
+    "exampleKo": "시험이 쉬웠다.",
+    "level": 1
+  },
+  {
+    "id": "l1-232",
+    "word": "empty",
+    "pos": "형용사",
+    "meaning": "빈",
+    "example": "The box is empty.",
+    "exampleKo": "상자가 비어 있다.",
+    "level": 1
+  },
+  {
+    "id": "l1-233",
+    "word": "famous",
+    "pos": "형용사",
+    "meaning": "유명한",
+    "example": "She is a famous singer.",
+    "exampleKo": "그녀는 유명한 가수다.",
+    "level": 1
+  },
+  {
+    "id": "l1-234",
+    "word": "fast",
+    "pos": "형용사",
+    "meaning": "빠른",
+    "example": "He is a fast runner.",
+    "exampleKo": "그는 빠른 주자다.",
+    "level": 1
+  },
+  {
+    "id": "l1-235",
+    "word": "fat",
+    "pos": "형용사",
+    "meaning": "뚱뚱한",
+    "example": "The cat is fat.",
+    "exampleKo": "그 고양이는 뚱뚱하다.",
+    "level": 1
+  },
+  {
+    "id": "l1-236",
+    "word": "free",
+    "pos": "형용사",
+    "meaning": "무료의, 자유로운",
+    "example": "The ticket is free.",
+    "exampleKo": "표는 무료다.",
+    "level": 1
+  },
+  {
+    "id": "l1-237",
+    "word": "fresh",
+    "pos": "형용사",
+    "meaning": "신선한",
+    "example": "The fish is fresh.",
+    "exampleKo": "생선이 신선하다.",
+    "level": 1
+  },
+  {
+    "id": "l1-238",
+    "word": "full",
+    "pos": "형용사",
+    "meaning": "가득 찬",
+    "example": "The bus was full.",
+    "exampleKo": "버스가 가득 찼다.",
+    "level": 1
+  },
+  {
+    "id": "l1-239",
+    "word": "funny",
+    "pos": "형용사",
+    "meaning": "웃긴",
+    "example": "That movie was funny.",
+    "exampleKo": "그 영화는 웃겼다.",
+    "level": 1
+  },
+  {
+    "id": "l1-240",
+    "word": "glad",
+    "pos": "형용사",
+    "meaning": "기쁜",
+    "example": "I am glad to see you.",
+    "exampleKo": "만나서 기쁘다.",
+    "level": 1
+  },
+  {
+    "id": "l1-241",
+    "word": "good",
+    "pos": "형용사",
+    "meaning": "좋은",
+    "example": "This is a good book.",
+    "exampleKo": "이것은 좋은 책이다.",
+    "level": 1
+  },
+  {
+    "id": "l1-242",
+    "word": "great",
+    "pos": "형용사",
+    "meaning": "굉장한",
+    "example": "That is a great idea.",
+    "exampleKo": "그거 굉장한 생각이야.",
+    "level": 1
+  },
+  {
+    "id": "l1-243",
+    "word": "hard",
+    "pos": "형용사",
+    "meaning": "딱딱한, 어려운",
+    "example": "The bed is too hard.",
+    "exampleKo": "침대가 너무 딱딱하다.",
+    "level": 1
+  },
+  {
+    "id": "l1-244",
+    "word": "heavy",
+    "pos": "형용사",
+    "meaning": "무거운",
+    "example": "The box is heavy.",
+    "exampleKo": "상자가 무겁다.",
+    "level": 1
+  },
+  {
+    "id": "l1-245",
+    "word": "high",
+    "pos": "형용사",
+    "meaning": "높은",
+    "example": "The wall is very high.",
+    "exampleKo": "벽이 매우 높다.",
+    "level": 1
+  },
+  {
+    "id": "l1-246",
+    "word": "hot",
+    "pos": "형용사",
+    "meaning": "뜨거운",
+    "example": "The soup is hot.",
+    "exampleKo": "수프가 뜨겁다.",
+    "level": 1
+  },
+  {
+    "id": "l1-247",
+    "word": "hungry",
+    "pos": "형용사",
+    "meaning": "배고픈",
+    "example": "I am very hungry.",
+    "exampleKo": "나는 매우 배고프다.",
+    "level": 1
+  },
+  {
+    "id": "l1-248",
+    "word": "kind",
+    "pos": "형용사",
+    "meaning": "친절한",
+    "example": "She is kind to everyone.",
+    "exampleKo": "그녀는 모두에게 친절하다.",
+    "level": 1
+  },
+  {
+    "id": "l1-249",
+    "word": "large",
+    "pos": "형용사",
+    "meaning": "큰",
+    "example": "He has a large dog.",
+    "exampleKo": "그는 큰 개를 키운다.",
+    "level": 1
+  },
+  {
+    "id": "l1-250",
+    "word": "late",
+    "pos": "형용사",
+    "meaning": "늦은",
+    "example": "I was late for school.",
+    "exampleKo": "나는 학교에 지각했다.",
+    "level": 1
+  },
+  {
+    "id": "l1-251",
+    "word": "lazy",
+    "pos": "형용사",
+    "meaning": "게으른",
+    "example": "He is a lazy boy.",
+    "exampleKo": "그는 게으른 소년이다.",
+    "level": 1
+  },
+  {
+    "id": "l1-252",
+    "word": "light",
+    "pos": "형용사",
+    "meaning": "가벼운",
+    "example": "The bag is light.",
+    "exampleKo": "가방이 가볍다.",
+    "level": 1
+  },
+  {
+    "id": "l1-253",
+    "word": "little",
+    "pos": "형용사",
+    "meaning": "작은",
+    "example": "She has a little dog.",
+    "exampleKo": "그녀는 작은 개를 키운다.",
+    "level": 1
+  },
+  {
+    "id": "l1-254",
+    "word": "long",
+    "pos": "형용사",
+    "meaning": "긴",
+    "example": "She has long hair.",
+    "exampleKo": "그녀는 머리가 길다.",
+    "level": 1
+  },
+  {
+    "id": "l1-255",
+    "word": "loud",
+    "pos": "형용사",
+    "meaning": "시끄러운",
+    "example": "The music is too loud.",
+    "exampleKo": "음악이 너무 시끄럽다.",
+    "level": 1
+  },
+  {
+    "id": "l1-256",
+    "word": "new",
+    "pos": "형용사",
+    "meaning": "새로운",
+    "example": "I have a new bike.",
+    "exampleKo": "나는 새 자전거가 있다.",
+    "level": 1
+  },
+  {
+    "id": "l1-257",
+    "word": "nice",
+    "pos": "형용사",
+    "meaning": "좋은",
+    "example": "She is a nice person.",
+    "exampleKo": "그녀는 좋은 사람이다.",
+    "level": 1
+  },
+  {
+    "id": "l1-258",
+    "word": "old",
+    "pos": "형용사",
+    "meaning": "오래된, 늙은",
+    "example": "My grandfather is old.",
+    "exampleKo": "할아버지는 연세가 많으시다.",
+    "level": 1
+  },
+  {
+    "id": "l1-259",
+    "word": "poor",
+    "pos": "형용사",
+    "meaning": "가난한",
+    "example": "They were very poor.",
+    "exampleKo": "그들은 매우 가난했다.",
+    "level": 1
+  },
+  {
+    "id": "l1-260",
+    "word": "quiet",
+    "pos": "형용사",
+    "meaning": "조용한",
+    "example": "The room is quiet.",
+    "exampleKo": "방이 조용하다.",
+    "level": 1
+  },
+  {
+    "id": "l1-261",
+    "word": "rich",
+    "pos": "형용사",
+    "meaning": "부유한",
+    "example": "He is a rich man.",
+    "exampleKo": "그는 부자다.",
+    "level": 1
+  },
+  {
+    "id": "l1-262",
+    "word": "sad",
+    "pos": "형용사",
+    "meaning": "슬픈",
+    "example": "She looks sad today.",
+    "exampleKo": "그녀는 오늘 슬퍼 보인다.",
+    "level": 1
+  },
+  {
+    "id": "l1-263",
+    "word": "safe",
+    "pos": "형용사",
+    "meaning": "안전한",
+    "example": "This place is safe.",
+    "exampleKo": "이곳은 안전하다.",
+    "level": 1
+  },
+  {
+    "id": "l1-264",
+    "word": "short",
+    "pos": "형용사",
+    "meaning": "짧은",
+    "example": "He has short hair.",
+    "exampleKo": "그는 머리가 짧다.",
+    "level": 1
+  },
+  {
+    "id": "l1-265",
+    "word": "sick",
+    "pos": "형용사",
+    "meaning": "아픈",
+    "example": "I feel sick today.",
+    "exampleKo": "오늘 몸이 아프다.",
+    "level": 1
+  },
+  {
+    "id": "l1-266",
+    "word": "slow",
+    "pos": "형용사",
+    "meaning": "느린",
+    "example": "The bus is slow.",
+    "exampleKo": "버스가 느리다.",
+    "level": 1
+  },
+  {
+    "id": "l1-267",
+    "word": "small",
+    "pos": "형용사",
+    "meaning": "작은",
+    "example": "It is a small town.",
+    "exampleKo": "그곳은 작은 마을이다.",
+    "level": 1
+  },
+  {
+    "id": "l1-268",
+    "word": "soft",
+    "pos": "형용사",
+    "meaning": "부드러운",
+    "example": "The bed is soft.",
+    "exampleKo": "침대가 부드럽다.",
+    "level": 1
+  },
+  {
+    "id": "l1-269",
+    "word": "strong",
+    "pos": "형용사",
+    "meaning": "강한",
+    "example": "He is a strong man.",
+    "exampleKo": "그는 힘센 남자다.",
+    "level": 1
+  },
+  {
+    "id": "l1-270",
+    "word": "sweet",
+    "pos": "형용사",
+    "meaning": "달콤한",
+    "example": "This cake is sweet.",
+    "exampleKo": "이 케이크는 달다.",
+    "level": 1
+  },
+  {
+    "id": "l1-271",
+    "word": "tall",
+    "pos": "형용사",
+    "meaning": "키가 큰",
+    "example": "My brother is tall.",
+    "exampleKo": "내 형은 키가 크다.",
+    "level": 1
+  },
+  {
+    "id": "l1-272",
+    "word": "thin",
+    "pos": "형용사",
+    "meaning": "얇은, 마른",
+    "example": "She is tall and thin.",
+    "exampleKo": "그녀는 키가 크고 말랐다.",
+    "level": 1
+  },
+  {
+    "id": "l1-273",
+    "word": "tired",
+    "pos": "형용사",
+    "meaning": "피곤한",
+    "example": "I am tired.",
+    "exampleKo": "나는 피곤하다.",
+    "level": 1
+  },
+  {
+    "id": "l1-274",
+    "word": "ugly",
+    "pos": "형용사",
+    "meaning": "못생긴",
+    "example": "The monster was ugly.",
+    "exampleKo": "그 괴물은 못생겼다.",
+    "level": 1
+  },
+  {
+    "id": "l1-275",
+    "word": "warm",
+    "pos": "형용사",
+    "meaning": "따뜻한",
+    "example": "It is warm today.",
+    "exampleKo": "오늘은 따뜻하다.",
+    "level": 1
+  },
+  {
+    "id": "l1-276",
+    "word": "weak",
+    "pos": "형용사",
+    "meaning": "약한",
+    "example": "He felt weak after the flu.",
+    "exampleKo": "그는 독감 후 힘이 없었다.",
+    "level": 1
+  },
+  {
+    "id": "l1-277",
+    "word": "wet",
+    "pos": "형용사",
+    "meaning": "젖은",
+    "example": "My shoes are wet.",
+    "exampleKo": "내 신발이 젖었다.",
+    "level": 1
+  },
+  {
+    "id": "l1-278",
+    "word": "wrong",
+    "pos": "형용사",
+    "meaning": "틀린",
+    "example": "This answer is wrong.",
+    "exampleKo": "이 답은 틀렸다.",
+    "level": 1
+  },
+  {
+    "id": "l1-279",
+    "word": "young",
+    "pos": "형용사",
+    "meaning": "어린",
+    "example": "She is young.",
+    "exampleKo": "그녀는 어리다.",
+    "level": 1
+  },
+  {
+    "id": "l1-280",
+    "word": "always",
+    "pos": "부사",
+    "meaning": "항상",
+    "example": "He is always late.",
+    "exampleKo": "그는 항상 늦는다.",
+    "level": 1
+  },
+  {
+    "id": "l1-281",
+    "word": "never",
+    "pos": "부사",
+    "meaning": "결코 ~않다",
+    "example": "I never eat snails.",
+    "exampleKo": "나는 달팽이를 절대 먹지 않는다.",
+    "level": 1
+  },
+  {
+    "id": "l1-282",
+    "word": "often",
+    "pos": "부사",
+    "meaning": "자주",
+    "example": "We often go hiking.",
+    "exampleKo": "우리는 자주 하이킹을 간다.",
+    "level": 1
+  },
+  {
+    "id": "l1-283",
+    "word": "sometimes",
+    "pos": "부사",
+    "meaning": "가끔",
+    "example": "Sometimes I walk to work.",
+    "exampleKo": "가끔 나는 걸어서 출근한다.",
+    "level": 1
+  },
+  {
+    "id": "l1-284",
+    "word": "again",
+    "pos": "부사",
+    "meaning": "다시",
+    "example": "Please say it again.",
+    "exampleKo": "다시 말해 주세요.",
+    "level": 1
+  },
+  {
+    "id": "l1-285",
+    "word": "already",
+    "pos": "부사",
+    "meaning": "이미",
+    "example": "I have already eaten.",
+    "exampleKo": "나는 이미 먹었다.",
+    "level": 1
+  },
+  {
+    "id": "l1-286",
+    "word": "soon",
+    "pos": "부사",
+    "meaning": "곧",
+    "example": "He will be here soon.",
+    "exampleKo": "그는 곧 올 것이다.",
+    "level": 1
+  },
+  {
+    "id": "l1-287",
+    "word": "together",
+    "pos": "부사",
+    "meaning": "함께",
+    "example": "Let's go together.",
+    "exampleKo": "함께 가자.",
+    "level": 1
   }
 ]
