@@ -62,11 +62,12 @@ export default function Session({ state, update, today, onExit, pickKind = rando
     const pct = stat.n ? Math.round((stat.ok / stat.n) * 100) : 0
     return (
       <main>
-        <h2 className="prompt">{items.length ? '오늘 학습을 마쳤어요' : '오늘 할 것이 없어요'}</h2>
+        <h2 className="title">{items.length ? '오늘 학습 끝!' : '오늘 할 것이 없어요'}</h2>
         {stat.n > 0 && (
-          <section className="card">
-            <p className="meaning">정답률 {pct}% ({stat.ok}/{stat.n})</p>
-            <p className="muted">{state.streak.count}일 연속 학습</p>
+          <section className="card result">
+            <div className="big">{pct}<small>%</small></div>
+            <p className="meaning">{pct >= 90 ? '완벽해요' : pct >= 70 ? '잘했어요' : '복습하면 더 좋아져요'}</p>
+            <p className="muted">첫 시도 {stat.n}문제 중 {stat.ok}개 정답 · {state.streak.count}일 연속 학습</p>
             {stat.wrong.length > 0 && (
               <>
                 <p className="pos">틀린 단어</p>
@@ -108,6 +109,7 @@ export default function Session({ state, update, today, onExit, pickKind = rando
   return (
     <main>
       <div className="top">
+        <button className="x" onClick={onExit} aria-label="학습 종료">×</button>
         <progress value={i} max={items.length} />
         <span className="muted">{i + 1} / {items.length}</span>
       </div>

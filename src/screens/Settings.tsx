@@ -3,11 +3,11 @@ import type { Level } from '../data/types'
 import { enableReminder } from '../lib/notify'
 import { exportBackup, parseBackup, type AppState } from '../lib/store'
 
-type Props = { state: AppState; update: (fn: (s: AppState) => AppState) => void; onBack: () => void; onLevelTest: () => void }
+type Props = { state: AppState; update: (fn: (s: AppState) => AppState) => void; onLevelTest: () => void }
 
 const validCount = (v: string) => /^\d+$/.test(v) && +v >= 1 && +v <= 200
 
-export default function Settings({ state, update, onBack, onLevelTest }: Props) {
+export default function Settings({ state, update, onLevelTest }: Props) {
   const st = state.settings
   const [newPerDay, setNew] = useState(String(st.newPerDay))
   const [reviewCap, setCap] = useState(String(st.reviewCap))
@@ -39,7 +39,7 @@ export default function Settings({ state, update, onBack, onLevelTest }: Props) 
 
   return (
     <main>
-      <h2 className="prompt">설정</h2>
+      <h2 className="title">설정</h2>
       <div className="form">
         <label className="row">단계
           <select value={st.level} onChange={(e) => update((s) => ({ ...s, settings: { ...s.settings, level: +e.target.value as Level } }))}>
@@ -67,7 +67,6 @@ export default function Settings({ state, update, onBack, onLevelTest }: Props) 
         </label>
         {msg && <p className="msg" role="status">{msg}</p>}
       </div>
-      <div className="foot"><button className="primary" onClick={onBack}>홈으로</button></div>
     </main>
   )
 }
