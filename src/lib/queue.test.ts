@@ -38,13 +38,17 @@ describe('buildQueue', () => {
     s.doneToday = { date: '2026-12-22', newCount: 3, reviewCount: 0 }
     expect(buildQueue(s, mk(5), today).fresh).toHaveLength(3)
   })
-  test('새 단어는 현재 level 중 cards에 없는 것만 남은 한도만큼', () => {
+  test('새 단어는 전 단어 중 cards에 없는 것만 남은 한도만큼, 같은 날엔 같은 순서', () => {
     const s = defaultState()
     s.settings.newPerDay = 3
     s.doneToday = { date: today, newCount: 1, reviewCount: 0 }
     s.cards = { 'w1-0': { id: 'w1-0', stage: 0, due: today } }
     const words = [...mk(5), ...mk(5, 2)]
-    expect(buildQueue(s, words, today).fresh).toEqual(['w1-1', 'w1-2'])
+    const f = buildQueue(s, words, today).fresh
+    expect(f).toHaveLength(2)
+    expect(f).not.toContain('w1-0')
+    expect(buildQueue(s, words, today).fresh).toEqual(f)
+    expect(buildQueue(s, words, '2026-12-24').fresh).not.toEqual(f)
   })
   test('남은 한도가 0이면 빈 배열, 소진 시 있는 만큼만', () => {
     const s = defaultState()

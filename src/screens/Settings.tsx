@@ -1,10 +1,8 @@
 import { useEffect, useState } from 'react'
-import type { Level } from '../data/types'
-import { LEVELS, LEVEL_COUNT } from '../data/levels'
 import { enableReminder } from '../lib/notify'
 import { exportBackup, parseBackup, type AppState } from '../lib/store'
 
-type Props = { state: AppState; update: (fn: (s: AppState) => AppState) => void; onLevelTest: () => void }
+type Props = { state: AppState; update: (fn: (s: AppState) => AppState) => void }
 
 
 function Stepper({ value, min, max, step, onChange, label }: { value: number; min: number; max: number; step: number; onChange: (v: number) => void; label: string }) {
@@ -17,7 +15,7 @@ function Stepper({ value, min, max, step, onChange, label }: { value: number; mi
   )
 }
 
-export default function Settings({ state, update, onLevelTest }: Props) {
+export default function Settings({ state, update }: Props) {
   const st = state.settings
   const [msg, setMsg] = useState('')
   useEffect(() => {
@@ -54,18 +52,8 @@ export default function Settings({ state, update, onLevelTest }: Props) {
       <h2 className="title">설정</h2>
       <p className="gh">학습</p>
       <div className="group">
-        <div className="item col set">
-          <span>단계 (총 {LEVEL_COUNT}단계)</span>
-          <div className="seg">
-            {([1, 2, 3, 4] as Level[]).map((l) => (
-              <button key={l} className={l === st.level ? 'on' : ''} onClick={() => set({ level: l })}>{LEVELS[l].name}</button>
-            ))}
-          </div>
-          <p className="muted">{st.level}단계: {LEVELS[st.level].desc}</p>
-        </div>
         <div className="item set"><span>하루 새 단어</span><Stepper label="하루 새 단어" value={st.newPerDay} min={1} max={50} step={1} onChange={(v) => set({ newPerDay: v })} /></div>
         <div className="item set"><span>하루 복습 상한</span><Stepper label="하루 복습 상한" value={st.reviewCap} min={10} max={200} step={10} onChange={(v) => set({ reviewCap: v })} /></div>
-        <button className="item link" onClick={onLevelTest}>레벨 테스트 다시 보기<i className="ic ic-chev" /></button>
       </div>
       <p className="gh">알림</p>
       <div className="group">

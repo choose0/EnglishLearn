@@ -1,9 +1,8 @@
 import { get, set } from 'idb-keyval'
-import type { Level } from '../data/types'
 import type { Card } from './srs'
 import type { Streak } from './streak'
 
-export type Settings = { level: Level; newPerDay: number; reviewCap: number; reminderTime: string }
+export type Settings = { newPerDay: number; reviewCap: number; reminderTime: string }
 export type AppState = {
   cards: Record<string, Card>
   settings: Settings
@@ -22,7 +21,7 @@ const KEY = 'englishlearn-state'
 
 export const defaultState = (): AppState => ({
   cards: {},
-  settings: { level: 1, newPerDay: 10, reviewCap: 50, reminderTime: '20:00' },
+  settings: { newPerDay: 10, reviewCap: 50, reminderTime: '20:00' },
   streak: { count: 0, last: '' },
   doneToday: { date: '', newCount: 0, reviewCount: 0 },
   saved: [],
@@ -53,12 +52,13 @@ export function parseBackup(json: string): AppState {
     if (!isObj(c) || c.id !== id || !isNum(c.stage) || !isStr(c.due)) throw new Error('카드 데이터가 올바르지 않습니다')
   }
   const st = s.settings, sk = s.streak, d = s.doneToday
-  if (![1, 2, 3, 4].includes(st.level as number) || !isNum(st.newPerDay) || !isNum(st.reviewCap) || !isStr(st.reminderTime)) {
+  if (!isNum(st.newPerDay) || !isNum(st.reviewCap) || !isStr(st.reminderTime)) {
     throw new Error('설정 데이터가 올바르지 않습니다')
   }
   if (!isNum(sk.count) || !isStr(sk.last) || !isStr(d.date) || !isNum(d.newCount) || !isNum(d.reviewCount)) {
     throw new Error('기록 데이터가 올바르지 않습니다')
   }
   const saved = Array.isArray(s.saved) && s.saved.every(isStr) ? (s.saved as string[]) : []
-  return { ...(s as unknown as AppState), saved }
+  const { level: _old, ...settings } = st as Record<string, unknown> // 예전 백업의 level은 버린다
+  return { ...(s as unknown as AppState), settings: settings as Settings, saved }
 }

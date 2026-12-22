@@ -1,6 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
 import { allWords, wordById } from '../data/words'
-import type { Word } from '../data/types'
 import { buildQueue } from '../lib/queue'
 import { isCorrect, makeQuiz, type Quiz } from '../lib/quiz'
 import { answer, type Card } from '../lib/srs'
@@ -20,6 +19,12 @@ const KIND_LABEL = { choice: '뜻 고르기', spell: '스펠링', cloze: '빈칸
 const KINDS: Quiz['kind'][] = ['choice', 'spell', 'cloze']
 const randomKind = () => KINDS[Math.floor(Math.random() * KINDS.length)]
 
+// 오답 보기는 같은 품사 단어에서 (너무 적으면 전체에서)
+const distractors = (w: { pos: string }) => {
+  const same = allWords.filter((p) => p.pos === w.pos)
+  return same.length >= 8 ? same : allWords
+}
+
 export default function Session({ state, update, today, onExit, pickKind = randomKind }: Props) {
   // 세션 시작 시점의 큐를 고정 (진행 중 상태가 바뀌어도 목록이 흔들리지 않게)
   // 틀린 카드는 retry로 큐 끝에 다시 붙는다 (SRS·진행도는 첫 시도만 반영)
@@ -30,7 +35,6 @@ export default function Session({ state, update, today, onExit, pickKind = rando
   })
   const [stat, setStat] = useState({ n: 0, ok: 0, wrong: [] as string[] })
   const [i, setI] = useState(0)
-  const [intro, setIntro] = useState(true)
   const [result, setResult] = useState<boolean | null>(null)
   const [input, setInput] = useState('')
   const [picked, setPicked] = useState('')
@@ -38,7 +42,7 @@ export default function Session({ state, update, today, onExit, pickKind = rando
   const item = items[i]
   const word = item && wordById(item.id)
   const quiz = useMemo(
-    () => (word ? makeQuiz(word, item.isNew ? 'choice' : pickKind(), allWords.filter((w) => w.level === word.level)) : null),
+    () => (word ? makeQuiz(word, item.isNew ? 'choice' : pickKind(), distractors(word)) : null),
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [i],
   )
@@ -48,7 +52,6 @@ export default function Session({ state, update, today, onExit, pickKind = rando
     setResult(null)
     setInput('')
     setPicked('')
-    setIntro(true)
     setI(i + 1)
   }
   // 정답이면 잠깐 보여주고 자동으로 다음 문제로
@@ -106,8 +109,6 @@ export default function Session({ state, update, today, onExit, pickKind = rando
     })
   }
 
-  if (item.isNew && intro) return <Intro word={word} onStart={() => setIntro(false)} onExit={onExit} />
-
   return (
     <main className="session">
       <div className="top">
@@ -144,11 +145,9 @@ export default function Session({ state, update, today, onExit, pickKind = rando
       {result !== null && (
         <div className={`fb ${result ? 'ok' : 'bad'}`} role="status">
           <h3>{result ? '정답' : '오답'}</h3>
-          {result ? (
-            <p><b>{word.word}</b> = {word.meaning}</p>
-          ) : (
+          <p><b>{word.word}</b> = {word.meaning}</p>
+          {(!result || item.isNew) && (
             <>
-              <p><b>{word.word}</b> = {word.meaning}</p>
               <p className="ex">{word.example}</p>
               <p className="exko">{word.exampleKo}</p>
             </>
@@ -160,19 +159,3 @@ export default function Session({ state, update, today, onExit, pickKind = rando
   )
 }
 
-function Intro({ word, onStart, onExit }: { word: Word; onStart: () => void; onExit: () => void }) {
-  useEffect(() => { speak(word.word) }, [word.word])
-  return (
-    <main className="session">
-      <div className="top"><button className="x" onClick={onExit} aria-label="학습 종료">×</button><span className="muted">새 단어</span></div>
-      <section className="q">
-        <div className="wordline"><h2 className="hw">{word.word}</h2><button className="spk" onClick={() => speak(word.word)} aria-label="발음 듣기" /></div>
-        <p className="pos">{word.pos}</p>
-        <p className="meaning">{word.meaning}</p>
-        <p className="ex">{word.example}</p>
-        <p className="exko">{word.exampleKo}</p>
-      </section>
-      <div className="foot"><button className="primary" onClick={onStart}>퀴즈 시작</button></div>
-    </main>
-  )
-}

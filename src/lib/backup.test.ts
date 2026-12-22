@@ -31,6 +31,6 @@ describe('backup', () => {
     expect(parseBackup(JSON.stringify(o)).saved).toEqual([])
   })
   test('기본 설정은 {1,10,50,20:00}', () => {
-    expect(defaultState().settings).toEqual({ level: 1, newPerDay: 10, reviewCap: 50, reminderTime: '20:00' })
+    expect(defaultState().settings).toEqual({ newPerDay: 10, reviewCap: 50, reminderTime: '20:00' })
   })
 })

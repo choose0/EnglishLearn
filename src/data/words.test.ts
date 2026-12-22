@@ -1,5 +1,5 @@
 import { describe, expect, test } from 'vitest'
-import { allWords, wordById, wordsByLevel } from './words'
+import { allWords, wordById } from './words'
 
 describe('words data', () => {
   test('모든 단어에 필수 필드가 있다', () => {
@@ -22,8 +22,7 @@ describe('words data', () => {
       expect(w.example.toLowerCase(), w.id).toContain(w.word.toLowerCase())
     }
   })
-  test('각 level에 1개 이상 있고 wordById가 동작한다', () => {
-    for (const l of [1, 2, 3, 4] as const) expect(wordsByLevel(l).length).toBeGreaterThan(0)
+  test('wordById가 동작한다', () => {
     expect(wordById(allWords[0].id)).toBe(allWords[0])
     expect(wordById('nope')).toBeUndefined()
   })
