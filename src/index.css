@@ -79,3 +79,5 @@ progress::-moz-progress-bar { background: var(--ink); }
 .sec { margin-top: 8px; font-size: 14px; color: var(--ink-soft); font-weight: 700; }
 .ghost { border-color: var(--line); background: var(--card); }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+.why { display: grid; gap: 6px; padding: 12px 14px; border-radius: 12px; background: var(--paper); }

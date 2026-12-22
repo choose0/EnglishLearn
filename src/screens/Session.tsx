@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { allWords, wordById } from '../data/words'
 import type { Word } from '../data/types'
 import { buildQueue } from '../lib/queue'
@@ -21,11 +21,13 @@ const randomKind = () => KINDS[Math.floor(Math.random() * KINDS.length)]
 
 export default function Session({ state, update, today, onExit, pickKind = randomKind }: Props) {
   // 세션 시작 시점의 큐를 고정 (진행 중 상태가 바뀌어도 목록이 흔들리지 않게)
-  const items = useMemo(() => {
+  // 틀린 카드는 retry로 큐 끝에 다시 붙는다 (SRS·진행도는 첫 시도만 반영)
+  type Item = { id: string; isNew: boolean; retry?: boolean }
+  const [items, setItems] = useState<Item[]>(() => {
     const q = buildQueue(state, allWords, today)
     return [...q.review.map((id) => ({ id, isNew: false })), ...q.fresh.map((id) => ({ id, isNew: true }))]
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [])
+  })
+  const [stat, setStat] = useState({ n: 0, ok: 0, wrong: [] as string[] })
   const [i, setI] = useState(0)
   const [intro, setIntro] = useState(true)
   const [result, setResult] = useState<boolean | null>(null)
@@ -35,15 +37,44 @@ export default function Session({ state, update, today, onExit, pickKind = rando
   const item = items[i]
   const word = item && wordById(item.id)
   const quiz = useMemo(
-    () => (word ? makeQuiz(word, pickKind(), allWords.filter((w) => w.level === word.level)) : null),
+    () => (word ? makeQuiz(word, item.isNew ? 'choice' : pickKind(), allWords.filter((w) => w.level === word.level)) : null),
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [i],
   )
 
+  const next = () => {
+    if (i + 1 >= items.length) update((s) => ({ ...s, streak: bumpStreak(s.streak, today) }))
+    setResult(null)
+    setInput('')
+    setPicked('')
+    setIntro(true)
+    setI(i + 1)
+  }
+  // 정답이면 잠깐 보여주고 자동으로 다음 문제로
+  useEffect(() => {
+    if (result !== true) return
+    const t = setTimeout(next, 900)
+    return () => clearTimeout(t)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [result, i])
+
   if (!item || !word || !quiz) {
+    const pct = stat.n ? Math.round((stat.ok / stat.n) * 100) : 0
     return (
       <main>
         <h2 className="prompt">{items.length ? '오늘 학습을 마쳤어요' : '오늘 할 것이 없어요'}</h2>
+        {stat.n > 0 && (
+          <section className="card">
+            <p className="meaning">정답률 {pct}% ({stat.ok}/{stat.n})</p>
+            <p className="muted">{state.streak.count}일 연속 학습</p>
+            {stat.wrong.length > 0 && (
+              <>
+                <p className="pos">틀린 단어</p>
+                {stat.wrong.map((id) => <p key={id}><b>{wordById(id)?.word}</b> {wordById(id)?.meaning}</p>)}
+              </>
+            )}
+          </section>
+        )}
         <div className="foot"><button className="primary" onClick={onExit}>홈으로</button></div>
       </main>
     )
@@ -53,6 +84,10 @@ export default function Session({ state, update, today, onExit, pickKind = rando
     if (result !== null) return
     const ok = isCorrect(quiz, value)
     setResult(ok)
+    if (!ok) speak(word.word)
+    if (item.retry) { if (!ok) setItems((a) => [...a, { id: item.id, isNew: false, retry: true }]); return }
+    setStat((t) => ({ n: t.n + 1, ok: t.ok + (ok ? 1 : 0), wrong: ok ? t.wrong : [...t.wrong, word.id] }))
+    if (!ok) setItems((a) => [...a, { id: item.id, isNew: false, retry: true }])
     update((s) => {
       const prev: Card = s.cards[word.id] ?? { id: word.id, stage: 0, due: today }
       const d = s.doneToday.date === today ? s.doneToday : { date: today, newCount: 0, reviewCount: 0 }
@@ -66,15 +101,6 @@ export default function Session({ state, update, today, onExit, pickKind = rando
         },
       }
     })
-  }
-
-  const next = () => {
-    if (i + 1 >= items.length) update((s) => ({ ...s, streak: bumpStreak(s.streak, today) }))
-    setResult(null)
-    setInput('')
-    setPicked('')
-    setIntro(true)
-    setI(i + 1)
   }
 
   if (item.isNew && intro) return <Intro word={word} onStart={() => setIntro(false)} />
@@ -109,6 +135,13 @@ export default function Session({ state, update, today, onExit, pickKind = rando
           </form>
         )}
         {result !== null && <p className={result ? 'fb ok' : 'fb bad'}>{result ? '정답!' : `오답 — 정답: ${quiz.answer}`}</p>}
+        {result === false && (
+          <div className="why">
+            <p><b>{word.word}</b> · {word.meaning}</p>
+            <p className="ex">{word.example}</p>
+            <p className="exko">{word.exampleKo}</p>
+          </div>
+        )}
       </section>
       <div className="foot">{result !== null && <button className="primary" onClick={next}>다음</button>}</div>
     </main>
