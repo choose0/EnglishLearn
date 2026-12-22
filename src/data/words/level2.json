@@ -133,5 +133,1724 @@
     "example": "I cannot tolerate rude behavior.",
     "exampleKo": "나는 무례한 행동을 참을 수 없다.",
     "level": 2
+  },
+  {
+    "id": "l2-016",
+    "word": "absorb",
+    "pos": "동사",
+    "meaning": "흡수하다",
+    "example": "Plants absorb water through their roots.",
+    "exampleKo": "식물은 뿌리로 물을 흡수한다.",
+    "level": 2
+  },
+  {
+    "id": "l2-017",
+    "word": "abundant",
+    "pos": "형용사",
+    "meaning": "풍부한",
+    "example": "The region has abundant natural resources.",
+    "exampleKo": "그 지역은 천연자원이 풍부하다.",
+    "level": 2
+  },
+  {
+    "id": "l2-018",
+    "word": "accompany",
+    "pos": "동사",
+    "meaning": "동행하다",
+    "example": "I will accompany you to the station.",
+    "exampleKo": "역까지 같이 가 줄게.",
+    "level": 2
+  },
+  {
+    "id": "l2-019",
+    "word": "adapt",
+    "pos": "동사",
+    "meaning": "적응하다",
+    "example": "Animals adapt to their environment.",
+    "exampleKo": "동물은 환경에 적응한다.",
+    "level": 2
+  },
+  {
+    "id": "l2-020",
+    "word": "adequate",
+    "pos": "형용사",
+    "meaning": "충분한",
+    "example": "We have adequate time to finish.",
+    "exampleKo": "끝내기에 충분한 시간이 있다.",
+    "level": 2
+  },
+  {
+    "id": "l2-021",
+    "word": "adjust",
+    "pos": "동사",
+    "meaning": "조정하다",
+    "example": "You can adjust the volume.",
+    "exampleKo": "볼륨을 조절할 수 있다.",
+    "level": 2
+  },
+  {
+    "id": "l2-022",
+    "word": "admire",
+    "pos": "동사",
+    "meaning": "존경하다",
+    "example": "I admire her courage.",
+    "exampleKo": "나는 그녀의 용기를 존경한다.",
+    "level": 2
+  },
+  {
+    "id": "l2-023",
+    "word": "advantage",
+    "pos": "명사",
+    "meaning": "장점",
+    "example": "Speed is her biggest advantage.",
+    "exampleKo": "속도가 그녀의 가장 큰 장점이다.",
+    "level": 2
+  },
+  {
+    "id": "l2-024",
+    "word": "afford",
+    "pos": "동사",
+    "meaning": "여유가 있다",
+    "example": "I can't afford a new car.",
+    "exampleKo": "나는 새 차를 살 여유가 없다.",
+    "level": 2
+  },
+  {
+    "id": "l2-025",
+    "word": "alter",
+    "pos": "동사",
+    "meaning": "바꾸다",
+    "example": "The plan was altered at the last minute.",
+    "exampleKo": "계획이 막판에 바뀌었다.",
+    "level": 2
+  },
+  {
+    "id": "l2-026",
+    "word": "ambition",
+    "pos": "명사",
+    "meaning": "야망",
+    "example": "Her ambition is to be a doctor.",
+    "exampleKo": "그녀의 야망은 의사가 되는 것이다.",
+    "level": 2
+  },
+  {
+    "id": "l2-027",
+    "word": "analyze",
+    "pos": "동사",
+    "meaning": "분석하다",
+    "example": "Scientists analyze the data.",
+    "exampleKo": "과학자들은 자료를 분석한다.",
+    "level": 2
+  },
+  {
+    "id": "l2-028",
+    "word": "ancient",
+    "pos": "형용사",
+    "meaning": "고대의",
+    "example": "They studied ancient history.",
+    "exampleKo": "그들은 고대사를 공부했다.",
+    "level": 2
+  },
+  {
+    "id": "l2-029",
+    "word": "announce",
+    "pos": "동사",
+    "meaning": "발표하다",
+    "example": "The school will announce the winner.",
+    "exampleKo": "학교는 우승자를 발표할 것이다.",
+    "level": 2
+  },
+  {
+    "id": "l2-030",
+    "word": "anxious",
+    "pos": "형용사",
+    "meaning": "불안한",
+    "example": "I felt anxious before the exam.",
+    "exampleKo": "나는 시험 전에 불안했다.",
+    "level": 2
+  },
+  {
+    "id": "l2-031",
+    "word": "apparent",
+    "pos": "형용사",
+    "meaning": "명백한",
+    "example": "It was apparent that he was lying.",
+    "exampleKo": "그가 거짓말하고 있음이 분명했다.",
+    "level": 2
+  },
+  {
+    "id": "l2-032",
+    "word": "appeal",
+    "pos": "명사",
+    "meaning": "매력",
+    "example": "The film has a wide appeal.",
+    "exampleKo": "그 영화는 폭넓은 매력이 있다.",
+    "level": 2
+  },
+  {
+    "id": "l2-033",
+    "word": "appreciate",
+    "pos": "동사",
+    "meaning": "감사하다",
+    "example": "I appreciate your help.",
+    "exampleKo": "도와주셔서 감사합니다.",
+    "level": 2
+  },
+  {
+    "id": "l2-034",
+    "word": "approach",
+    "pos": "동사",
+    "meaning": "다가가다",
+    "example": "Do not approach the animal.",
+    "exampleKo": "그 동물에게 다가가지 마라.",
+    "level": 2
+  },
+  {
+    "id": "l2-035",
+    "word": "appropriate",
+    "pos": "형용사",
+    "meaning": "적절한",
+    "example": "Wear appropriate clothes for the event.",
+    "exampleKo": "행사에 적절한 옷을 입어라.",
+    "level": 2
+  },
+  {
+    "id": "l2-036",
+    "word": "approve",
+    "pos": "동사",
+    "meaning": "승인하다",
+    "example": "The committee approved the plan.",
+    "exampleKo": "위원회가 계획을 승인했다.",
+    "level": 2
+  },
+  {
+    "id": "l2-037",
+    "word": "arise",
+    "pos": "동사",
+    "meaning": "생기다",
+    "example": "Problems may arise at any time.",
+    "exampleKo": "문제는 언제든 생길 수 있다.",
+    "level": 2
+  },
+  {
+    "id": "l2-038",
+    "word": "arrange",
+    "pos": "동사",
+    "meaning": "정리하다",
+    "example": "She arranged the flowers in a vase.",
+    "exampleKo": "그녀는 꽃병에 꽃을 꽂아 두었다.",
+    "level": 2
+  },
+  {
+    "id": "l2-039",
+    "word": "atmosphere",
+    "pos": "명사",
+    "meaning": "분위기, 대기",
+    "example": "The cafe has a relaxed atmosphere.",
+    "exampleKo": "그 카페는 편안한 분위기다.",
+    "level": 2
+  },
+  {
+    "id": "l2-040",
+    "word": "attach",
+    "pos": "동사",
+    "meaning": "붙이다",
+    "example": "Attach a photo to your application.",
+    "exampleKo": "지원서에 사진을 붙이세요.",
+    "level": 2
+  },
+  {
+    "id": "l2-041",
+    "word": "attitude",
+    "pos": "명사",
+    "meaning": "태도",
+    "example": "A positive attitude helps a lot.",
+    "exampleKo": "긍정적인 태도는 큰 도움이 된다.",
+    "level": 2
+  },
+  {
+    "id": "l2-042",
+    "word": "attract",
+    "pos": "동사",
+    "meaning": "끌어당기다",
+    "example": "Flowers attract bees.",
+    "exampleKo": "꽃은 벌을 끌어들인다.",
+    "level": 2
+  },
+  {
+    "id": "l2-043",
+    "word": "audience",
+    "pos": "명사",
+    "meaning": "청중",
+    "example": "The audience clapped loudly.",
+    "exampleKo": "청중이 크게 박수를 쳤다.",
+    "level": 2
+  },
+  {
+    "id": "l2-044",
+    "word": "authority",
+    "pos": "명사",
+    "meaning": "권위",
+    "example": "He has authority over the team.",
+    "exampleKo": "그는 팀에 대한 권한이 있다.",
+    "level": 2
+  },
+  {
+    "id": "l2-045",
+    "word": "available",
+    "pos": "형용사",
+    "meaning": "이용 가능한",
+    "example": "Is this seat available?",
+    "exampleKo": "이 자리 비어 있나요?",
+    "level": 2
+  },
+  {
+    "id": "l2-046",
+    "word": "aware",
+    "pos": "형용사",
+    "meaning": "알고 있는",
+    "example": "Are you aware of the risk?",
+    "exampleKo": "위험을 알고 있나요?",
+    "level": 2
+  },
+  {
+    "id": "l2-047",
+    "word": "barely",
+    "pos": "부사",
+    "meaning": "거의 ~않다",
+    "example": "I could barely hear him.",
+    "exampleKo": "그의 말이 거의 들리지 않았다.",
+    "level": 2
+  },
+  {
+    "id": "l2-048",
+    "word": "behavior",
+    "pos": "명사",
+    "meaning": "행동",
+    "example": "His behavior surprised us.",
+    "exampleKo": "그의 행동이 우리를 놀라게 했다.",
+    "level": 2
+  },
+  {
+    "id": "l2-049",
+    "word": "blame",
+    "pos": "동사",
+    "meaning": "비난하다",
+    "example": "Don't blame others for your mistakes.",
+    "exampleKo": "실수를 남 탓하지 마라.",
+    "level": 2
+  },
+  {
+    "id": "l2-050",
+    "word": "bother",
+    "pos": "동사",
+    "meaning": "괴롭히다",
+    "example": "Sorry to bother you.",
+    "exampleKo": "귀찮게 해서 죄송합니다.",
+    "level": 2
+  },
+  {
+    "id": "l2-051",
+    "word": "brief",
+    "pos": "형용사",
+    "meaning": "짧은",
+    "example": "He gave a brief speech.",
+    "exampleKo": "그는 짧은 연설을 했다.",
+    "level": 2
+  },
+  {
+    "id": "l2-052",
+    "word": "capable",
+    "pos": "형용사",
+    "meaning": "유능한",
+    "example": "She is a capable manager.",
+    "exampleKo": "그녀는 유능한 관리자다.",
+    "level": 2
+  },
+  {
+    "id": "l2-053",
+    "word": "capacity",
+    "pos": "명사",
+    "meaning": "수용력",
+    "example": "The hall has a capacity of 500.",
+    "exampleKo": "그 홀은 500명을 수용한다.",
+    "level": 2
+  },
+  {
+    "id": "l2-054",
+    "word": "caution",
+    "pos": "명사",
+    "meaning": "조심",
+    "example": "Proceed with caution.",
+    "exampleKo": "조심해서 진행하세요.",
+    "level": 2
+  },
+  {
+    "id": "l2-055",
+    "word": "challenge",
+    "pos": "명사",
+    "meaning": "도전",
+    "example": "Learning a language is a challenge.",
+    "exampleKo": "언어를 배우는 것은 도전이다.",
+    "level": 2
+  },
+  {
+    "id": "l2-056",
+    "word": "characteristic",
+    "pos": "명사",
+    "meaning": "특징",
+    "example": "Kindness is her best characteristic.",
+    "exampleKo": "친절함이 그녀의 가장 큰 특징이다.",
+    "level": 2
+  },
+  {
+    "id": "l2-057",
+    "word": "circumstance",
+    "pos": "명사",
+    "meaning": "상황",
+    "example": "Under the circumstances, we did well.",
+    "exampleKo": "상황을 고려하면 우리는 잘했다.",
+    "level": 2
+  },
+  {
+    "id": "l2-058",
+    "word": "claim",
+    "pos": "동사",
+    "meaning": "주장하다",
+    "example": "He claims to know the answer.",
+    "exampleKo": "그는 답을 안다고 주장한다.",
+    "level": 2
+  },
+  {
+    "id": "l2-059",
+    "word": "clarify",
+    "pos": "동사",
+    "meaning": "명확히 하다",
+    "example": "Could you clarify your point?",
+    "exampleKo": "요점을 명확히 해 주시겠어요?",
+    "level": 2
+  },
+  {
+    "id": "l2-060",
+    "word": "combine",
+    "pos": "동사",
+    "meaning": "결합하다",
+    "example": "Combine the eggs and flour.",
+    "exampleKo": "계란과 밀가루를 섞어라.",
+    "level": 2
+  },
+  {
+    "id": "l2-061",
+    "word": "commit",
+    "pos": "동사",
+    "meaning": "저지르다, 전념하다",
+    "example": "He committed himself to the project.",
+    "exampleKo": "그는 그 프로젝트에 전념했다.",
+    "level": 2
+  },
+  {
+    "id": "l2-062",
+    "word": "communicate",
+    "pos": "동사",
+    "meaning": "의사소통하다",
+    "example": "We communicate by email.",
+    "exampleKo": "우리는 이메일로 소통한다.",
+    "level": 2
+  },
+  {
+    "id": "l2-063",
+    "word": "compare",
+    "pos": "동사",
+    "meaning": "비교하다",
+    "example": "Compare the two answers.",
+    "exampleKo": "두 답을 비교해 보라.",
+    "level": 2
+  },
+  {
+    "id": "l2-064",
+    "word": "compete",
+    "pos": "동사",
+    "meaning": "경쟁하다",
+    "example": "Many teams compete for the prize.",
+    "exampleKo": "많은 팀이 상을 놓고 경쟁한다.",
+    "level": 2
+  },
+  {
+    "id": "l2-065",
+    "word": "complain",
+    "pos": "동사",
+    "meaning": "불평하다",
+    "example": "He complains about everything.",
+    "exampleKo": "그는 모든 것에 불평한다.",
+    "level": 2
+  },
+  {
+    "id": "l2-066",
+    "word": "complex",
+    "pos": "형용사",
+    "meaning": "복잡한",
+    "example": "The problem is quite complex.",
+    "exampleKo": "그 문제는 꽤 복잡하다.",
+    "level": 2
+  },
+  {
+    "id": "l2-067",
+    "word": "concern",
+    "pos": "명사",
+    "meaning": "걱정",
+    "example": "There is growing concern about pollution.",
+    "exampleKo": "오염에 대한 우려가 커지고 있다.",
+    "level": 2
+  },
+  {
+    "id": "l2-068",
+    "word": "conclude",
+    "pos": "동사",
+    "meaning": "결론짓다",
+    "example": "We concluded that he was right.",
+    "exampleKo": "우리는 그가 옳다고 결론지었다.",
+    "level": 2
+  },
+  {
+    "id": "l2-069",
+    "word": "condition",
+    "pos": "명사",
+    "meaning": "상태, 조건",
+    "example": "The car is in good condition.",
+    "exampleKo": "그 차는 상태가 좋다.",
+    "level": 2
+  },
+  {
+    "id": "l2-070",
+    "word": "conduct",
+    "pos": "동사",
+    "meaning": "수행하다",
+    "example": "They conducted an experiment.",
+    "exampleKo": "그들은 실험을 수행했다.",
+    "level": 2
+  },
+  {
+    "id": "l2-071",
+    "word": "confident",
+    "pos": "형용사",
+    "meaning": "자신감 있는",
+    "example": "She felt confident about the test.",
+    "exampleKo": "그녀는 시험에 자신이 있었다.",
+    "level": 2
+  },
+  {
+    "id": "l2-072",
+    "word": "confirm",
+    "pos": "동사",
+    "meaning": "확인하다",
+    "example": "Please confirm your reservation.",
+    "exampleKo": "예약을 확인해 주세요.",
+    "level": 2
+  },
+  {
+    "id": "l2-073",
+    "word": "conflict",
+    "pos": "명사",
+    "meaning": "갈등",
+    "example": "There was a conflict between them.",
+    "exampleKo": "그들 사이에 갈등이 있었다.",
+    "level": 2
+  },
+  {
+    "id": "l2-074",
+    "word": "consider",
+    "pos": "동사",
+    "meaning": "고려하다",
+    "example": "Consider all the options.",
+    "exampleKo": "모든 선택지를 고려해라.",
+    "level": 2
+  },
+  {
+    "id": "l2-075",
+    "word": "consist",
+    "pos": "동사",
+    "meaning": "구성되다",
+    "example": "The team consists of five members.",
+    "exampleKo": "팀은 다섯 명으로 구성된다.",
+    "level": 2
+  },
+  {
+    "id": "l2-076",
+    "word": "constant",
+    "pos": "형용사",
+    "meaning": "끊임없는",
+    "example": "The noise was constant.",
+    "exampleKo": "소음이 계속됐다.",
+    "level": 2
+  },
+  {
+    "id": "l2-077",
+    "word": "construct",
+    "pos": "동사",
+    "meaning": "건설하다",
+    "example": "They will construct a new bridge.",
+    "exampleKo": "그들은 새 다리를 건설할 것이다.",
+    "level": 2
+  },
+  {
+    "id": "l2-078",
+    "word": "consume",
+    "pos": "동사",
+    "meaning": "소비하다",
+    "example": "Cars consume a lot of fuel.",
+    "exampleKo": "자동차는 많은 연료를 소비한다.",
+    "level": 2
+  },
+  {
+    "id": "l2-079",
+    "word": "contain",
+    "pos": "동사",
+    "meaning": "포함하다",
+    "example": "The box contains old photos.",
+    "exampleKo": "그 상자에는 옛 사진이 들어 있다.",
+    "level": 2
+  },
+  {
+    "id": "l2-080",
+    "word": "content",
+    "pos": "명사",
+    "meaning": "내용",
+    "example": "The content of the book is simple.",
+    "exampleKo": "그 책의 내용은 간단하다.",
+    "level": 2
+  },
+  {
+    "id": "l2-081",
+    "word": "contrast",
+    "pos": "명사",
+    "meaning": "대조",
+    "example": "There is a sharp contrast between them.",
+    "exampleKo": "둘 사이에는 뚜렷한 대조가 있다.",
+    "level": 2
+  },
+  {
+    "id": "l2-082",
+    "word": "contribute",
+    "pos": "동사",
+    "meaning": "기여하다",
+    "example": "Everyone should contribute to the team.",
+    "exampleKo": "모두가 팀에 기여해야 한다.",
+    "level": 2
+  },
+  {
+    "id": "l2-083",
+    "word": "convenient",
+    "pos": "형용사",
+    "meaning": "편리한",
+    "example": "The store is convenient to reach.",
+    "exampleKo": "그 가게는 가기 편하다.",
+    "level": 2
+  },
+  {
+    "id": "l2-084",
+    "word": "convince",
+    "pos": "동사",
+    "meaning": "설득하다",
+    "example": "I tried to convince him to stay.",
+    "exampleKo": "나는 그가 남도록 설득하려 했다.",
+    "level": 2
+  },
+  {
+    "id": "l2-085",
+    "word": "cooperate",
+    "pos": "동사",
+    "meaning": "협력하다",
+    "example": "Students cooperate on the project.",
+    "exampleKo": "학생들은 프로젝트에서 협력한다.",
+    "level": 2
+  },
+  {
+    "id": "l2-086",
+    "word": "creature",
+    "pos": "명사",
+    "meaning": "생물",
+    "example": "Whales are amazing creatures.",
+    "exampleKo": "고래는 놀라운 생물이다.",
+    "level": 2
+  },
+  {
+    "id": "l2-087",
+    "word": "critical",
+    "pos": "형용사",
+    "meaning": "비판적인, 중대한",
+    "example": "This is a critical moment.",
+    "exampleKo": "지금은 중대한 순간이다.",
+    "level": 2
+  },
+  {
+    "id": "l2-088",
+    "word": "cultivate",
+    "pos": "동사",
+    "meaning": "재배하다",
+    "example": "Farmers cultivate rice here.",
+    "exampleKo": "농부들이 여기서 벼를 재배한다.",
+    "level": 2
+  },
+  {
+    "id": "l2-089",
+    "word": "curious",
+    "pos": "형용사",
+    "meaning": "호기심 많은",
+    "example": "Children are curious about everything.",
+    "exampleKo": "아이들은 모든 것에 호기심이 많다.",
+    "level": 2
+  },
+  {
+    "id": "l2-090",
+    "word": "damage",
+    "pos": "명사",
+    "meaning": "피해",
+    "example": "The storm caused heavy damage.",
+    "exampleKo": "폭풍은 큰 피해를 입혔다.",
+    "level": 2
+  },
+  {
+    "id": "l2-091",
+    "word": "debate",
+    "pos": "명사",
+    "meaning": "토론",
+    "example": "They had a debate about schools.",
+    "exampleKo": "그들은 학교에 대해 토론했다.",
+    "level": 2
+  },
+  {
+    "id": "l2-092",
+    "word": "decline",
+    "pos": "동사",
+    "meaning": "감소하다",
+    "example": "Sales declined last year.",
+    "exampleKo": "작년에 매출이 감소했다.",
+    "level": 2
+  },
+  {
+    "id": "l2-093",
+    "word": "dedicate",
+    "pos": "동사",
+    "meaning": "바치다",
+    "example": "She dedicated her life to teaching.",
+    "exampleKo": "그녀는 평생을 가르치는 데 바쳤다.",
+    "level": 2
+  },
+  {
+    "id": "l2-094",
+    "word": "define",
+    "pos": "동사",
+    "meaning": "정의하다",
+    "example": "How do you define success?",
+    "exampleKo": "성공을 어떻게 정의하나요?",
+    "level": 2
+  },
+  {
+    "id": "l2-095",
+    "word": "demand",
+    "pos": "명사",
+    "meaning": "수요",
+    "example": "There is high demand for tickets.",
+    "exampleKo": "표 수요가 높다.",
+    "level": 2
+  },
+  {
+    "id": "l2-096",
+    "word": "demonstrate",
+    "pos": "동사",
+    "meaning": "보여주다",
+    "example": "He demonstrated how to use it.",
+    "exampleKo": "그는 사용법을 시연해 보였다.",
+    "level": 2
+  },
+  {
+    "id": "l2-097",
+    "word": "depend",
+    "pos": "동사",
+    "meaning": "의존하다",
+    "example": "It depends on the weather.",
+    "exampleKo": "날씨에 달려 있다.",
+    "level": 2
+  },
+  {
+    "id": "l2-098",
+    "word": "describe",
+    "pos": "동사",
+    "meaning": "묘사하다",
+    "example": "Describe your best friend.",
+    "exampleKo": "가장 친한 친구를 묘사해 보라.",
+    "level": 2
+  },
+  {
+    "id": "l2-099",
+    "word": "deserve",
+    "pos": "동사",
+    "meaning": "자격이 있다",
+    "example": "You deserve a rest.",
+    "exampleKo": "너는 쉴 자격이 있다.",
+    "level": 2
+  },
+  {
+    "id": "l2-100",
+    "word": "design",
+    "pos": "동사",
+    "meaning": "설계하다",
+    "example": "She designs clothes.",
+    "exampleKo": "그녀는 옷을 디자인한다.",
+    "level": 2
+  },
+  {
+    "id": "l2-101",
+    "word": "destroy",
+    "pos": "동사",
+    "meaning": "파괴하다",
+    "example": "The fire destroyed the house.",
+    "exampleKo": "화재가 집을 파괴했다.",
+    "level": 2
+  },
+  {
+    "id": "l2-102",
+    "word": "detail",
+    "pos": "명사",
+    "meaning": "세부 사항",
+    "example": "Please explain it in detail.",
+    "exampleKo": "자세히 설명해 주세요.",
+    "level": 2
+  },
+  {
+    "id": "l2-103",
+    "word": "determine",
+    "pos": "동사",
+    "meaning": "결정하다",
+    "example": "Test results determine your class.",
+    "exampleKo": "시험 결과가 반을 결정한다.",
+    "level": 2
+  },
+  {
+    "id": "l2-104",
+    "word": "develop",
+    "pos": "동사",
+    "meaning": "발전시키다",
+    "example": "The company will develop new products.",
+    "exampleKo": "회사는 신제품을 개발할 것이다.",
+    "level": 2
+  },
+  {
+    "id": "l2-105",
+    "word": "device",
+    "pos": "명사",
+    "meaning": "장치",
+    "example": "This device saves energy.",
+    "exampleKo": "이 장치는 에너지를 절약한다.",
+    "level": 2
+  },
+  {
+    "id": "l2-106",
+    "word": "discipline",
+    "pos": "명사",
+    "meaning": "규율",
+    "example": "The army values discipline.",
+    "exampleKo": "군대는 규율을 중시한다.",
+    "level": 2
+  },
+  {
+    "id": "l2-107",
+    "word": "discover",
+    "pos": "동사",
+    "meaning": "발견하다",
+    "example": "Scientists discovered a new star.",
+    "exampleKo": "과학자들이 새로운 별을 발견했다.",
+    "level": 2
+  },
+  {
+    "id": "l2-108",
+    "word": "display",
+    "pos": "동사",
+    "meaning": "전시하다",
+    "example": "The shop displays its best products.",
+    "exampleKo": "가게는 최고의 상품을 전시한다.",
+    "level": 2
+  },
+  {
+    "id": "l2-109",
+    "word": "distinguish",
+    "pos": "동사",
+    "meaning": "구별하다",
+    "example": "It is hard to distinguish twins.",
+    "exampleKo": "쌍둥이를 구별하기는 어렵다.",
+    "level": 2
+  },
+  {
+    "id": "l2-110",
+    "word": "distribute",
+    "pos": "동사",
+    "meaning": "분배하다",
+    "example": "They distributed food to the poor.",
+    "exampleKo": "그들은 가난한 이들에게 음식을 나눠 주었다.",
+    "level": 2
+  },
+  {
+    "id": "l2-111",
+    "word": "diverse",
+    "pos": "형용사",
+    "meaning": "다양한",
+    "example": "The city has a diverse population.",
+    "exampleKo": "그 도시는 인구 구성이 다양하다.",
+    "level": 2
+  },
+  {
+    "id": "l2-112",
+    "word": "document",
+    "pos": "명사",
+    "meaning": "문서",
+    "example": "Please sign this document.",
+    "exampleKo": "이 문서에 서명해 주세요.",
+    "level": 2
+  },
+  {
+    "id": "l2-113",
+    "word": "dominate",
+    "pos": "동사",
+    "meaning": "지배하다",
+    "example": "One company dominates the market.",
+    "exampleKo": "한 회사가 시장을 지배한다.",
+    "level": 2
+  },
+  {
+    "id": "l2-114",
+    "word": "doubt",
+    "pos": "명사",
+    "meaning": "의심",
+    "example": "I have no doubt about his honesty.",
+    "exampleKo": "그의 정직함을 의심하지 않는다.",
+    "level": 2
+  },
+  {
+    "id": "l2-115",
+    "word": "economy",
+    "pos": "명사",
+    "meaning": "경제",
+    "example": "The economy is growing.",
+    "exampleKo": "경제가 성장하고 있다.",
+    "level": 2
+  },
+  {
+    "id": "l2-116",
+    "word": "effective",
+    "pos": "형용사",
+    "meaning": "효과적인",
+    "example": "This medicine is very effective.",
+    "exampleKo": "이 약은 매우 효과적이다.",
+    "level": 2
+  },
+  {
+    "id": "l2-117",
+    "word": "effort",
+    "pos": "명사",
+    "meaning": "노력",
+    "example": "Success requires effort.",
+    "exampleKo": "성공에는 노력이 필요하다.",
+    "level": 2
+  },
+  {
+    "id": "l2-118",
+    "word": "eliminate",
+    "pos": "동사",
+    "meaning": "제거하다",
+    "example": "We must eliminate waste.",
+    "exampleKo": "우리는 낭비를 없애야 한다.",
+    "level": 2
+  },
+  {
+    "id": "l2-119",
+    "word": "emerge",
+    "pos": "동사",
+    "meaning": "나타나다",
+    "example": "A new leader emerged.",
+    "exampleKo": "새로운 지도자가 등장했다.",
+    "level": 2
+  },
+  {
+    "id": "l2-120",
+    "word": "emphasize",
+    "pos": "동사",
+    "meaning": "강조하다",
+    "example": "The teacher emphasized the rules.",
+    "exampleKo": "선생님은 규칙을 강조했다.",
+    "level": 2
+  },
+  {
+    "id": "l2-121",
+    "word": "enable",
+    "pos": "동사",
+    "meaning": "가능하게 하다",
+    "example": "The app enables you to study offline.",
+    "exampleKo": "이 앱으로 오프라인에서 공부할 수 있다.",
+    "level": 2
+  },
+  {
+    "id": "l2-122",
+    "word": "encounter",
+    "pos": "동사",
+    "meaning": "맞닥뜨리다",
+    "example": "We encountered a problem.",
+    "exampleKo": "우리는 문제에 맞닥뜨렸다.",
+    "level": 2
+  },
+  {
+    "id": "l2-123",
+    "word": "encourage",
+    "pos": "동사",
+    "meaning": "격려하다",
+    "example": "Parents encourage their children.",
+    "exampleKo": "부모는 자녀를 격려한다.",
+    "level": 2
+  },
+  {
+    "id": "l2-124",
+    "word": "enormous",
+    "pos": "형용사",
+    "meaning": "거대한",
+    "example": "An enormous tree stood there.",
+    "exampleKo": "거대한 나무가 서 있었다.",
+    "level": 2
+  },
+  {
+    "id": "l2-125",
+    "word": "ensure",
+    "pos": "동사",
+    "meaning": "보장하다",
+    "example": "Please ensure the door is locked.",
+    "exampleKo": "문이 잠겼는지 확인해 주세요.",
+    "level": 2
+  },
+  {
+    "id": "l2-126",
+    "word": "environment",
+    "pos": "명사",
+    "meaning": "환경",
+    "example": "We must protect the environment.",
+    "exampleKo": "우리는 환경을 보호해야 한다.",
+    "level": 2
+  },
+  {
+    "id": "l2-127",
+    "word": "essential",
+    "pos": "형용사",
+    "meaning": "필수적인",
+    "example": "Water is essential for life.",
+    "exampleKo": "물은 생명에 필수적이다.",
+    "level": 2
+  },
+  {
+    "id": "l2-128",
+    "word": "establish",
+    "pos": "동사",
+    "meaning": "설립하다",
+    "example": "They established a school.",
+    "exampleKo": "그들은 학교를 세웠다.",
+    "level": 2
+  },
+  {
+    "id": "l2-129",
+    "word": "estimate",
+    "pos": "동사",
+    "meaning": "추정하다",
+    "example": "I estimate the cost at fifty dollars.",
+    "exampleKo": "비용을 50달러로 추정한다.",
+    "level": 2
+  },
+  {
+    "id": "l2-130",
+    "word": "evaluate",
+    "pos": "동사",
+    "meaning": "평가하다",
+    "example": "Teachers evaluate students' work.",
+    "exampleKo": "교사는 학생의 과제를 평가한다.",
+    "level": 2
+  },
+  {
+    "id": "l2-131",
+    "word": "eventually",
+    "pos": "부사",
+    "meaning": "결국",
+    "example": "Eventually, he found the answer.",
+    "exampleKo": "결국 그는 답을 찾았다.",
+    "level": 2
+  },
+  {
+    "id": "l2-132",
+    "word": "exaggerate",
+    "pos": "동사",
+    "meaning": "과장하다",
+    "example": "Don't exaggerate the story.",
+    "exampleKo": "이야기를 과장하지 마라.",
+    "level": 2
+  },
+  {
+    "id": "l2-133",
+    "word": "examine",
+    "pos": "동사",
+    "meaning": "검사하다",
+    "example": "The doctor examined the patient.",
+    "exampleKo": "의사가 환자를 진찰했다.",
+    "level": 2
+  },
+  {
+    "id": "l2-134",
+    "word": "exceed",
+    "pos": "동사",
+    "meaning": "초과하다",
+    "example": "Do not exceed the speed limit.",
+    "exampleKo": "제한 속도를 초과하지 마세요.",
+    "level": 2
+  },
+  {
+    "id": "l2-135",
+    "word": "exhibit",
+    "pos": "명사",
+    "meaning": "전시품",
+    "example": "The museum has a new exhibit.",
+    "exampleKo": "박물관에 새 전시가 있다.",
+    "level": 2
+  },
+  {
+    "id": "l2-136",
+    "word": "expand",
+    "pos": "동사",
+    "meaning": "확장하다",
+    "example": "The company plans to expand.",
+    "exampleKo": "회사는 확장할 계획이다.",
+    "level": 2
+  },
+  {
+    "id": "l2-137",
+    "word": "expense",
+    "pos": "명사",
+    "meaning": "비용",
+    "example": "Travel is a big expense.",
+    "exampleKo": "여행은 큰 지출이다.",
+    "level": 2
+  },
+  {
+    "id": "l2-138",
+    "word": "expert",
+    "pos": "명사",
+    "meaning": "전문가",
+    "example": "He is an expert in computers.",
+    "exampleKo": "그는 컴퓨터 전문가다.",
+    "level": 2
+  },
+  {
+    "id": "l2-139",
+    "word": "expose",
+    "pos": "동사",
+    "meaning": "노출시키다",
+    "example": "Don't expose the film to light.",
+    "exampleKo": "필름을 빛에 노출시키지 마라.",
+    "level": 2
+  },
+  {
+    "id": "l2-140",
+    "word": "extend",
+    "pos": "동사",
+    "meaning": "연장하다",
+    "example": "They extended the deadline.",
+    "exampleKo": "그들은 마감을 연장했다.",
+    "level": 2
+  },
+  {
+    "id": "l2-141",
+    "word": "extreme",
+    "pos": "형용사",
+    "meaning": "극단적인",
+    "example": "The desert has extreme heat.",
+    "exampleKo": "사막은 극심한 더위가 있다.",
+    "level": 2
+  },
+  {
+    "id": "l2-142",
+    "word": "factor",
+    "pos": "명사",
+    "meaning": "요인",
+    "example": "Weather is a key factor.",
+    "exampleKo": "날씨는 핵심 요인이다.",
+    "level": 2
+  },
+  {
+    "id": "l2-143",
+    "word": "failure",
+    "pos": "명사",
+    "meaning": "실패",
+    "example": "Failure is part of learning.",
+    "exampleKo": "실패는 배움의 일부다.",
+    "level": 2
+  },
+  {
+    "id": "l2-144",
+    "word": "familiar",
+    "pos": "형용사",
+    "meaning": "익숙한",
+    "example": "The song sounds familiar.",
+    "exampleKo": "그 노래는 귀에 익다.",
+    "level": 2
+  },
+  {
+    "id": "l2-145",
+    "word": "flexible",
+    "pos": "형용사",
+    "meaning": "유연한",
+    "example": "My schedule is flexible.",
+    "exampleKo": "내 일정은 유연하다.",
+    "level": 2
+  },
+  {
+    "id": "l2-146",
+    "word": "focus",
+    "pos": "동사",
+    "meaning": "집중하다",
+    "example": "Focus on your studies.",
+    "exampleKo": "공부에 집중해라.",
+    "level": 2
+  },
+  {
+    "id": "l2-147",
+    "word": "formal",
+    "pos": "형용사",
+    "meaning": "격식 있는",
+    "example": "It was a formal dinner.",
+    "exampleKo": "격식 있는 저녁 식사였다.",
+    "level": 2
+  },
+  {
+    "id": "l2-148",
+    "word": "former",
+    "pos": "형용사",
+    "meaning": "이전의",
+    "example": "He is a former teacher.",
+    "exampleKo": "그는 전직 교사다.",
+    "level": 2
+  },
+  {
+    "id": "l2-149",
+    "word": "foundation",
+    "pos": "명사",
+    "meaning": "기초",
+    "example": "Good habits are the foundation of success.",
+    "exampleKo": "좋은 습관은 성공의 토대다.",
+    "level": 2
+  },
+  {
+    "id": "l2-150",
+    "word": "frequent",
+    "pos": "형용사",
+    "meaning": "잦은",
+    "example": "He is a frequent visitor.",
+    "exampleKo": "그는 자주 오는 방문객이다.",
+    "level": 2
+  },
+  {
+    "id": "l2-151",
+    "word": "function",
+    "pos": "명사",
+    "meaning": "기능",
+    "example": "What is the function of this button?",
+    "exampleKo": "이 버튼의 기능이 뭐니?",
+    "level": 2
+  },
+  {
+    "id": "l2-152",
+    "word": "gather",
+    "pos": "동사",
+    "meaning": "모으다",
+    "example": "People gathered in the square.",
+    "exampleKo": "사람들이 광장에 모였다.",
+    "level": 2
+  },
+  {
+    "id": "l2-153",
+    "word": "genuine",
+    "pos": "형용사",
+    "meaning": "진짜의",
+    "example": "This is a genuine leather bag.",
+    "exampleKo": "이것은 진짜 가죽 가방이다.",
+    "level": 2
+  },
+  {
+    "id": "l2-154",
+    "word": "glance",
+    "pos": "동사",
+    "meaning": "흘끗 보다",
+    "example": "She glanced at the clock.",
+    "exampleKo": "그녀는 시계를 흘끗 보았다.",
+    "level": 2
+  },
+  {
+    "id": "l2-155",
+    "word": "gradually",
+    "pos": "부사",
+    "meaning": "점차",
+    "example": "The weather gradually improved.",
+    "exampleKo": "날씨가 점차 나아졌다.",
+    "level": 2
+  },
+  {
+    "id": "l2-156",
+    "word": "guarantee",
+    "pos": "동사",
+    "meaning": "보장하다",
+    "example": "We guarantee your safety.",
+    "exampleKo": "우리는 안전을 보장한다.",
+    "level": 2
+  },
+  {
+    "id": "l2-157",
+    "word": "habit",
+    "pos": "명사",
+    "meaning": "습관",
+    "example": "Reading is a good habit.",
+    "exampleKo": "독서는 좋은 습관이다.",
+    "level": 2
+  },
+  {
+    "id": "l2-158",
+    "word": "hesitate",
+    "pos": "동사",
+    "meaning": "망설이다",
+    "example": "Don't hesitate to ask.",
+    "exampleKo": "주저 말고 물어봐라.",
+    "level": 2
+  },
+  {
+    "id": "l2-159",
+    "word": "identify",
+    "pos": "동사",
+    "meaning": "확인하다",
+    "example": "Can you identify the man in the photo?",
+    "exampleKo": "사진 속 남자가 누군지 알아보겠니?",
+    "level": 2
+  },
+  {
+    "id": "l2-160",
+    "word": "ignore",
+    "pos": "동사",
+    "meaning": "무시하다",
+    "example": "Don't ignore the warning.",
+    "exampleKo": "경고를 무시하지 마라.",
+    "level": 2
+  },
+  {
+    "id": "l2-161",
+    "word": "illustrate",
+    "pos": "동사",
+    "meaning": "설명하다, 삽화를 넣다",
+    "example": "The book is illustrated with photos.",
+    "exampleKo": "그 책에는 사진 삽화가 들어 있다.",
+    "level": 2
+  },
+  {
+    "id": "l2-162",
+    "word": "imagine",
+    "pos": "동사",
+    "meaning": "상상하다",
+    "example": "Imagine a world without cars.",
+    "exampleKo": "자동차 없는 세상을 상상해 봐라.",
+    "level": 2
+  },
+  {
+    "id": "l2-163",
+    "word": "immediate",
+    "pos": "형용사",
+    "meaning": "즉각적인",
+    "example": "We need an immediate answer.",
+    "exampleKo": "즉각적인 답변이 필요하다.",
+    "level": 2
+  },
+  {
+    "id": "l2-164",
+    "word": "impact",
+    "pos": "명사",
+    "meaning": "영향",
+    "example": "The news had a big impact.",
+    "exampleKo": "그 소식은 큰 영향을 미쳤다.",
+    "level": 2
+  },
+  {
+    "id": "l2-165",
+    "word": "improve",
+    "pos": "동사",
+    "meaning": "향상시키다",
+    "example": "I want to improve my English.",
+    "exampleKo": "내 영어를 향상시키고 싶다.",
+    "level": 2
+  },
+  {
+    "id": "l2-166",
+    "word": "indicate",
+    "pos": "동사",
+    "meaning": "나타내다",
+    "example": "The sign indicates the exit.",
+    "exampleKo": "표지판이 출구를 가리킨다.",
+    "level": 2
+  },
+  {
+    "id": "l2-167",
+    "word": "individual",
+    "pos": "명사",
+    "meaning": "개인",
+    "example": "Each individual has rights.",
+    "exampleKo": "모든 개인은 권리가 있다.",
+    "level": 2
+  },
+  {
+    "id": "l2-168",
+    "word": "influence",
+    "pos": "명사",
+    "meaning": "영향",
+    "example": "Parents have a strong influence on children.",
+    "exampleKo": "부모는 아이들에게 강한 영향을 준다.",
+    "level": 2
+  },
+  {
+    "id": "l2-169",
+    "word": "inform",
+    "pos": "동사",
+    "meaning": "알리다",
+    "example": "Please inform me of any changes.",
+    "exampleKo": "변경이 있으면 알려 주세요.",
+    "level": 2
+  },
+  {
+    "id": "l2-170",
+    "word": "inhabit",
+    "pos": "동사",
+    "meaning": "거주하다",
+    "example": "Few people inhabit the island.",
+    "exampleKo": "그 섬에는 거주민이 거의 없다.",
+    "level": 2
+  },
+  {
+    "id": "l2-171",
+    "word": "initial",
+    "pos": "형용사",
+    "meaning": "처음의",
+    "example": "My initial plan failed.",
+    "exampleKo": "내 첫 계획은 실패했다.",
+    "level": 2
+  },
+  {
+    "id": "l2-172",
+    "word": "injure",
+    "pos": "동사",
+    "meaning": "다치게 하다",
+    "example": "He injured his leg.",
+    "exampleKo": "그는 다리를 다쳤다.",
+    "level": 2
+  },
+  {
+    "id": "l2-173",
+    "word": "insist",
+    "pos": "동사",
+    "meaning": "주장하다",
+    "example": "She insisted on paying.",
+    "exampleKo": "그녀는 자기가 내겠다고 고집했다.",
+    "level": 2
+  },
+  {
+    "id": "l2-174",
+    "word": "inspire",
+    "pos": "동사",
+    "meaning": "영감을 주다",
+    "example": "Her story inspires me.",
+    "exampleKo": "그녀의 이야기는 나에게 영감을 준다.",
+    "level": 2
+  },
+  {
+    "id": "l2-175",
+    "word": "instance",
+    "pos": "명사",
+    "meaning": "사례",
+    "example": "For instance, take this word.",
+    "exampleKo": "예를 들어 이 단어를 보자.",
+    "level": 2
+  },
+  {
+    "id": "l2-176",
+    "word": "intend",
+    "pos": "동사",
+    "meaning": "의도하다",
+    "example": "I intend to study abroad.",
+    "exampleKo": "나는 유학할 생각이다.",
+    "level": 2
+  },
+  {
+    "id": "l2-177",
+    "word": "interpret",
+    "pos": "동사",
+    "meaning": "해석하다",
+    "example": "How do you interpret this poem?",
+    "exampleKo": "이 시를 어떻게 해석하니?",
+    "level": 2
+  },
+  {
+    "id": "l2-178",
+    "word": "interrupt",
+    "pos": "동사",
+    "meaning": "방해하다",
+    "example": "Don't interrupt me.",
+    "exampleKo": "내 말을 끊지 마.",
+    "level": 2
+  },
+  {
+    "id": "l2-179",
+    "word": "invest",
+    "pos": "동사",
+    "meaning": "투자하다",
+    "example": "He invested in a small shop.",
+    "exampleKo": "그는 작은 가게에 투자했다.",
+    "level": 2
+  },
+  {
+    "id": "l2-180",
+    "word": "involve",
+    "pos": "동사",
+    "meaning": "포함하다",
+    "example": "The job involves travel.",
+    "exampleKo": "그 일은 출장이 포함된다.",
+    "level": 2
+  },
+  {
+    "id": "l2-181",
+    "word": "junior",
+    "pos": "형용사",
+    "meaning": "손아래의",
+    "example": "He is a junior member of the team.",
+    "exampleKo": "그는 팀의 후배 멤버다.",
+    "level": 2
+  },
+  {
+    "id": "l2-182",
+    "word": "justify",
+    "pos": "동사",
+    "meaning": "정당화하다",
+    "example": "Nothing can justify violence.",
+    "exampleKo": "무엇도 폭력을 정당화할 수 없다.",
+    "level": 2
+  },
+  {
+    "id": "l2-183",
+    "word": "knowledge",
+    "pos": "명사",
+    "meaning": "지식",
+    "example": "Knowledge is power.",
+    "exampleKo": "아는 것이 힘이다.",
+    "level": 2
+  },
+  {
+    "id": "l2-184",
+    "word": "labor",
+    "pos": "명사",
+    "meaning": "노동",
+    "example": "Manual labor is hard work.",
+    "exampleKo": "육체 노동은 힘든 일이다.",
+    "level": 2
+  },
+  {
+    "id": "l2-185",
+    "word": "launch",
+    "pos": "동사",
+    "meaning": "출시하다",
+    "example": "The company will launch a new phone.",
+    "exampleKo": "회사는 새 전화기를 출시할 것이다.",
+    "level": 2
+  },
+  {
+    "id": "l2-186",
+    "word": "likely",
+    "pos": "형용사",
+    "meaning": "~할 것 같은",
+    "example": "It is likely to rain.",
+    "exampleKo": "비가 올 것 같다.",
+    "level": 2
+  },
+  {
+    "id": "l2-187",
+    "word": "limit",
+    "pos": "명사",
+    "meaning": "한계",
+    "example": "There is a limit to my patience.",
+    "exampleKo": "내 인내심에도 한계가 있다.",
+    "level": 2
+  },
+  {
+    "id": "l2-188",
+    "word": "maintain",
+    "pos": "동사",
+    "meaning": "유지하다",
+    "example": "Maintain a healthy diet.",
+    "exampleKo": "건강한 식단을 유지해라.",
+    "level": 2
+  },
+  {
+    "id": "l2-189",
+    "word": "major",
+    "pos": "형용사",
+    "meaning": "주요한",
+    "example": "Traffic is a major problem.",
+    "exampleKo": "교통은 주요 문제다.",
+    "level": 2
+  },
+  {
+    "id": "l2-190",
+    "word": "massive",
+    "pos": "형용사",
+    "meaning": "거대한",
+    "example": "A massive wave hit the shore.",
+    "exampleKo": "거대한 파도가 해안을 덮쳤다.",
+    "level": 2
+  },
+  {
+    "id": "l2-191",
+    "word": "mature",
+    "pos": "형용사",
+    "meaning": "성숙한",
+    "example": "She is mature for her age.",
+    "exampleKo": "그녀는 나이에 비해 성숙하다.",
+    "level": 2
+  },
+  {
+    "id": "l2-192",
+    "word": "means",
+    "pos": "명사",
+    "meaning": "수단",
+    "example": "Email is a quick means of contact.",
+    "exampleKo": "이메일은 빠른 연락 수단이다.",
+    "level": 2
+  },
+  {
+    "id": "l2-193",
+    "word": "mention",
+    "pos": "동사",
+    "meaning": "언급하다",
+    "example": "He didn't mention the price.",
+    "exampleKo": "그는 가격을 언급하지 않았다.",
+    "level": 2
+  },
+  {
+    "id": "l2-194",
+    "word": "negative",
+    "pos": "형용사",
+    "meaning": "부정적인",
+    "example": "Avoid negative thinking.",
+    "exampleKo": "부정적인 생각을 피해라.",
+    "level": 2
+  },
+  {
+    "id": "l2-195",
+    "word": "neglect",
+    "pos": "동사",
+    "meaning": "소홀히 하다",
+    "example": "Don't neglect your health.",
+    "exampleKo": "건강을 소홀히 하지 마라.",
+    "level": 2
+  },
+  {
+    "id": "l2-196",
+    "word": "notice",
+    "pos": "동사",
+    "meaning": "알아차리다",
+    "example": "I noticed a strange smell.",
+    "exampleKo": "이상한 냄새를 알아차렸다.",
+    "level": 2
+  },
+  {
+    "id": "l2-197",
+    "word": "objective",
+    "pos": "명사",
+    "meaning": "목표",
+    "example": "Our objective is to win.",
+    "exampleKo": "우리의 목표는 이기는 것이다.",
+    "level": 2
+  },
+  {
+    "id": "l2-198",
+    "word": "observe",
+    "pos": "동사",
+    "meaning": "관찰하다",
+    "example": "Observe the birds carefully.",
+    "exampleKo": "새를 주의 깊게 관찰해 보라.",
+    "level": 2
+  },
+  {
+    "id": "l2-199",
+    "word": "obtain",
+    "pos": "동사",
+    "meaning": "얻다",
+    "example": "You can obtain a ticket online.",
+    "exampleKo": "표는 온라인으로 구할 수 있다.",
+    "level": 2
+  },
+  {
+    "id": "l2-200",
+    "word": "occupy",
+    "pos": "동사",
+    "meaning": "차지하다",
+    "example": "Books occupy half the room.",
+    "exampleKo": "책들이 방의 절반을 차지한다.",
+    "level": 2
+  },
+  {
+    "id": "l2-201",
+    "word": "occur",
+    "pos": "동사",
+    "meaning": "일어나다",
+    "example": "Accidents occur on wet roads.",
+    "exampleKo": "사고는 젖은 도로에서 일어난다.",
+    "level": 2
+  },
+  {
+    "id": "l2-202",
+    "word": "offend",
+    "pos": "동사",
+    "meaning": "기분 상하게 하다",
+    "example": "I didn't mean to offend you.",
+    "exampleKo": "기분 상하게 할 뜻은 없었어.",
+    "level": 2
+  },
+  {
+    "id": "l2-203",
+    "word": "opportunity",
+    "pos": "명사",
+    "meaning": "기회",
+    "example": "This is a great opportunity.",
+    "exampleKo": "이것은 좋은 기회다.",
+    "level": 2
+  },
+  {
+    "id": "l2-204",
+    "word": "oppose",
+    "pos": "동사",
+    "meaning": "반대하다",
+    "example": "Many people oppose the plan.",
+    "exampleKo": "많은 사람이 그 계획에 반대한다.",
+    "level": 2
+  },
+  {
+    "id": "l2-205",
+    "word": "option",
+    "pos": "명사",
+    "meaning": "선택지",
+    "example": "You have two options.",
+    "exampleKo": "두 가지 선택지가 있다.",
+    "level": 2
+  },
+  {
+    "id": "l2-206",
+    "word": "originate",
+    "pos": "동사",
+    "meaning": "유래하다",
+    "example": "The game originated in China.",
+    "exampleKo": "그 게임은 중국에서 유래했다.",
+    "level": 2
   }
 ]
