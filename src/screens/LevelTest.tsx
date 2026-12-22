@@ -24,8 +24,9 @@ export default function LevelTest({ onDone }: { onDone: (level: Level | null) =>
     const rec = recommendLevel(results)
     return (
       <main>
-        <h2>추천 단계: {rec}단계</h2>
-        <button onClick={() => onDone(rec)}>이 단계로 시작</button>
+        <p className="muted">레벨 테스트 결과</p>
+        <section className="card"><h2 className="prompt">추천 단계는 {rec}단계예요</h2></section>
+        <div className="foot"><button className="primary" onClick={() => onDone(rec)}>이 단계로 시작</button></div>
       </main>
     )
   }
@@ -33,12 +34,19 @@ export default function LevelTest({ onDone }: { onDone: (level: Level | null) =>
   if (quiz.kind !== 'choice') return null
   return (
     <main>
-      <p>레벨 테스트 {i + 1} / {quizzes.length}</p>
-      <h2>{quiz.prompt}</h2>
-      {quiz.options.map((o) => (
-        <button key={o} onClick={() => { setResults([...results, { level, correct: o === quiz.answer }]); setI(i + 1) }}>{o}</button>
-      ))}
-      <button onClick={() => onDone(null)}>건너뛰기</button>
+      <div className="top">
+        <progress value={i} max={quizzes.length} />
+        <span className="muted">{i + 1} / {quizzes.length}</span>
+      </div>
+      <section className="card">
+        <h2 className="word">{quiz.prompt}</h2>
+        <div className="options">
+          {quiz.options.map((o) => (
+            <button key={o} onClick={() => { setResults([...results, { level, correct: o === quiz.answer }]); setI(i + 1) }}>{o}</button>
+          ))}
+        </div>
+      </section>
+      <div className="foot"><button className="ghost" onClick={() => onDone(null)}>건너뛰기</button></div>
     </main>
   )
 }
