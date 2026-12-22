@@ -38,6 +38,7 @@ export default function Session({ state, update, today, onExit, pickKind = rando
   const [result, setResult] = useState<boolean | null>(null)
   const [input, setInput] = useState('')
   const [picked, setPicked] = useState('')
+  const [flag, setFlag] = useState<string[]>([]) // 이번 세션에서 헷갈려요 누른 단어: 내일 다시 복습
 
   const item = items[i]
   const word = item && wordById(item.id)
@@ -93,7 +94,7 @@ export default function Session({ state, update, today, onExit, pickKind = rando
       const d = s.doneToday.date === today ? s.doneToday : { date: today, newCount: 0, reviewCount: 0 }
       return {
         ...s,
-        cards: { ...s.cards, [word.id]: answer(prev, ok, today) },
+        cards: { ...s.cards, [word.id]: answer(prev, ok && !flag.includes(word.id), today) },
         doneToday: {
           date: today,
           newCount: d.newCount + (item.isNew ? 1 : 0),
@@ -109,7 +110,11 @@ export default function Session({ state, update, today, onExit, pickKind = rando
         <button className="x" onClick={onExit} aria-label="학습 종료">×</button>
         <progress value={i} max={items.length} />
         <span className="muted">{i + 1} / {items.length}</span>
-        <button className={`save${state.saved.includes(word.id) ? ' on' : ''}`} onClick={() => update((s) => toggleSaved(s, word.id))}>{state.saved.includes(word.id) ? '담았어요' : '헷갈려요'}</button>
+        <button className={`save${state.saved.includes(word.id) ? ' on' : ''}`} onClick={() => {
+          const on = !state.saved.includes(word.id)
+          if (on) setFlag((f) => [...f, word.id])
+          update((s) => { const n = toggleSaved(s, word.id); const c = s.cards[word.id]; return on && result !== null && c ? { ...n, cards: { ...n.cards, [word.id]: answer(c, false, today) } } : n })
+        }}>{state.saved.includes(word.id) ? '담았어요' : '헷갈려요'}</button>
       </div>
       <section className="q">
         <p className="muted">{item.retry ? '다시 도전' : KIND_LABEL[quiz.kind]}</p>

@@ -43,6 +43,16 @@ test('헷갈려요 버튼으로 정답 전에 단어장에 담고, 다시 누르
   expect(latest.saved).toEqual([])
 })
 
+test('헷갈려요를 누르고 맞혀도 내일 다시 복습된다', async () => {
+  const s = defaultState()
+  s.settings.newPerDay = 1
+  render(<Harness init={s} />)
+  const first = firstWord()
+  await userEvent.click(screen.getByText('헷갈려요'))
+  await userEvent.click(screen.getByRole('button', { name: first.meaning }))
+  expect(latest.cards[first.id]).toEqual({ id: first.id, stage: 0, due: '2026-12-24' })
+})
+
 test('틀린 카드는 큐 끝에 다시 나오고, SRS는 첫 시도만 반영된다', async () => {
   const s = defaultState()
   s.settings.newPerDay = 1
