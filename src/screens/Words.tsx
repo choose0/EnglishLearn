@@ -1,53 +1,26 @@
-import { useMemo, useState } from 'react'
+import { useState } from 'react'
 import Sheet from '../components/Sheet'
-import type { Level, Word } from '../data/types'
-import { allWords } from '../data/words'
-import type { AppState } from '../lib/store'
+import type { Word } from '../data/types'
+import { wordById } from '../data/words'
+import { toggleSaved, type AppState } from '../lib/store'
 import { speak } from '../lib/tts'
 
-const LV = ['', '중학', '고교', '토익', '원서']
-const FILTERS = ['전체', '학습중', '외움', '안 봄'] as const
-type Filter = (typeof FILTERS)[number]
+type Props = { state: AppState; update: (fn: (s: AppState) => AppState) => void }
 
-const statusOf = (s: AppState, id: string): Filter => {
-  const c = s.cards[id]
-  return !c ? '안 봄' : c.stage >= 4 ? '외움' : '학습중'
-}
-
-export default function Words({ state }: { state: AppState }) {
-  const [level, setLevel] = useState<Level>(state.settings.level)
-  const [filter, setFilter] = useState<Filter>('전체')
-  const [q, setQ] = useState('')
+export default function Words({ state, update }: Props) {
   const [open, setOpen] = useState<Word | null>(null)
-  const list = useMemo(() => {
-    const k = q.trim().toLowerCase()
-    return allWords.filter(
-      (w) => w.level === level && (filter === '전체' || statusOf(state, w.id) === filter) && (!k || w.word.toLowerCase().includes(k) || w.meaning.includes(k)),
-    )
-  }, [level, filter, q, state])
+  const list = state.saved.map(wordById).filter((w): w is Word => !!w)
   return (
     <main>
       <h2 className="title">단어장</h2>
-      <div className="seg">
-        {([1, 2, 3, 4] as Level[]).map((l) => (
-          <button key={l} className={l === level ? 'on' : ''} onClick={() => setLevel(l)}>{LV[l]}</button>
-        ))}
-      </div>
-      <input className="search" type="search" placeholder="단어 또는 뜻 검색" value={q} onChange={(e) => setQ(e.target.value)} />
-      <div className="chips">
-        {FILTERS.map((f) => (
-          <button key={f} className={f === filter ? 'on' : ''} onClick={() => setFilter(f)}>{f}</button>
-        ))}
-      </div>
-      <p className="muted">{list.length}개</p>
+      <p className="muted">틀렸거나 헷갈려서 담아 둔 단어 {list.length}개</p>
       <div className="group">
         {list.map((w) => (
           <button key={w.id} className="item word-row" onClick={() => setOpen(w)}>
             <span className="wr"><b>{w.word}</b><small>{w.meaning}</small></span>
-            <span className={`st b-${statusOf(state, w.id) === '외움' ? 'ok' : statusOf(state, w.id) === '학습중' ? 'ing' : 'new'}`}>{statusOf(state, w.id)}</span>
           </button>
         ))}
-        {list.length === 0 && <p className="empty">조건에 맞는 단어가 없어요</p>}
+        {list.length === 0 && <p className="empty">학습 중 틀리거나 '헷갈려요'를 누른 단어가 여기에 쌓여요</p>}
       </div>
       {open && (
         <Sheet onClose={() => setOpen(null)}>
@@ -56,7 +29,7 @@ export default function Words({ state }: { state: AppState }) {
           <p className="meaning">{open.meaning}</p>
           <p className="ex">{open.example}</p>
           <p className="exko">{open.exampleKo}</p>
-          {state.cards[open.id] && <p className="muted">다음 복습 {state.cards[open.id].due}</p>}
+          <button className="primary" onClick={() => { update((s) => toggleSaved(s, open.id, false)); setOpen(null) }}>단어장에서 빼기</button>
         </Sheet>
       )}
     </main>

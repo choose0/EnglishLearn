@@ -33,7 +33,7 @@ export default function App() {
   const go = (t: Tab) => setView(t)
   return (
     <>
-      {v === 'settings' ? <Settings state={state} update={update} onLevelTest={() => setView('test')} /> : v === 'words' ? <Words state={state} /> : <Home state={state} today={today} onStart={() => setView('session')} />}
+      {v === 'settings' ? <Settings state={state} update={update} onLevelTest={() => setView('test')} /> : v === 'words' ? <Words state={state} update={update} /> : <Home state={state} today={today} onStart={() => setView('session')} />}
       <Tabs active={v === 'settings' ? 'settings' : v === 'words' ? 'words' : 'home'} onGo={go} />
     </>
   )

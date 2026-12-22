@@ -25,6 +25,11 @@ describe('backup', () => {
     o.state.cards.a.stage = 'x'
     expect(() => parseBackup(JSON.stringify(o))).toThrow()
   })
+  test('saved가 없는 예전 백업도 읽힌다', () => {
+    const o = JSON.parse(exportBackup(sample()))
+    delete o.state.saved
+    expect(parseBackup(JSON.stringify(o)).saved).toEqual([])
+  })
   test('기본 설정은 {1,10,50,20:00}', () => {
     expect(defaultState().settings).toEqual({ level: 1, newPerDay: 10, reviewCap: 50, reminderTime: '20:00' })
   })

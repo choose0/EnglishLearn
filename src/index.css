@@ -96,6 +96,7 @@ progress::-moz-progress-bar { background: var(--accent); }
 .top { display: flex; align-items: center; gap: 12px; min-height: 36px; }
 .top progress { flex: 1; }
 .top .muted { white-space: nowrap; }
+.save { color: var(--accent); font-size: 14px; font-weight: 600; padding: 6px 0 6px 4px; white-space: nowrap; }
 .q { display: grid; gap: 14px; padding-top: 12px; }
 .hw { font-size: 40px; font-weight: 700; letter-spacing: -.03em; line-height: 1.15; word-break: break-word; }
 .q .hw { cursor: pointer; }

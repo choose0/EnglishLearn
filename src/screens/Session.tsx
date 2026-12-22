@@ -4,7 +4,7 @@ import type { Word } from '../data/types'
 import { buildQueue } from '../lib/queue'
 import { isCorrect, makeQuiz, type Quiz } from '../lib/quiz'
 import { answer, type Card } from '../lib/srs'
-import type { AppState } from '../lib/store'
+import { toggleSaved, type AppState } from '../lib/store'
 import { bumpStreak } from '../lib/streak'
 import { speak } from '../lib/tts'
 
@@ -90,7 +90,8 @@ export default function Session({ state, update, today, onExit, pickKind = rando
     if (item.retry) { if (!ok) setItems((a) => [...a, { id: item.id, isNew: false, retry: true }]); return }
     setStat((t) => ({ n: t.n + 1, ok: t.ok + (ok ? 1 : 0), wrong: ok ? t.wrong : [...t.wrong, word.id] }))
     if (!ok) setItems((a) => [...a, { id: item.id, isNew: false, retry: true }])
-    update((s) => {
+    update((s0) => {
+      const s = ok ? s0 : toggleSaved(s0, word.id, true) // 틀리면 단어장에 자동 저장
       const prev: Card = s.cards[word.id] ?? { id: word.id, stage: 0, due: today }
       const d = s.doneToday.date === today ? s.doneToday : { date: today, newCount: 0, reviewCount: 0 }
       return {
@@ -113,6 +114,7 @@ export default function Session({ state, update, today, onExit, pickKind = rando
         <button className="x" onClick={onExit} aria-label="학습 종료">×</button>
         <progress value={i} max={items.length} />
         <span className="muted">{i + 1} / {items.length}</span>
+        <button className="save" onClick={() => update((s) => toggleSaved(s, word.id))}>{state.saved.includes(word.id) ? '담았어요' : '헷갈려요'}</button>
       </div>
       <section className="q">
         <p className="muted">{item.retry ? '다시 도전' : KIND_LABEL[quiz.kind]}</p>

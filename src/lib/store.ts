@@ -9,6 +9,13 @@ export type AppState = {
   settings: Settings
   streak: Streak
   doneToday: { date: string; newCount: number; reviewCount: number }
+  saved: string[] // 단어장: 틀렸거나 헷갈려서 담아 둔 단어 id
+}
+
+export const toggleSaved = (s: AppState, id: string, on?: boolean): AppState => {
+  const has = s.saved.includes(id)
+  const want = on ?? !has
+  return want === has ? s : { ...s, saved: want ? [id, ...s.saved] : s.saved.filter((x) => x !== id) }
 }
 
 const KEY = 'englishlearn-state'
@@ -18,10 +25,11 @@ export const defaultState = (): AppState => ({
   settings: { level: 1, newPerDay: 10, reviewCap: 50, reminderTime: '20:00' },
   streak: { count: 0, last: '' },
   doneToday: { date: '', newCount: 0, reviewCount: 0 },
+  saved: [],
 })
 
 export async function loadState(): Promise<AppState> {
-  return (await get<AppState>(KEY)) ?? defaultState()
+  return { ...defaultState(), ...(await get<AppState>(KEY)) } // 예전 저장본엔 saved가 없어 기본값과 합친다
 }
 
 export async function saveState(s: AppState): Promise<void> {
@@ -51,5 +59,6 @@ export function parseBackup(json: string): AppState {
   if (!isNum(sk.count) || !isStr(sk.last) || !isStr(d.date) || !isNum(d.newCount) || !isNum(d.reviewCount)) {
     throw new Error('기록 데이터가 올바르지 않습니다')
   }
-  return s as unknown as AppState
+  const saved = Array.isArray(s.saved) && s.saved.every(isStr) ? (s.saved as string[]) : []
+  return { ...(s as unknown as AppState), saved }
 }
