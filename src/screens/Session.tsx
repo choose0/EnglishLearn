@@ -48,7 +48,7 @@ export default function Session({ state, update, today, onExit, pickKind = rando
   )
 
   const next = () => {
-    if (i + 1 >= items.length) update((s) => ({ ...s, streak: bumpStreak(s.streak, today) }))
+    if (i + 1 >= items.length) update((s) => ({ ...s, streak: bumpStreak(s.streak, today), done: s.done.includes(today) ? s.done : [...s.done, today] }))
     setResult(null)
     setInput('')
     setPicked('')
@@ -108,7 +108,7 @@ export default function Session({ state, update, today, onExit, pickKind = rando
         <button className="x" onClick={onExit} aria-label="학습 종료">×</button>
         <progress value={i} max={items.length} />
         <span className="muted">{i + 1} / {items.length}</span>
-        <button className="save" onClick={() => update((s) => toggleSaved(s, word.id))}>{state.saved.includes(word.id) ? '담았어요' : '헷갈려요'}</button>
+        <button className={`save${state.saved.includes(word.id) ? ' on' : ''}`} onClick={() => update((s) => toggleSaved(s, word.id))}>{state.saved.includes(word.id) ? '담았어요' : '헷갈려요'}</button>
       </div>
       <section className="q">
         <p className="muted">{item.retry ? '다시 도전' : KIND_LABEL[quiz.kind]}</p>
@@ -137,14 +137,15 @@ export default function Session({ state, update, today, onExit, pickKind = rando
       </section>
       {result !== null && (
         <div className={`fb ${result ? 'ok' : 'bad'}`} role="status">
-          <h3>{result ? '정답' : '오답'}</h3>
-          <p><b>{word.word}</b> = {word.meaning}</p>
-          {(!result || item.isNew) && (
-            <>
-              <p className="ex">{word.example}</p>
-              <p className="exko">{word.exampleKo}</p>
-            </>
-          )}
+          <h3 className="verdict">{result ? '정답' : '오답'}</h3>
+          <div className="fbword">
+            <span><b>{word.word}</b><small>{word.meaning}</small></span>
+            <button className="spk" onClick={() => speak(word.word)} aria-label="단어 발음 듣기" />
+          </div>
+          <div className="fbex">
+            <span><p className="ex">{word.example}</p><p className="exko">{word.exampleKo}</p></span>
+            <button className="spk" onClick={() => speak(word.example)} aria-label="문장 듣기" />
+          </div>
           <button className="primary" onClick={next}>다음</button>
         </div>
       )}

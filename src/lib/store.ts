@@ -8,6 +8,7 @@ export type AppState = {
   settings: Settings
   streak: Streak
   doneToday: { date: string; newCount: number; reviewCount: number }
+  done: string[] // 학습을 끝낸 날짜들 (달력용)
   saved: string[] // 단어장: 틀렸거나 헷갈려서 담아 둔 단어 id
 }
 
@@ -25,6 +26,7 @@ export const defaultState = (): AppState => ({
   streak: { count: 0, last: '' },
   doneToday: { date: '', newCount: 0, reviewCount: 0 },
   saved: [],
+  done: [],
 })
 
 export async function loadState(): Promise<AppState> {
@@ -60,5 +62,6 @@ export function parseBackup(json: string): AppState {
   }
   const saved = Array.isArray(s.saved) && s.saved.every(isStr) ? (s.saved as string[]) : []
   const { level: _old, ...settings } = st as Record<string, unknown> // 예전 백업의 level은 버린다
-  return { ...(s as unknown as AppState), settings: settings as Settings, saved }
+  const done = Array.isArray(s.done) && s.done.every(isStr) ? (s.done as string[]) : []
+  return { ...(s as unknown as AppState), settings: settings as Settings, saved, done }
 }

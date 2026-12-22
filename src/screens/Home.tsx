@@ -1,3 +1,4 @@
+import Calendar from '../components/Calendar'
 import Logo from '../components/Logo'
 import { allWords } from '../data/words'
 import { buildQueue } from '../lib/queue'
@@ -32,6 +33,7 @@ export default function Home({ state, today, onStart }: Props) {
         <p className="muted sub">{done} / {total} 완료</p>
       </div>
       <button className="primary" onClick={onStart} disabled={left === 0}>{done > 0 ? '이어서 학습' : '학습 시작'}</button>
+      <Calendar done={state.done} today={today} />
       <div className="group">
         <div className="item kv"><span>학습한 단어</span><b>{seen} / {words.length}</b></div>
         <div className="item kv"><span>외운 단어</span><b>{mastered}</b></div>

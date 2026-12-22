@@ -29,6 +29,7 @@ test('새 단어는 바로 퀴즈로 시작하고, 정답 시 카드·진행도�
   expect(latest.doneToday).toEqual({ date: today, newCount: 1, reviewCount: 0 })
   await userEvent.click(screen.getByText('다음'))
   expect(latest.streak).toEqual({ count: 1, last: today })
+  expect(latest.done).toEqual([today])
 })
 
 test('헷갈려요 버튼으로 정답 전에 단어장에 담고, 다시 누르면 뺀다', async () => {
