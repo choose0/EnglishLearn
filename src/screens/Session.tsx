@@ -49,6 +49,7 @@ export default function Session({ state, update, today, onExit, pickKind = rando
 
   const next = () => {
     if (i + 1 >= items.length) update((s) => ({ ...s, streak: bumpStreak(s.streak, today), done: s.done.includes(today) ? s.done : [...s.done, today] }))
+    if (typeof speechSynthesis !== 'undefined') speechSynthesis.cancel()
     setResult(null)
     setInput('')
     setPicked('')
@@ -117,6 +118,7 @@ export default function Session({ state, update, today, onExit, pickKind = rando
         ) : (
           <h2 className={quiz.kind === 'cloze' ? 'cloze' : 'prompt'} onClick={() => result !== null && speak(word.word)}>{quiz.prompt}</h2>
         )}
+        {quiz.kind === 'cloze' && <p className="muted">{word.exampleKo}</p>}
         {quiz.kind === 'choice' ? (
           <div className="options">
             {quiz.options.map((o) => (
