@@ -1,0 +1,137 @@
+[
+  {
+    "id": "l4-001",
+    "word": "ephemeral",
+    "pos": "형용사",
+    "meaning": "덧없는",
+    "example": "Fame can be ephemeral.",
+    "exampleKo": "명성은 덧없을 수 있다.",
+    "level": 4
+  },
+  {
+    "id": "l4-002",
+    "word": "ubiquitous",
+    "pos": "형용사",
+    "meaning": "어디에나 있는",
+    "example": "Smartphones are ubiquitous today.",
+    "exampleKo": "오늘날 스마트폰은 어디에나 있다.",
+    "level": 4
+  },
+  {
+    "id": "l4-003",
+    "word": "pragmatic",
+    "pos": "형용사",
+    "meaning": "실용적인",
+    "example": "She took a pragmatic approach to the problem.",
+    "exampleKo": "그녀는 그 문제에 실용적으로 접근했다.",
+    "level": 4
+  },
+  {
+    "id": "l4-004",
+    "word": "ambiguous",
+    "pos": "형용사",
+    "meaning": "모호한",
+    "example": "The ending of the novel is ambiguous.",
+    "exampleKo": "그 소설의 결말은 모호하다.",
+    "level": 4
+  },
+  {
+    "id": "l4-005",
+    "word": "paradox",
+    "pos": "명사",
+    "meaning": "역설",
+    "example": "It is a paradox that more choice can make us unhappy.",
+    "exampleKo": "선택지가 많을수록 불행해질 수 있다는 것은 역설이다.",
+    "level": 4
+  },
+  {
+    "id": "l4-006",
+    "word": "benevolent",
+    "pos": "형용사",
+    "meaning": "자비로운",
+    "example": "The benevolent king helped the poor.",
+    "exampleKo": "자비로운 왕은 가난한 이들을 도왔다.",
+    "level": 4
+  },
+  {
+    "id": "l4-007",
+    "word": "scrutinize",
+    "pos": "동사",
+    "meaning": "면밀히 조사하다",
+    "example": "Auditors scrutinize every transaction.",
+    "exampleKo": "감사관들은 모든 거래를 면밀히 조사한다.",
+    "level": 4
+  },
+  {
+    "id": "l4-008",
+    "word": "resilient",
+    "pos": "형용사",
+    "meaning": "회복력 있는",
+    "example": "Children are often remarkably resilient.",
+    "exampleKo": "아이들은 흔히 놀라울 만큼 회복력이 강하다.",
+    "level": 4
+  },
+  {
+    "id": "l4-009",
+    "word": "nuance",
+    "pos": "명사",
+    "meaning": "미묘한 차이",
+    "example": "The translation misses the nuance of the original.",
+    "exampleKo": "그 번역은 원문의 미묘한 뉘앙스를 놓친다.",
+    "level": 4
+  },
+  {
+    "id": "l4-010",
+    "word": "eloquent",
+    "pos": "형용사",
+    "meaning": "웅변의",
+    "example": "He gave an eloquent speech.",
+    "exampleKo": "그는 유창한 연설을 했다.",
+    "level": 4
+  },
+  {
+    "id": "l4-011",
+    "word": "dilemma",
+    "pos": "명사",
+    "meaning": "딜레마",
+    "example": "She faced a moral dilemma.",
+    "exampleKo": "그녀는 도덕적 딜레마에 직면했다.",
+    "level": 4
+  },
+  {
+    "id": "l4-012",
+    "word": "obsolete",
+    "pos": "형용사",
+    "meaning": "쓸모없어진",
+    "example": "Typewriters are now obsolete.",
+    "exampleKo": "타자기는 이제 구식이 되었다.",
+    "level": 4
+  },
+  {
+    "id": "l4-013",
+    "word": "catalyst",
+    "pos": "명사",
+    "meaning": "촉매",
+    "example": "The protest was a catalyst for change.",
+    "exampleKo": "그 시위는 변화의 촉매가 되었다.",
+    "level": 4
+  },
+  {
+    "id": "l4-014",
+    "word": "skeptical",
+    "pos": "형용사",
+    "meaning": "회의적인",
+    "example": "Scientists remain skeptical of the claim.",
+    "exampleKo": "과학자들은 그 주장에 회의적이다.",
+    "level": 4
+  },
+  {
+    "id": "l4-015",
+    "word": "meticulous",
+    "pos": "형용사",
+    "meaning": "꼼꼼한",
+    "example": "He is meticulous about his work.",
+    "exampleKo": "그는 일에 꼼꼼하다.",
+    "level": 4
+  }
+]

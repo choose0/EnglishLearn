@@ -1,0 +1,137 @@
+[
+  {
+    "id": "l1-001",
+    "word": "apple",
+    "pos": "명사",
+    "meaning": "사과",
+    "example": "I eat an apple every morning.",
+    "exampleKo": "나는 매일 아침 사과를 먹는다.",
+    "level": 1
+  },
+  {
+    "id": "l1-002",
+    "word": "happy",
+    "pos": "형용사",
+    "meaning": "행복한",
+    "example": "She looks very happy today.",
+    "exampleKo": "그녀는 오늘 매우 행복해 보인다.",
+    "level": 1
+  },
+  {
+    "id": "l1-003",
+    "word": "river",
+    "pos": "명사",
+    "meaning": "강",
+    "example": "The river is very wide here.",
+    "exampleKo": "이곳은 강폭이 매우 넓다.",
+    "level": 1
+  },
+  {
+    "id": "l1-004",
+    "word": "early",
+    "pos": "부사",
+    "meaning": "일찍",
+    "example": "He gets up early on Sundays.",
+    "exampleKo": "그는 일요일에 일찍 일어난다.",
+    "level": 1
+  },
+  {
+    "id": "l1-005",
+    "word": "borrow",
+    "pos": "동사",
+    "meaning": "빌리다",
+    "example": "Can I borrow your pen?",
+    "exampleKo": "네 펜 좀 빌려도 될까?",
+    "level": 1
+  },
+  {
+    "id": "l1-006",
+    "word": "usually",
+    "pos": "부사",
+    "meaning": "보통",
+    "example": "We usually have dinner at seven.",
+    "exampleKo": "우리는 보통 7시에 저녁을 먹는다.",
+    "level": 1
+  },
+  {
+    "id": "l1-007",
+    "word": "difficult",
+    "pos": "형용사",
+    "meaning": "어려운",
+    "example": "This question is too difficult for me.",
+    "exampleKo": "이 문제는 나에게 너무 어렵다.",
+    "level": 1
+  },
+  {
+    "id": "l1-008",
+    "word": "remember",
+    "pos": "동사",
+    "meaning": "기억하다",
+    "example": "Do you remember my name?",
+    "exampleKo": "내 이름 기억하니?",
+    "level": 1
+  },
+  {
+    "id": "l1-009",
+    "word": "library",
+    "pos": "명사",
+    "meaning": "도서관",
+    "example": "She studies at the library after school.",
+    "exampleKo": "그녀는 방과 후에 도서관에서 공부한다.",
+    "level": 1
+  },
+  {
+    "id": "l1-010",
+    "word": "weather",
+    "pos": "명사",
+    "meaning": "날씨",
+    "example": "The weather is nice today.",
+    "exampleKo": "오늘은 날씨가 좋다.",
+    "level": 1
+  },
+  {
+    "id": "l1-011",
+    "word": "visit",
+    "pos": "동사",
+    "meaning": "방문하다",
+    "example": "We will visit our grandparents this weekend.",
+    "exampleKo": "우리는 이번 주말에 조부모님을 방문할 것이다.",
+    "level": 1
+  },
+  {
+    "id": "l1-012",
+    "word": "dangerous",
+    "pos": "형용사",
+    "meaning": "위험한",
+    "example": "It is dangerous to swim here.",
+    "exampleKo": "여기서 수영하는 것은 위험하다.",
+    "level": 1
+  },
+  {
+    "id": "l1-013",
+    "word": "yesterday",
+    "pos": "부사",
+    "meaning": "어제",
+    "example": "I met him yesterday.",
+    "exampleKo": "나는 어제 그를 만났다.",
+    "level": 1
+  },
+  {
+    "id": "l1-014",
+    "word": "ticket",
+    "pos": "명사",
+    "meaning": "표",
+    "example": "I bought two tickets for the movie.",
+    "exampleKo": "나는 영화표 두 장을 샀다.",
+    "level": 1
+  },
+  {
+    "id": "l1-015",
+    "word": "wonderful",
+    "pos": "형용사",
+    "meaning": "멋진",
+    "example": "We had a wonderful time.",
+    "exampleKo": "우리는 멋진 시간을 보냈다.",
+    "level": 1
+  }
+]

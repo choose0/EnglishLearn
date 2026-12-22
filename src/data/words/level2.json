@@ -1,0 +1,137 @@
+[
+  {
+    "id": "l2-001",
+    "word": "achieve",
+    "pos": "동사",
+    "meaning": "달성하다",
+    "example": "She worked hard to achieve her goal.",
+    "exampleKo": "그녀는 목표를 달성하기 위해 열심히 노력했다.",
+    "level": 2
+  },
+  {
+    "id": "l2-002",
+    "word": "accurate",
+    "pos": "형용사",
+    "meaning": "정확한",
+    "example": "The report gives accurate information.",
+    "exampleKo": "그 보고서는 정확한 정보를 제공한다.",
+    "level": 2
+  },
+  {
+    "id": "l2-003",
+    "word": "assume",
+    "pos": "동사",
+    "meaning": "가정하다",
+    "example": "I assume that he will come.",
+    "exampleKo": "나는 그가 올 것이라고 가정한다.",
+    "level": 2
+  },
+  {
+    "id": "l2-004",
+    "word": "benefit",
+    "pos": "명사",
+    "meaning": "이익",
+    "example": "Exercise has many health benefits.",
+    "exampleKo": "운동은 건강에 많은 이점이 있다.",
+    "level": 2
+  },
+  {
+    "id": "l2-005",
+    "word": "concentrate",
+    "pos": "동사",
+    "meaning": "집중하다",
+    "example": "I cannot concentrate with this noise.",
+    "exampleKo": "이 소음 속에서는 집중할 수 없다.",
+    "level": 2
+  },
+  {
+    "id": "l2-006",
+    "word": "decrease",
+    "pos": "동사",
+    "meaning": "감소하다",
+    "example": "The number of students began to decrease.",
+    "exampleKo": "학생 수가 줄기 시작했다.",
+    "level": 2
+  },
+  {
+    "id": "l2-007",
+    "word": "evidence",
+    "pos": "명사",
+    "meaning": "증거",
+    "example": "There is no evidence to support his claim.",
+    "exampleKo": "그의 주장을 뒷받침할 증거가 없다.",
+    "level": 2
+  },
+  {
+    "id": "l2-008",
+    "word": "fundamental",
+    "pos": "형용사",
+    "meaning": "근본적인",
+    "example": "Honesty is fundamental to trust.",
+    "exampleKo": "정직은 신뢰의 근본이다.",
+    "level": 2
+  },
+  {
+    "id": "l2-009",
+    "word": "generate",
+    "pos": "동사",
+    "meaning": "생성하다",
+    "example": "Wind turbines generate electricity.",
+    "exampleKo": "풍력 터빈은 전기를 만든다.",
+    "level": 2
+  },
+  {
+    "id": "l2-010",
+    "word": "isolate",
+    "pos": "동사",
+    "meaning": "고립시키다",
+    "example": "The patient was isolated from others.",
+    "exampleKo": "환자는 다른 사람들로부터 격리되었다.",
+    "level": 2
+  },
+  {
+    "id": "l2-011",
+    "word": "moderate",
+    "pos": "형용사",
+    "meaning": "적당한",
+    "example": "He enjoys moderate exercise.",
+    "exampleKo": "그는 적당한 운동을 즐긴다.",
+    "level": 2
+  },
+  {
+    "id": "l2-012",
+    "word": "obstacle",
+    "pos": "명사",
+    "meaning": "장애물",
+    "example": "Fear is the biggest obstacle to success.",
+    "exampleKo": "두려움은 성공의 가장 큰 장애물이다.",
+    "level": 2
+  },
+  {
+    "id": "l2-013",
+    "word": "reluctant",
+    "pos": "형용사",
+    "meaning": "꺼리는",
+    "example": "She was reluctant to speak in public.",
+    "exampleKo": "그녀는 사람들 앞에서 말하기를 꺼렸다.",
+    "level": 2
+  },
+  {
+    "id": "l2-014",
+    "word": "strategy",
+    "pos": "명사",
+    "meaning": "전략",
+    "example": "We need a new strategy.",
+    "exampleKo": "우리는 새로운 전략이 필요하다.",
+    "level": 2
+  },
+  {
+    "id": "l2-015",
+    "word": "tolerate",
+    "pos": "동사",
+    "meaning": "참다",
+    "example": "I cannot tolerate rude behavior.",
+    "exampleKo": "나는 무례한 행동을 참을 수 없다.",
+    "level": 2
+  }
+]
