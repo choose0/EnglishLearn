@@ -1,0 +1,28 @@
+import { allWords } from '../data/words'
+import { buildQueue } from '../lib/queue'
+import { addDays } from '../lib/srs'
+import type { AppState } from '../lib/store'
+
+const LEVELS = ['', '중학 기초', '고교', '토익', '교양·원서']
+
+type Props = { state: AppState; today: string; onStart: () => void; onSettings: () => void }
+
+export default function Home({ state, today, onStart, onSettings }: Props) {
+  const q = buildQueue(state, allWords, today)
+  const d = state.doneToday.date === today ? state.doneToday : { newCount: 0, reviewCount: 0 }
+  const done = d.newCount + d.reviewCount
+  const total = done + q.review.length + q.fresh.length
+  // 어제까지 이어진 스트릭만 표시 (오늘·어제가 아니면 이미 끊김)
+  const alive = state.streak.last === today || state.streak.last === addDays(today, -1)
+  return (
+    <main>
+      <h1>🔥 {alive ? state.streak.count : 0}일 연속</h1>
+      <p>현재 단계: {LEVELS[state.settings.level]}</p>
+      <p>오늘 할 것: 복습 {q.review.length} + 새 단어 {q.fresh.length}</p>
+      <progress value={done} max={total || 1} />
+      <p>{done} / {total}</p>
+      <button onClick={onStart} disabled={q.review.length + q.fresh.length === 0}>시작하기</button>
+      <button onClick={onSettings}>설정</button>
+    </main>
+  )
+}
