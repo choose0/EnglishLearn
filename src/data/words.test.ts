@@ -13,6 +13,10 @@ describe('words data', () => {
   test('id 중복이 없다', () => {
     expect(new Set(allWords.map((w) => w.id)).size).toBe(allWords.length)
   })
+  test('단어(대소문자 무시)가 단계 간에도 중복되지 않는다', () => {
+    const words = allWords.map((w) => w.word.toLowerCase())
+    expect(words.filter((w, i) => words.indexOf(w) !== i)).toEqual([])
+  })
   test('예문에 단어가 (대소문자 무시) 포함된다', () => {
     for (const w of allWords) {
       expect(w.example.toLowerCase(), w.id).toContain(w.word.toLowerCase())

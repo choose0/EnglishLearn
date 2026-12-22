@@ -133,5 +133,1436 @@
     "example": "Subscribe to our newsletter for updates.",
     "exampleKo": "소식을 받으려면 뉴스레터를 구독하세요.",
     "level": 3
+  },
+  {
+    "id": "l3-016",
+    "word": "accommodate",
+    "pos": "동사",
+    "meaning": "수용하다",
+    "example": "The hotel can accommodate 200 guests.",
+    "exampleKo": "그 호텔은 200명을 수용할 수 있다.",
+    "level": 3
+  },
+  {
+    "id": "l3-017",
+    "word": "accountant",
+    "pos": "명사",
+    "meaning": "회계사",
+    "example": "Our accountant prepares the tax forms.",
+    "exampleKo": "우리 회계사가 세금 서류를 작성한다.",
+    "level": 3
+  },
+  {
+    "id": "l3-018",
+    "word": "acquire",
+    "pos": "동사",
+    "meaning": "인수하다, 얻다",
+    "example": "The firm plans to acquire a rival.",
+    "exampleKo": "그 회사는 경쟁사를 인수할 계획이다.",
+    "level": 3
+  },
+  {
+    "id": "l3-019",
+    "word": "adjacent",
+    "pos": "형용사",
+    "meaning": "인접한",
+    "example": "The office is adjacent to the bank.",
+    "exampleKo": "사무실은 은행 옆에 있다.",
+    "level": 3
+  },
+  {
+    "id": "l3-020",
+    "word": "administration",
+    "pos": "명사",
+    "meaning": "행정",
+    "example": "She works in hospital administration.",
+    "exampleKo": "그녀는 병원 행정 일을 한다.",
+    "level": 3
+  },
+  {
+    "id": "l3-021",
+    "word": "advertise",
+    "pos": "동사",
+    "meaning": "광고하다",
+    "example": "They advertise on the radio.",
+    "exampleKo": "그들은 라디오에 광고한다.",
+    "level": 3
+  },
+  {
+    "id": "l3-022",
+    "word": "affordable",
+    "pos": "형용사",
+    "meaning": "가격이 적당한",
+    "example": "We offer affordable prices.",
+    "exampleKo": "저렴한 가격을 제공합니다.",
+    "level": 3
+  },
+  {
+    "id": "l3-023",
+    "word": "allocate",
+    "pos": "동사",
+    "meaning": "할당하다",
+    "example": "The manager allocated funds to marketing.",
+    "exampleKo": "관리자가 마케팅에 자금을 배정했다.",
+    "level": 3
+  },
+  {
+    "id": "l3-024",
+    "word": "amend",
+    "pos": "동사",
+    "meaning": "수정하다",
+    "example": "The contract was amended last week.",
+    "exampleKo": "계약서가 지난주에 수정되었다.",
+    "level": 3
+  },
+  {
+    "id": "l3-025",
+    "word": "announcement",
+    "pos": "명사",
+    "meaning": "공지",
+    "example": "Please listen to this announcement.",
+    "exampleKo": "이 안내 방송을 들어 주세요.",
+    "level": 3
+  },
+  {
+    "id": "l3-026",
+    "word": "anticipate",
+    "pos": "동사",
+    "meaning": "예상하다",
+    "example": "We anticipate strong sales.",
+    "exampleKo": "우리는 강한 매출을 예상한다.",
+    "level": 3
+  },
+  {
+    "id": "l3-027",
+    "word": "appliance",
+    "pos": "명사",
+    "meaning": "가전제품",
+    "example": "The store sells kitchen appliances.",
+    "exampleKo": "그 가게는 주방 가전을 판다.",
+    "level": 3
+  },
+  {
+    "id": "l3-028",
+    "word": "appointment",
+    "pos": "명사",
+    "meaning": "약속",
+    "example": "I have an appointment at three.",
+    "exampleKo": "3시에 약속이 있다.",
+    "level": 3
+  },
+  {
+    "id": "l3-029",
+    "word": "approval",
+    "pos": "명사",
+    "meaning": "승인",
+    "example": "We need your approval first.",
+    "exampleKo": "먼저 당신의 승인이 필요합니다.",
+    "level": 3
+  },
+  {
+    "id": "l3-030",
+    "word": "assemble",
+    "pos": "동사",
+    "meaning": "조립하다",
+    "example": "Workers assemble the parts by hand.",
+    "exampleKo": "직원들이 부품을 손으로 조립한다.",
+    "level": 3
+  },
+  {
+    "id": "l3-031",
+    "word": "assign",
+    "pos": "동사",
+    "meaning": "배정하다",
+    "example": "The manager assigned me a new task.",
+    "exampleKo": "매니저가 나에게 새 업무를 맡겼다.",
+    "level": 3
+  },
+  {
+    "id": "l3-032",
+    "word": "assistant",
+    "pos": "명사",
+    "meaning": "보조원",
+    "example": "My assistant will call you back.",
+    "exampleKo": "제 비서가 다시 전화드릴 겁니다.",
+    "level": 3
+  },
+  {
+    "id": "l3-034",
+    "word": "attendance",
+    "pos": "명사",
+    "meaning": "출석",
+    "example": "Attendance at the meeting is required.",
+    "exampleKo": "회의 참석은 필수입니다.",
+    "level": 3
+  },
+  {
+    "id": "l3-035",
+    "word": "audit",
+    "pos": "명사",
+    "meaning": "감사",
+    "example": "The annual audit begins next week.",
+    "exampleKo": "연례 감사가 다음 주에 시작된다.",
+    "level": 3
+  },
+  {
+    "id": "l3-036",
+    "word": "authorize",
+    "pos": "동사",
+    "meaning": "승인하다",
+    "example": "Only managers can authorize payments.",
+    "exampleKo": "관리자만 결제를 승인할 수 있다.",
+    "level": 3
+  },
+  {
+    "id": "l3-037",
+    "word": "banquet",
+    "pos": "명사",
+    "meaning": "연회",
+    "example": "The banquet will be held on Friday.",
+    "exampleKo": "연회는 금요일에 열린다.",
+    "level": 3
+  },
+  {
+    "id": "l3-039",
+    "word": "bid",
+    "pos": "명사",
+    "meaning": "입찰",
+    "example": "They submitted a bid for the project.",
+    "exampleKo": "그들은 프로젝트에 입찰서를 냈다.",
+    "level": 3
+  },
+  {
+    "id": "l3-040",
+    "word": "booth",
+    "pos": "명사",
+    "meaning": "부스",
+    "example": "Visit our booth at the fair.",
+    "exampleKo": "박람회에서 우리 부스를 방문하세요.",
+    "level": 3
+  },
+  {
+    "id": "l3-041",
+    "word": "brochure",
+    "pos": "명사",
+    "meaning": "안내 책자",
+    "example": "Take a brochure on your way out.",
+    "exampleKo": "나가시는 길에 안내 책자를 가져가세요.",
+    "level": 3
+  },
+  {
+    "id": "l3-042",
+    "word": "budget",
+    "pos": "명사",
+    "meaning": "예산",
+    "example": "We are over budget this month.",
+    "exampleKo": "이번 달은 예산을 초과했다.",
+    "level": 3
+  },
+  {
+    "id": "l3-043",
+    "word": "cancel",
+    "pos": "동사",
+    "meaning": "취소하다",
+    "example": "I need to cancel my reservation.",
+    "exampleKo": "예약을 취소해야 한다.",
+    "level": 3
+  },
+  {
+    "id": "l3-044",
+    "word": "candidate",
+    "pos": "명사",
+    "meaning": "후보자",
+    "example": "The best candidate will be hired.",
+    "exampleKo": "최고의 후보자가 채용될 것이다.",
+    "level": 3
+  },
+  {
+    "id": "l3-045",
+    "word": "catering",
+    "pos": "명사",
+    "meaning": "출장 요리",
+    "example": "We ordered catering for the party.",
+    "exampleKo": "파티를 위해 케이터링을 주문했다.",
+    "level": 3
+  },
+  {
+    "id": "l3-046",
+    "word": "cautious",
+    "pos": "형용사",
+    "meaning": "신중한",
+    "example": "Be cautious when signing contracts.",
+    "exampleKo": "계약서에 서명할 때는 신중하라.",
+    "level": 3
+  },
+  {
+    "id": "l3-047",
+    "word": "certificate",
+    "pos": "명사",
+    "meaning": "증명서",
+    "example": "She received a training certificate.",
+    "exampleKo": "그녀는 교육 수료증을 받았다.",
+    "level": 3
+  },
+  {
+    "id": "l3-048",
+    "word": "client",
+    "pos": "명사",
+    "meaning": "고객",
+    "example": "The client approved the design.",
+    "exampleKo": "고객이 디자인을 승인했다.",
+    "level": 3
+  },
+  {
+    "id": "l3-049",
+    "word": "collaborate",
+    "pos": "동사",
+    "meaning": "협력하다",
+    "example": "Our teams collaborate on the project.",
+    "exampleKo": "우리 팀들이 프로젝트에서 협업한다.",
+    "level": 3
+  },
+  {
+    "id": "l3-050",
+    "word": "commute",
+    "pos": "동사",
+    "meaning": "통근하다",
+    "example": "I commute by subway.",
+    "exampleKo": "나는 지하철로 통근한다.",
+    "level": 3
+  },
+  {
+    "id": "l3-051",
+    "word": "competitor",
+    "pos": "명사",
+    "meaning": "경쟁자",
+    "example": "Our competitor lowered its prices.",
+    "exampleKo": "경쟁사가 가격을 내렸다.",
+    "level": 3
+  },
+  {
+    "id": "l3-052",
+    "word": "complaint",
+    "pos": "명사",
+    "meaning": "불만",
+    "example": "We received a complaint from a customer.",
+    "exampleKo": "고객의 불만이 접수되었다.",
+    "level": 3
+  },
+  {
+    "id": "l3-053",
+    "word": "complimentary",
+    "pos": "형용사",
+    "meaning": "무료의",
+    "example": "Breakfast is complimentary.",
+    "exampleKo": "아침 식사는 무료입니다.",
+    "level": 3
+  },
+  {
+    "id": "l3-054",
+    "word": "comply",
+    "pos": "동사",
+    "meaning": "따르다",
+    "example": "All staff must comply with the rules.",
+    "exampleKo": "모든 직원은 규정을 따라야 한다.",
+    "level": 3
+  },
+  {
+    "id": "l3-055",
+    "word": "conference",
+    "pos": "명사",
+    "meaning": "회의",
+    "example": "The conference starts at nine.",
+    "exampleKo": "회의는 9시에 시작한다.",
+    "level": 3
+  },
+  {
+    "id": "l3-056",
+    "word": "confidential",
+    "pos": "형용사",
+    "meaning": "기밀의",
+    "example": "This file is confidential.",
+    "exampleKo": "이 파일은 기밀이다.",
+    "level": 3
+  },
+  {
+    "id": "l3-057",
+    "word": "consultant",
+    "pos": "명사",
+    "meaning": "컨설턴트",
+    "example": "We hired a consultant.",
+    "exampleKo": "우리는 컨설턴트를 고용했다.",
+    "level": 3
+  },
+  {
+    "id": "l3-058",
+    "word": "contract",
+    "pos": "명사",
+    "meaning": "계약서",
+    "example": "Please sign the contract here.",
+    "exampleKo": "여기에 계약서에 서명해 주세요.",
+    "level": 3
+  },
+  {
+    "id": "l3-059",
+    "word": "convention",
+    "pos": "명사",
+    "meaning": "대회",
+    "example": "The convention draws thousands of visitors.",
+    "exampleKo": "그 대회는 수천 명의 방문객을 끈다.",
+    "level": 3
+  },
+  {
+    "id": "l3-060",
+    "word": "coordinate",
+    "pos": "동사",
+    "meaning": "조율하다",
+    "example": "She coordinates the schedules.",
+    "exampleKo": "그녀는 일정을 조율한다.",
+    "level": 3
+  },
+  {
+    "id": "l3-061",
+    "word": "corporation",
+    "pos": "명사",
+    "meaning": "기업",
+    "example": "It is a large corporation.",
+    "exampleKo": "그곳은 대기업이다.",
+    "level": 3
+  },
+  {
+    "id": "l3-062",
+    "word": "courier",
+    "pos": "명사",
+    "meaning": "택배원",
+    "example": "The courier delivered the package.",
+    "exampleKo": "택배원이 소포를 배달했다.",
+    "level": 3
+  },
+  {
+    "id": "l3-063",
+    "word": "curriculum",
+    "pos": "명사",
+    "meaning": "교육과정",
+    "example": "The school updated its curriculum.",
+    "exampleKo": "학교는 교육과정을 개정했다.",
+    "level": 3
+  },
+  {
+    "id": "l3-064",
+    "word": "customer",
+    "pos": "명사",
+    "meaning": "고객",
+    "example": "Every customer gets a free gift.",
+    "exampleKo": "모든 고객이 사은품을 받는다.",
+    "level": 3
+  },
+  {
+    "id": "l3-065",
+    "word": "damaged",
+    "pos": "형용사",
+    "meaning": "손상된",
+    "example": "The package arrived damaged.",
+    "exampleKo": "소포가 파손된 채 도착했다.",
+    "level": 3
+  },
+  {
+    "id": "l3-066",
+    "word": "delegate",
+    "pos": "동사",
+    "meaning": "위임하다",
+    "example": "A good leader knows how to delegate.",
+    "exampleKo": "좋은 리더는 위임할 줄 안다.",
+    "level": 3
+  },
+  {
+    "id": "l3-067",
+    "word": "delivery",
+    "pos": "명사",
+    "meaning": "배송",
+    "example": "Delivery takes three days.",
+    "exampleKo": "배송에는 3일이 걸린다.",
+    "level": 3
+  },
+  {
+    "id": "l3-068",
+    "word": "department",
+    "pos": "명사",
+    "meaning": "부서",
+    "example": "She works in the sales department.",
+    "exampleKo": "그녀는 영업부에서 일한다.",
+    "level": 3
+  },
+  {
+    "id": "l3-069",
+    "word": "deposit",
+    "pos": "명사",
+    "meaning": "보증금",
+    "example": "You must pay a deposit.",
+    "exampleKo": "보증금을 내셔야 합니다.",
+    "level": 3
+  },
+  {
+    "id": "l3-070",
+    "word": "directory",
+    "pos": "명사",
+    "meaning": "안내판, 명부",
+    "example": "Check the building directory.",
+    "exampleKo": "건물 안내판을 확인하세요.",
+    "level": 3
+  },
+  {
+    "id": "l3-071",
+    "word": "discount",
+    "pos": "명사",
+    "meaning": "할인",
+    "example": "You get a ten percent discount.",
+    "exampleKo": "10퍼센트 할인을 받는다.",
+    "level": 3
+  },
+  {
+    "id": "l3-073",
+    "word": "dividend",
+    "pos": "명사",
+    "meaning": "배당금",
+    "example": "Shareholders received a dividend.",
+    "exampleKo": "주주들이 배당금을 받았다.",
+    "level": 3
+  },
+  {
+    "id": "l3-074",
+    "word": "domestic",
+    "pos": "형용사",
+    "meaning": "국내의",
+    "example": "The airline operates domestic flights.",
+    "exampleKo": "그 항공사는 국내선을 운영한다.",
+    "level": 3
+  },
+  {
+    "id": "l3-075",
+    "word": "durable",
+    "pos": "형용사",
+    "meaning": "내구성 있는",
+    "example": "The bag is light and durable.",
+    "exampleKo": "그 가방은 가볍고 튼튼하다.",
+    "level": 3
+  },
+  {
+    "id": "l3-076",
+    "word": "efficient",
+    "pos": "형용사",
+    "meaning": "효율적인",
+    "example": "The new system is more efficient.",
+    "exampleKo": "새 시스템이 더 효율적이다.",
+    "level": 3
+  },
+  {
+    "id": "l3-077",
+    "word": "eligible",
+    "pos": "형용사",
+    "meaning": "자격이 있는",
+    "example": "You are eligible for a refund.",
+    "exampleKo": "환불받을 자격이 됩니다.",
+    "level": 3
+  },
+  {
+    "id": "l3-078",
+    "word": "employee",
+    "pos": "명사",
+    "meaning": "직원",
+    "example": "The company has 300 employees.",
+    "exampleKo": "그 회사는 직원이 300명이다.",
+    "level": 3
+  },
+  {
+    "id": "l3-079",
+    "word": "enclose",
+    "pos": "동사",
+    "meaning": "동봉하다",
+    "example": "I enclosed a copy of the receipt.",
+    "exampleKo": "영수증 사본을 동봉했습니다.",
+    "level": 3
+  },
+  {
+    "id": "l3-080",
+    "word": "enroll",
+    "pos": "동사",
+    "meaning": "등록하다",
+    "example": "She enrolled in a design course.",
+    "exampleKo": "그녀는 디자인 강좌에 등록했다.",
+    "level": 3
+  },
+  {
+    "id": "l3-083",
+    "word": "executive",
+    "pos": "명사",
+    "meaning": "임원",
+    "example": "The executives met on Monday.",
+    "exampleKo": "임원들이 월요일에 모였다.",
+    "level": 3
+  },
+  {
+    "id": "l3-084",
+    "word": "expire",
+    "pos": "동사",
+    "meaning": "만료되다",
+    "example": "My passport will expire in May.",
+    "exampleKo": "내 여권은 5월에 만료된다.",
+    "level": 3
+  },
+  {
+    "id": "l3-085",
+    "word": "expertise",
+    "pos": "명사",
+    "meaning": "전문 지식",
+    "example": "We value her expertise.",
+    "exampleKo": "우리는 그녀의 전문성을 높이 산다.",
+    "level": 3
+  },
+  {
+    "id": "l3-086",
+    "word": "fare",
+    "pos": "명사",
+    "meaning": "요금",
+    "example": "The bus fare is two dollars.",
+    "exampleKo": "버스 요금은 2달러다.",
+    "level": 3
+  },
+  {
+    "id": "l3-087",
+    "word": "feedback",
+    "pos": "명사",
+    "meaning": "피드백",
+    "example": "We welcome your feedback.",
+    "exampleKo": "여러분의 의견을 환영합니다.",
+    "level": 3
+  },
+  {
+    "id": "l3-088",
+    "word": "fiscal",
+    "pos": "형용사",
+    "meaning": "회계의",
+    "example": "The fiscal year ends in March.",
+    "exampleKo": "회계연도는 3월에 끝난다.",
+    "level": 3
+  },
+  {
+    "id": "l3-089",
+    "word": "fluctuate",
+    "pos": "동사",
+    "meaning": "변동하다",
+    "example": "Prices fluctuate during the year.",
+    "exampleKo": "가격은 연중 변동한다.",
+    "level": 3
+  },
+  {
+    "id": "l3-090",
+    "word": "forecast",
+    "pos": "명사",
+    "meaning": "예보, 예측",
+    "example": "The sales forecast looks good.",
+    "exampleKo": "매출 전망이 좋다.",
+    "level": 3
+  },
+  {
+    "id": "l3-091",
+    "word": "franchise",
+    "pos": "명사",
+    "meaning": "가맹점",
+    "example": "He owns a coffee franchise.",
+    "exampleKo": "그는 커피 가맹점을 운영한다.",
+    "level": 3
+  },
+  {
+    "id": "l3-092",
+    "word": "furnish",
+    "pos": "동사",
+    "meaning": "비치하다",
+    "example": "The room is furnished with a desk.",
+    "exampleKo": "방에는 책상이 비치되어 있다.",
+    "level": 3
+  },
+  {
+    "id": "l3-093",
+    "word": "gadget",
+    "pos": "명사",
+    "meaning": "소형 기기",
+    "example": "He loves new gadgets.",
+    "exampleKo": "그는 새로운 기기를 좋아한다.",
+    "level": 3
+  },
+  {
+    "id": "l3-095",
+    "word": "headquarters",
+    "pos": "명사",
+    "meaning": "본사",
+    "example": "The headquarters is in Seoul.",
+    "exampleKo": "본사는 서울에 있다.",
+    "level": 3
+  },
+  {
+    "id": "l3-096",
+    "word": "hire",
+    "pos": "동사",
+    "meaning": "고용하다",
+    "example": "We plan to hire two engineers.",
+    "exampleKo": "엔지니어 두 명을 채용할 계획이다.",
+    "level": 3
+  },
+  {
+    "id": "l3-097",
+    "word": "incentive",
+    "pos": "명사",
+    "meaning": "인센티브",
+    "example": "Bonuses are an incentive to work hard.",
+    "exampleKo": "보너스는 열심히 일하게 하는 동기다.",
+    "level": 3
+  },
+  {
+    "id": "l3-098",
+    "word": "income",
+    "pos": "명사",
+    "meaning": "소득",
+    "example": "Her income rose last year.",
+    "exampleKo": "그녀의 소득이 작년에 올랐다.",
+    "level": 3
+  },
+  {
+    "id": "l3-099",
+    "word": "incorporate",
+    "pos": "동사",
+    "meaning": "통합하다",
+    "example": "We incorporated your ideas.",
+    "exampleKo": "당신의 아이디어를 반영했습니다.",
+    "level": 3
+  },
+  {
+    "id": "l3-100",
+    "word": "insurance",
+    "pos": "명사",
+    "meaning": "보험",
+    "example": "Do you have health insurance?",
+    "exampleKo": "건강보험 있으세요?",
+    "level": 3
+  },
+  {
+    "id": "l3-101",
+    "word": "interview",
+    "pos": "명사",
+    "meaning": "면접",
+    "example": "I have a job interview tomorrow.",
+    "exampleKo": "내일 면접이 있다.",
+    "level": 3
+  },
+  {
+    "id": "l3-102",
+    "word": "itinerary",
+    "pos": "명사",
+    "meaning": "여행 일정",
+    "example": "Here is your travel itinerary.",
+    "exampleKo": "여행 일정표입니다.",
+    "level": 3
+  },
+  {
+    "id": "l3-103",
+    "word": "layoff",
+    "pos": "명사",
+    "meaning": "해고",
+    "example": "The layoff affected fifty workers.",
+    "exampleKo": "해고로 50명이 영향을 받았다.",
+    "level": 3
+  },
+  {
+    "id": "l3-104",
+    "word": "lease",
+    "pos": "명사",
+    "meaning": "임대차 계약",
+    "example": "The lease expires in June.",
+    "exampleKo": "임대 계약은 6월에 끝난다.",
+    "level": 3
+  },
+  {
+    "id": "l3-105",
+    "word": "liable",
+    "pos": "형용사",
+    "meaning": "책임이 있는",
+    "example": "The company is liable for damages.",
+    "exampleKo": "회사는 손해에 책임이 있다.",
+    "level": 3
+  },
+  {
+    "id": "l3-106",
+    "word": "logistics",
+    "pos": "명사",
+    "meaning": "물류",
+    "example": "She works in logistics.",
+    "exampleKo": "그녀는 물류 일을 한다.",
+    "level": 3
+  },
+  {
+    "id": "l3-107",
+    "word": "maintenance",
+    "pos": "명사",
+    "meaning": "유지 보수",
+    "example": "The elevator is under maintenance.",
+    "exampleKo": "엘리베이터가 점검 중이다.",
+    "level": 3
+  },
+  {
+    "id": "l3-108",
+    "word": "manufacture",
+    "pos": "동사",
+    "meaning": "제조하다",
+    "example": "They manufacture car parts.",
+    "exampleKo": "그들은 자동차 부품을 제조한다.",
+    "level": 3
+  },
+  {
+    "id": "l3-109",
+    "word": "merchandise",
+    "pos": "명사",
+    "meaning": "상품",
+    "example": "The store sells sports merchandise.",
+    "exampleKo": "그 가게는 스포츠 상품을 판다.",
+    "level": 3
+  },
+  {
+    "id": "l3-110",
+    "word": "negotiate",
+    "pos": "동사",
+    "meaning": "협상하다",
+    "example": "We negotiated a better price.",
+    "exampleKo": "우리는 더 좋은 가격을 협상했다.",
+    "level": 3
+  },
+  {
+    "id": "l3-111",
+    "word": "notify",
+    "pos": "동사",
+    "meaning": "통지하다",
+    "example": "We will notify you by email.",
+    "exampleKo": "이메일로 알려 드리겠습니다.",
+    "level": 3
+  },
+  {
+    "id": "l3-112",
+    "word": "obligation",
+    "pos": "명사",
+    "meaning": "의무",
+    "example": "You have no obligation to buy.",
+    "exampleKo": "구매 의무는 없습니다.",
+    "level": 3
+  },
+  {
+    "id": "l3-113",
+    "word": "occupancy",
+    "pos": "명사",
+    "meaning": "입주율",
+    "example": "Hotel occupancy is high in summer.",
+    "exampleKo": "여름에는 호텔 투숙률이 높다.",
+    "level": 3
+  },
+  {
+    "id": "l3-114",
+    "word": "operate",
+    "pos": "동사",
+    "meaning": "운영하다",
+    "example": "The shop operates seven days a week.",
+    "exampleKo": "그 가게는 주 7일 운영한다.",
+    "level": 3
+  },
+  {
+    "id": "l3-115",
+    "word": "order",
+    "pos": "명사",
+    "meaning": "주문",
+    "example": "Your order has been shipped.",
+    "exampleKo": "주문하신 상품이 발송되었습니다.",
+    "level": 3
+  },
+  {
+    "id": "l3-116",
+    "word": "outstanding",
+    "pos": "형용사",
+    "meaning": "미지급의, 뛰어난",
+    "example": "You have an outstanding balance.",
+    "exampleKo": "미납 잔액이 있습니다.",
+    "level": 3
+  },
+  {
+    "id": "l3-117",
+    "word": "overdue",
+    "pos": "형용사",
+    "meaning": "연체된",
+    "example": "The library book is overdue.",
+    "exampleKo": "도서관 책이 연체되었다.",
+    "level": 3
+  },
+  {
+    "id": "l3-118",
+    "word": "participate",
+    "pos": "동사",
+    "meaning": "참가하다",
+    "example": "Please participate in the survey.",
+    "exampleKo": "설문에 참여해 주세요.",
+    "level": 3
+  },
+  {
+    "id": "l3-119",
+    "word": "payroll",
+    "pos": "명사",
+    "meaning": "급여 명부",
+    "example": "Payroll is processed monthly.",
+    "exampleKo": "급여는 매달 처리된다.",
+    "level": 3
+  },
+  {
+    "id": "l3-120",
+    "word": "permit",
+    "pos": "명사",
+    "meaning": "허가증",
+    "example": "You need a permit to park here.",
+    "exampleKo": "여기 주차하려면 허가증이 필요하다.",
+    "level": 3
+  },
+  {
+    "id": "l3-121",
+    "word": "personnel",
+    "pos": "명사",
+    "meaning": "인원",
+    "example": "Only authorized personnel may enter.",
+    "exampleKo": "허가된 직원만 들어올 수 있다.",
+    "level": 3
+  },
+  {
+    "id": "l3-122",
+    "word": "policy",
+    "pos": "명사",
+    "meaning": "정책",
+    "example": "Read the refund policy.",
+    "exampleKo": "환불 정책을 읽어 보세요.",
+    "level": 3
+  },
+  {
+    "id": "l3-123",
+    "word": "portfolio",
+    "pos": "명사",
+    "meaning": "포트폴리오",
+    "example": "She showed her design portfolio.",
+    "exampleKo": "그녀는 디자인 포트폴리오를 보여 주었다.",
+    "level": 3
+  },
+  {
+    "id": "l3-124",
+    "word": "predict",
+    "pos": "동사",
+    "meaning": "예측하다",
+    "example": "Experts predict higher prices.",
+    "exampleKo": "전문가들은 가격 상승을 예측한다.",
+    "level": 3
+  },
+  {
+    "id": "l3-125",
+    "word": "premium",
+    "pos": "명사",
+    "meaning": "할증료",
+    "example": "Pay a monthly premium.",
+    "exampleKo": "매달 보험료를 내세요.",
+    "level": 3
+  },
+  {
+    "id": "l3-126",
+    "word": "prescription",
+    "pos": "명사",
+    "meaning": "처방전",
+    "example": "Take this prescription to the pharmacy.",
+    "exampleKo": "이 처방전을 약국에 가져가세요.",
+    "level": 3
+  },
+  {
+    "id": "l3-127",
+    "word": "priority",
+    "pos": "명사",
+    "meaning": "우선순위",
+    "example": "Safety is our top priority.",
+    "exampleKo": "안전이 최우선이다.",
+    "level": 3
+  },
+  {
+    "id": "l3-128",
+    "word": "procedure",
+    "pos": "명사",
+    "meaning": "절차",
+    "example": "Follow the safety procedure.",
+    "exampleKo": "안전 절차를 따르세요.",
+    "level": 3
+  },
+  {
+    "id": "l3-129",
+    "word": "proceed",
+    "pos": "동사",
+    "meaning": "진행하다",
+    "example": "Please proceed to gate five.",
+    "exampleKo": "5번 게이트로 가세요.",
+    "level": 3
+  },
+  {
+    "id": "l3-130",
+    "word": "productivity",
+    "pos": "명사",
+    "meaning": "생산성",
+    "example": "The new tool increased productivity.",
+    "exampleKo": "새 도구가 생산성을 높였다.",
+    "level": 3
+  },
+  {
+    "id": "l3-131",
+    "word": "profit",
+    "pos": "명사",
+    "meaning": "이익",
+    "example": "The shop made a good profit.",
+    "exampleKo": "그 가게는 좋은 이익을 냈다.",
+    "level": 3
+  },
+  {
+    "id": "l3-132",
+    "word": "promote",
+    "pos": "동사",
+    "meaning": "승진시키다, 홍보하다",
+    "example": "She was promoted to manager.",
+    "exampleKo": "그녀는 매니저로 승진했다.",
+    "level": 3
+  },
+  {
+    "id": "l3-133",
+    "word": "proposal",
+    "pos": "명사",
+    "meaning": "제안서",
+    "example": "We submitted a proposal.",
+    "exampleKo": "우리는 제안서를 제출했다.",
+    "level": 3
+  },
+  {
+    "id": "l3-134",
+    "word": "purchase",
+    "pos": "동사",
+    "meaning": "구매하다",
+    "example": "You can purchase tickets online.",
+    "exampleKo": "표는 온라인으로 구매할 수 있다.",
+    "level": 3
+  },
+  {
+    "id": "l3-135",
+    "word": "qualify",
+    "pos": "동사",
+    "meaning": "자격을 갖추다",
+    "example": "Does he qualify for the position?",
+    "exampleKo": "그가 그 직책에 자격이 될까?",
+    "level": 3
+  },
+  {
+    "id": "l3-136",
+    "word": "quotation",
+    "pos": "명사",
+    "meaning": "견적서",
+    "example": "Please send us a quotation.",
+    "exampleKo": "견적서를 보내 주세요.",
+    "level": 3
+  },
+  {
+    "id": "l3-137",
+    "word": "receipt",
+    "pos": "명사",
+    "meaning": "영수증",
+    "example": "Keep your receipt for returns.",
+    "exampleKo": "반품을 위해 영수증을 보관하세요.",
+    "level": 3
+  },
+  {
+    "id": "l3-138",
+    "word": "recipient",
+    "pos": "명사",
+    "meaning": "수령인",
+    "example": "The recipient signed for the parcel.",
+    "exampleKo": "수령인이 소포에 서명했다.",
+    "level": 3
+  },
+  {
+    "id": "l3-139",
+    "word": "recruit",
+    "pos": "동사",
+    "meaning": "채용하다",
+    "example": "The firm will recruit new graduates.",
+    "exampleKo": "그 회사는 신입을 채용할 것이다.",
+    "level": 3
+  },
+  {
+    "id": "l3-140",
+    "word": "refund",
+    "pos": "명사",
+    "meaning": "환불",
+    "example": "I would like a refund.",
+    "exampleKo": "환불받고 싶습니다.",
+    "level": 3
+  },
+  {
+    "id": "l3-141",
+    "word": "register",
+    "pos": "동사",
+    "meaning": "등록하다",
+    "example": "Please register at the front desk.",
+    "exampleKo": "안내 데스크에서 등록해 주세요.",
+    "level": 3
+  },
+  {
+    "id": "l3-142",
+    "word": "regulation",
+    "pos": "명사",
+    "meaning": "규정",
+    "example": "Safety regulations are strict.",
+    "exampleKo": "안전 규정이 엄격하다.",
+    "level": 3
+  },
+  {
+    "id": "l3-143",
+    "word": "relocate",
+    "pos": "동사",
+    "meaning": "이전하다",
+    "example": "The office will relocate to Busan.",
+    "exampleKo": "사무실이 부산으로 이전한다.",
+    "level": 3
+  },
+  {
+    "id": "l3-145",
+    "word": "remainder",
+    "pos": "명사",
+    "meaning": "나머지",
+    "example": "Pay the remainder next month.",
+    "exampleKo": "나머지는 다음 달에 내세요.",
+    "level": 3
+  },
+  {
+    "id": "l3-146",
+    "word": "renovation",
+    "pos": "명사",
+    "meaning": "보수 공사",
+    "example": "The lobby is under renovation.",
+    "exampleKo": "로비가 공사 중이다.",
+    "level": 3
+  },
+  {
+    "id": "l3-147",
+    "word": "reputation",
+    "pos": "명사",
+    "meaning": "평판",
+    "example": "The firm has a good reputation.",
+    "exampleKo": "그 회사는 평판이 좋다.",
+    "level": 3
+  },
+  {
+    "id": "l3-148",
+    "word": "requirement",
+    "pos": "명사",
+    "meaning": "요건",
+    "example": "Meet all requirements before applying.",
+    "exampleKo": "지원 전에 모든 요건을 충족하세요.",
+    "level": 3
+  },
+  {
+    "id": "l3-149",
+    "word": "reservation",
+    "pos": "명사",
+    "meaning": "예약",
+    "example": "I made a reservation for two.",
+    "exampleKo": "두 명 예약했습니다.",
+    "level": 3
+  },
+  {
+    "id": "l3-150",
+    "word": "resign",
+    "pos": "동사",
+    "meaning": "사임하다",
+    "example": "He resigned last month.",
+    "exampleKo": "그는 지난달에 사임했다.",
+    "level": 3
+  },
+  {
+    "id": "l3-151",
+    "word": "resume",
+    "pos": "명사",
+    "meaning": "이력서",
+    "example": "Attach your resume.",
+    "exampleKo": "이력서를 첨부하세요.",
+    "level": 3
+  },
+  {
+    "id": "l3-152",
+    "word": "retail",
+    "pos": "명사",
+    "meaning": "소매",
+    "example": "She works in retail.",
+    "exampleKo": "그녀는 소매업에서 일한다.",
+    "level": 3
+  },
+  {
+    "id": "l3-153",
+    "word": "retire",
+    "pos": "동사",
+    "meaning": "은퇴하다",
+    "example": "He will retire next year.",
+    "exampleKo": "그는 내년에 은퇴한다.",
+    "level": 3
+  },
+  {
+    "id": "l3-154",
+    "word": "revenue",
+    "pos": "명사",
+    "meaning": "매출",
+    "example": "Revenue grew by ten percent.",
+    "exampleKo": "매출이 10퍼센트 늘었다.",
+    "level": 3
+  },
+  {
+    "id": "l3-155",
+    "word": "revise",
+    "pos": "동사",
+    "meaning": "수정하다",
+    "example": "Please revise the report.",
+    "exampleKo": "보고서를 수정해 주세요.",
+    "level": 3
+  },
+  {
+    "id": "l3-156",
+    "word": "salary",
+    "pos": "명사",
+    "meaning": "급여",
+    "example": "Her salary is paid monthly.",
+    "exampleKo": "그녀의 급여는 매달 지급된다.",
+    "level": 3
+  },
+  {
+    "id": "l3-157",
+    "word": "schedule",
+    "pos": "명사",
+    "meaning": "일정",
+    "example": "The schedule has changed.",
+    "exampleKo": "일정이 바뀌었다.",
+    "level": 3
+  },
+  {
+    "id": "l3-158",
+    "word": "secure",
+    "pos": "형용사",
+    "meaning": "안전한",
+    "example": "Keep your password secure.",
+    "exampleKo": "비밀번호를 안전하게 보관하세요.",
+    "level": 3
+  },
+  {
+    "id": "l3-159",
+    "word": "seminar",
+    "pos": "명사",
+    "meaning": "세미나",
+    "example": "I attended a marketing seminar.",
+    "exampleKo": "나는 마케팅 세미나에 참석했다.",
+    "level": 3
+  },
+  {
+    "id": "l3-160",
+    "word": "shareholder",
+    "pos": "명사",
+    "meaning": "주주",
+    "example": "Shareholders voted on the plan.",
+    "exampleKo": "주주들이 계획에 투표했다.",
+    "level": 3
+  },
+  {
+    "id": "l3-161",
+    "word": "shortage",
+    "pos": "명사",
+    "meaning": "부족",
+    "example": "There is a shortage of nurses.",
+    "exampleKo": "간호사가 부족하다.",
+    "level": 3
+  },
+  {
+    "id": "l3-162",
+    "word": "specification",
+    "pos": "명사",
+    "meaning": "사양",
+    "example": "Check the product specifications.",
+    "exampleKo": "제품 사양을 확인하세요.",
+    "level": 3
+  },
+  {
+    "id": "l3-163",
+    "word": "sponsor",
+    "pos": "명사",
+    "meaning": "후원자",
+    "example": "The event has a major sponsor.",
+    "exampleKo": "그 행사에는 주요 후원사가 있다.",
+    "level": 3
+  },
+  {
+    "id": "l3-164",
+    "word": "statement",
+    "pos": "명사",
+    "meaning": "명세서",
+    "example": "Check your bank statement.",
+    "exampleKo": "은행 거래 명세서를 확인하세요.",
+    "level": 3
+  },
+  {
+    "id": "l3-165",
+    "word": "subsidiary",
+    "pos": "명사",
+    "meaning": "자회사",
+    "example": "It is a subsidiary of a larger firm.",
+    "exampleKo": "그곳은 더 큰 회사의 자회사다.",
+    "level": 3
+  },
+  {
+    "id": "l3-166",
+    "word": "supervisor",
+    "pos": "명사",
+    "meaning": "감독관",
+    "example": "Ask your supervisor first.",
+    "exampleKo": "먼저 상사에게 물어보세요.",
+    "level": 3
+  },
+  {
+    "id": "l3-167",
+    "word": "supplier",
+    "pos": "명사",
+    "meaning": "공급업체",
+    "example": "Our supplier raised prices.",
+    "exampleKo": "공급업체가 가격을 올렸다.",
+    "level": 3
+  },
+  {
+    "id": "l3-168",
+    "word": "survey",
+    "pos": "명사",
+    "meaning": "설문 조사",
+    "example": "Please complete the survey.",
+    "exampleKo": "설문을 완료해 주세요.",
+    "level": 3
+  },
+  {
+    "id": "l3-169",
+    "word": "temporary",
+    "pos": "형용사",
+    "meaning": "임시의",
+    "example": "It is a temporary job.",
+    "exampleKo": "그것은 임시직이다.",
+    "level": 3
+  },
+  {
+    "id": "l3-170",
+    "word": "tenant",
+    "pos": "명사",
+    "meaning": "세입자",
+    "example": "The tenant pays rent monthly.",
+    "exampleKo": "세입자는 매달 임대료를 낸다.",
+    "level": 3
+  },
+  {
+    "id": "l3-171",
+    "word": "transaction",
+    "pos": "명사",
+    "meaning": "거래",
+    "example": "The transaction was completed.",
+    "exampleKo": "거래가 완료되었다.",
+    "level": 3
+  },
+  {
+    "id": "l3-172",
+    "word": "transfer",
+    "pos": "동사",
+    "meaning": "옮기다",
+    "example": "I will transfer money to your account.",
+    "exampleKo": "네 계좌로 송금할게.",
+    "level": 3
+  },
+  {
+    "id": "l3-173",
+    "word": "turnover",
+    "pos": "명사",
+    "meaning": "이직률, 매출액",
+    "example": "Staff turnover is low.",
+    "exampleKo": "직원 이직률이 낮다.",
+    "level": 3
+  },
+  {
+    "id": "l3-174",
+    "word": "unanimous",
+    "pos": "형용사",
+    "meaning": "만장일치의",
+    "example": "The vote was unanimous.",
+    "exampleKo": "투표는 만장일치였다.",
+    "level": 3
+  },
+  {
+    "id": "l3-175",
+    "word": "utility",
+    "pos": "명사",
+    "meaning": "공공요금",
+    "example": "Utility costs are included.",
+    "exampleKo": "공과금이 포함되어 있다.",
+    "level": 3
+  },
+  {
+    "id": "l3-176",
+    "word": "vacancy",
+    "pos": "명사",
+    "meaning": "공석",
+    "example": "There is a vacancy in sales.",
+    "exampleKo": "영업부에 공석이 있다.",
+    "level": 3
+  },
+  {
+    "id": "l3-177",
+    "word": "vendor",
+    "pos": "명사",
+    "meaning": "판매업자",
+    "example": "Vendors sell food at the fair.",
+    "exampleKo": "판매업자들이 박람회에서 음식을 판다.",
+    "level": 3
+  },
+  {
+    "id": "l3-178",
+    "word": "venue",
+    "pos": "명사",
+    "meaning": "장소",
+    "example": "The venue holds 500 people.",
+    "exampleKo": "그 장소는 500명을 수용한다.",
+    "level": 3
+  },
+  {
+    "id": "l3-179",
+    "word": "warehouse",
+    "pos": "명사",
+    "meaning": "창고",
+    "example": "The goods are in the warehouse.",
+    "exampleKo": "상품은 창고에 있다.",
+    "level": 3
+  },
+  {
+    "id": "l3-180",
+    "word": "withdraw",
+    "pos": "동사",
+    "meaning": "인출하다",
+    "example": "I want to withdraw money from the ATM.",
+    "exampleKo": "ATM에서 돈을 인출하고 싶다.",
+    "level": 3
+  },
+  {
+    "id": "l3-181",
+    "word": "workshop",
+    "pos": "명사",
+    "meaning": "워크숍",
+    "example": "She led a writing workshop.",
+    "exampleKo": "그녀는 글쓰기 워크숍을 이끌었다.",
+    "level": 3
   }
 ]
