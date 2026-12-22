@@ -1,0 +1,1721 @@
+[
+  {
+    "id": "x2-001",
+    "word": "abolish",
+    "pos": "동사",
+    "meaning": "폐지하다",
+    "example": "Many countries abolished slavery in the 19th century.",
+    "exampleKo": "많은 나라가 19세기에 노예제를 폐지했다.",
+    "level": 2
+  },
+  {
+    "id": "x2-002",
+    "word": "accelerate",
+    "pos": "동사",
+    "meaning": "가속하다",
+    "example": "The car began to accelerate on the highway.",
+    "exampleKo": "차는 고속도로에서 가속하기 시작했다.",
+    "level": 2
+  },
+  {
+    "id": "x2-003",
+    "word": "accumulate",
+    "pos": "동사",
+    "meaning": "쌓이다, 축적하다",
+    "example": "Dust accumulated on the old shelves.",
+    "exampleKo": "낡은 선반에 먼지가 쌓였다.",
+    "level": 2
+  },
+  {
+    "id": "x2-004",
+    "word": "adhere",
+    "pos": "동사",
+    "meaning": "고수하다, 달라붙다",
+    "example": "Please adhere to the safety rules.",
+    "exampleKo": "안전 규칙을 지켜 주세요.",
+    "level": 2
+  },
+  {
+    "id": "x2-005",
+    "word": "advocate",
+    "pos": "동사",
+    "meaning": "옹호하다",
+    "example": "She advocates for children's rights.",
+    "exampleKo": "그녀는 아동의 권리를 옹호한다.",
+    "level": 2
+  },
+  {
+    "id": "x2-006",
+    "word": "affluent",
+    "pos": "형용사",
+    "meaning": "부유한",
+    "example": "They live in an affluent neighborhood.",
+    "exampleKo": "그들은 부유한 동네에 산다.",
+    "level": 2
+  },
+  {
+    "id": "x2-007",
+    "word": "agile",
+    "pos": "형용사",
+    "meaning": "민첩한",
+    "example": "The cat is agile and quick.",
+    "exampleKo": "그 고양이는 민첩하고 빠르다.",
+    "level": 2
+  },
+  {
+    "id": "x2-008",
+    "word": "alienate",
+    "pos": "동사",
+    "meaning": "소외시키다",
+    "example": "His rude jokes alienated his friends.",
+    "exampleKo": "그의 무례한 농담이 친구들을 멀어지게 했다.",
+    "level": 2
+  },
+  {
+    "id": "x2-009",
+    "word": "ambitious",
+    "pos": "형용사",
+    "meaning": "야심 찬",
+    "example": "He is an ambitious young lawyer.",
+    "exampleKo": "그는 야심 찬 젊은 변호사이다.",
+    "level": 2
+  },
+  {
+    "id": "x2-010",
+    "word": "amplify",
+    "pos": "동사",
+    "meaning": "증폭하다",
+    "example": "The speaker will amplify the sound.",
+    "exampleKo": "스피커가 소리를 증폭할 것이다.",
+    "level": 2
+  },
+  {
+    "id": "x2-011",
+    "word": "anonymous",
+    "pos": "형용사",
+    "meaning": "익명의",
+    "example": "The donor wished to remain anonymous.",
+    "exampleKo": "기부자는 익명으로 남기를 원했다.",
+    "level": 2
+  },
+  {
+    "id": "x2-012",
+    "word": "apparatus",
+    "pos": "명사",
+    "meaning": "장치, 기구",
+    "example": "The lab has a complex apparatus.",
+    "exampleKo": "그 연구실에는 복잡한 장치가 있다.",
+    "level": 2
+  },
+  {
+    "id": "x2-013",
+    "word": "appease",
+    "pos": "동사",
+    "meaning": "달래다",
+    "example": "The manager tried to appease the angry customer.",
+    "exampleKo": "매니저는 화난 고객을 달래려고 했다.",
+    "level": 4
+  },
+  {
+    "id": "x2-014",
+    "word": "ardent",
+    "pos": "형용사",
+    "meaning": "열렬한",
+    "example": "He is an ardent supporter of the team.",
+    "exampleKo": "그는 그 팀의 열렬한 팬이다.",
+    "level": 4
+  },
+  {
+    "id": "x2-015",
+    "word": "assimilate",
+    "pos": "동사",
+    "meaning": "동화되다, 흡수하다",
+    "example": "Immigrants slowly assimilate into the culture.",
+    "exampleKo": "이민자들은 서서히 그 문화에 동화된다.",
+    "level": 4
+  },
+  {
+    "id": "x2-016",
+    "word": "astonish",
+    "pos": "동사",
+    "meaning": "깜짝 놀라게 하다",
+    "example": "Her speed astonished the coach.",
+    "exampleKo": "그녀의 속도는 코치를 깜짝 놀라게 했다.",
+    "level": 2
+  },
+  {
+    "id": "x2-017",
+    "word": "attribute",
+    "pos": "동사",
+    "meaning": "~의 덕분으로 돌리다",
+    "example": "He attributes his success to hard work.",
+    "exampleKo": "그는 자신의 성공을 노력 덕분으로 돌린다.",
+    "level": 2
+  },
+  {
+    "id": "x2-018",
+    "word": "authentic",
+    "pos": "형용사",
+    "meaning": "진짜의",
+    "example": "This is an authentic Italian pizza.",
+    "exampleKo": "이것은 진짜 이탈리아식 피자이다.",
+    "level": 2
+  },
+  {
+    "id": "x2-019",
+    "word": "autonomous",
+    "pos": "형용사",
+    "meaning": "자율적인",
+    "example": "The company is testing autonomous cars.",
+    "exampleKo": "그 회사는 자율주행차를 시험하고 있다.",
+    "level": 2
+  },
+  {
+    "id": "x2-020",
+    "word": "beneficial",
+    "pos": "형용사",
+    "meaning": "유익한",
+    "example": "Regular sleep is beneficial to health.",
+    "exampleKo": "규칙적인 수면은 건강에 이롭다.",
+    "level": 2
+  },
+  {
+    "id": "x2-021",
+    "word": "bewilder",
+    "pos": "동사",
+    "meaning": "당황하게 하다",
+    "example": "The complex rules bewildered the new players.",
+    "exampleKo": "복잡한 규칙이 신입 선수들을 당황하게 했다.",
+    "level": 4
+  },
+  {
+    "id": "x2-022",
+    "word": "bizarre",
+    "pos": "형용사",
+    "meaning": "기이한",
+    "example": "He told a bizarre story about a talking dog.",
+    "exampleKo": "그는 말하는 개에 대한 기이한 이야기를 했다.",
+    "level": 2
+  },
+  {
+    "id": "x2-023",
+    "word": "blunt",
+    "pos": "형용사",
+    "meaning": "무딘, 직설적인",
+    "example": "She gave a blunt answer.",
+    "exampleKo": "그녀는 직설적인 대답을 했다.",
+    "level": 2
+  },
+  {
+    "id": "x2-024",
+    "word": "brittle",
+    "pos": "형용사",
+    "meaning": "부서지기 쉬운",
+    "example": "The old paper was dry and brittle.",
+    "exampleKo": "오래된 종이는 건조하고 부서지기 쉬웠다.",
+    "level": 4
+  },
+  {
+    "id": "x2-025",
+    "word": "campaign",
+    "pos": "명사",
+    "meaning": "캠페인, 운동",
+    "example": "The campaign raised money for the hospital.",
+    "exampleKo": "그 캠페인은 병원을 위한 돈을 모았다.",
+    "level": 2
+  },
+  {
+    "id": "x2-026",
+    "word": "catastrophe",
+    "pos": "명사",
+    "meaning": "대재앙",
+    "example": "The flood was a catastrophe for the town.",
+    "exampleKo": "그 홍수는 마을에 대재앙이었다.",
+    "level": 4
+  },
+  {
+    "id": "x2-027",
+    "word": "cherish",
+    "pos": "동사",
+    "meaning": "소중히 여기다",
+    "example": "She cherishes the letters from her grandfather.",
+    "exampleKo": "그녀는 할아버지의 편지를 소중히 여긴다.",
+    "level": 2
+  },
+  {
+    "id": "x2-028",
+    "word": "clumsy",
+    "pos": "형용사",
+    "meaning": "서투른",
+    "example": "I was clumsy and dropped the glass.",
+    "exampleKo": "나는 서툴러서 유리잔을 떨어뜨렸다.",
+    "level": 2
+  },
+  {
+    "id": "x2-029",
+    "word": "commence",
+    "pos": "동사",
+    "meaning": "시작하다",
+    "example": "The ceremony will commence at noon.",
+    "exampleKo": "의식은 정오에 시작될 것이다.",
+    "level": 2
+  },
+  {
+    "id": "x2-030",
+    "word": "commodity",
+    "pos": "명사",
+    "meaning": "상품, 원자재",
+    "example": "Oil is a valuable commodity.",
+    "exampleKo": "석유는 가치 있는 상품이다.",
+    "level": 2
+  },
+  {
+    "id": "x2-031",
+    "word": "compassionate",
+    "pos": "형용사",
+    "meaning": "연민 어린",
+    "example": "The nurse was kind and compassionate.",
+    "exampleKo": "그 간호사는 친절하고 연민이 깊었다.",
+    "level": 2
+  },
+  {
+    "id": "x2-032",
+    "word": "compatible",
+    "pos": "형용사",
+    "meaning": "호환되는, 어울리는",
+    "example": "This charger is compatible with most phones.",
+    "exampleKo": "이 충전기는 대부분의 휴대폰과 호환된다.",
+    "level": 2
+  },
+  {
+    "id": "x2-033",
+    "word": "conceal",
+    "pos": "동사",
+    "meaning": "숨기다",
+    "example": "He tried to conceal his disappointment.",
+    "exampleKo": "그는 실망감을 숨기려고 했다.",
+    "level": 2
+  },
+  {
+    "id": "x2-034",
+    "word": "concede",
+    "pos": "동사",
+    "meaning": "인정하다, 양보하다",
+    "example": "The team conceded defeat.",
+    "exampleKo": "그 팀은 패배를 인정했다.",
+    "level": 2
+  },
+  {
+    "id": "x2-035",
+    "word": "condemn",
+    "pos": "동사",
+    "meaning": "비난하다",
+    "example": "Leaders condemned the attack.",
+    "exampleKo": "지도자들은 그 공격을 비난했다.",
+    "level": 2
+  },
+  {
+    "id": "x2-036",
+    "word": "confine",
+    "pos": "동사",
+    "meaning": "가두다, 제한하다",
+    "example": "Please confine your answer to two pages.",
+    "exampleKo": "답변을 두 쪽 이내로 제한해 주세요.",
+    "level": 2
+  },
+  {
+    "id": "x2-037",
+    "word": "conform",
+    "pos": "동사",
+    "meaning": "따르다, 순응하다",
+    "example": "All products must conform to the standard.",
+    "exampleKo": "모든 제품은 그 기준에 부합해야 한다.",
+    "level": 2
+  },
+  {
+    "id": "x2-038",
+    "word": "conserve",
+    "pos": "동사",
+    "meaning": "보존하다, 아끼다",
+    "example": "We should conserve water in summer.",
+    "exampleKo": "여름에는 물을 아껴야 한다.",
+    "level": 2
+  },
+  {
+    "id": "x2-039",
+    "word": "console",
+    "pos": "동사",
+    "meaning": "위로하다",
+    "example": "Friends came to console her.",
+    "exampleKo": "친구들이 그녀를 위로하러 왔다.",
+    "level": 2
+  },
+  {
+    "id": "x2-040",
+    "word": "contend",
+    "pos": "동사",
+    "meaning": "주장하다, 겨루다",
+    "example": "Several teams contend for the title.",
+    "exampleKo": "여러 팀이 우승을 놓고 겨룬다.",
+    "level": 2
+  },
+  {
+    "id": "x2-041",
+    "word": "cumbersome",
+    "pos": "형용사",
+    "meaning": "거추장스러운",
+    "example": "The old machine is large and cumbersome.",
+    "exampleKo": "그 낡은 기계는 크고 거추장스럽다.",
+    "level": 4
+  },
+  {
+    "id": "x2-042",
+    "word": "curb",
+    "pos": "동사",
+    "meaning": "억제하다",
+    "example": "The city wants to curb air pollution.",
+    "exampleKo": "시는 대기 오염을 억제하려 한다.",
+    "level": 2
+  },
+  {
+    "id": "x2-043",
+    "word": "cushion",
+    "pos": "명사",
+    "meaning": "쿠션, 완충",
+    "example": "The airbag acts as a cushion in a crash.",
+    "exampleKo": "에어백은 충돌 시 완충 역할을 한다.",
+    "level": 2
+  },
+  {
+    "id": "x2-044",
+    "word": "decent",
+    "pos": "형용사",
+    "meaning": "괜찮은, 품위 있는",
+    "example": "He earns a decent salary.",
+    "exampleKo": "그는 괜찮은 급여를 받는다.",
+    "level": 2
+  },
+  {
+    "id": "x2-045",
+    "word": "deficit",
+    "pos": "명사",
+    "meaning": "적자, 부족",
+    "example": "The country has a large trade deficit.",
+    "exampleKo": "그 나라는 무역 적자가 크다.",
+    "level": 2
+  },
+  {
+    "id": "x2-046",
+    "word": "deliberately",
+    "pos": "부사",
+    "meaning": "고의로",
+    "example": "She deliberately ignored his call.",
+    "exampleKo": "그녀는 일부러 그의 전화를 무시했다.",
+    "level": 2
+  },
+  {
+    "id": "x2-047",
+    "word": "denounce",
+    "pos": "동사",
+    "meaning": "공공연히 비난하다",
+    "example": "The mayor denounced the violence.",
+    "exampleKo": "시장은 그 폭력을 공개적으로 비난했다.",
+    "level": 4
+  },
+  {
+    "id": "x2-048",
+    "word": "depict",
+    "pos": "동사",
+    "meaning": "묘사하다",
+    "example": "The painting depicts a village at night.",
+    "exampleKo": "그 그림은 밤의 마을을 묘사한다.",
+    "level": 2
+  },
+  {
+    "id": "x2-049",
+    "word": "designate",
+    "pos": "동사",
+    "meaning": "지정하다",
+    "example": "The area was designated a national park.",
+    "exampleKo": "그 지역은 국립공원으로 지정되었다.",
+    "level": 2
+  },
+  {
+    "id": "x2-050",
+    "word": "detain",
+    "pos": "동사",
+    "meaning": "억류하다, 붙들다",
+    "example": "Police detained the suspect for questioning.",
+    "exampleKo": "경찰은 조사를 위해 용의자를 붙잡아 두었다.",
+    "level": 2
+  },
+  {
+    "id": "x2-051",
+    "word": "devote",
+    "pos": "동사",
+    "meaning": "바치다",
+    "example": "She devoted her life to teaching.",
+    "exampleKo": "그녀는 평생을 가르치는 데 바쳤다.",
+    "level": 2
+  },
+  {
+    "id": "x2-052",
+    "word": "diagnose",
+    "pos": "동사",
+    "meaning": "진단하다",
+    "example": "The doctor diagnosed a mild infection.",
+    "exampleKo": "의사는 가벼운 감염이라고 진단했다.",
+    "level": 2
+  },
+  {
+    "id": "x2-053",
+    "word": "discard",
+    "pos": "동사",
+    "meaning": "버리다",
+    "example": "Please discard the used bandages.",
+    "exampleKo": "사용한 붕대는 버려 주세요.",
+    "level": 2
+  },
+  {
+    "id": "x2-054",
+    "word": "disguise",
+    "pos": "동사",
+    "meaning": "변장하다, 감추다",
+    "example": "He wore a wig to disguise himself.",
+    "exampleKo": "그는 변장하려고 가발을 썼다.",
+    "level": 2
+  },
+  {
+    "id": "x2-055",
+    "word": "dismantle",
+    "pos": "동사",
+    "meaning": "분해하다, 해체하다",
+    "example": "Workers began to dismantle the old stage.",
+    "exampleKo": "인부들이 낡은 무대를 해체하기 시작했다.",
+    "level": 4
+  },
+  {
+    "id": "x2-056",
+    "word": "displace",
+    "pos": "동사",
+    "meaning": "쫓아내다, 대체하다",
+    "example": "The war displaced thousands of families.",
+    "exampleKo": "전쟁으로 수천 가구가 삶의 터전을 잃었다.",
+    "level": 2
+  },
+  {
+    "id": "x2-057",
+    "word": "dispose",
+    "pos": "동사",
+    "meaning": "처분하다",
+    "example": "How do you dispose of old batteries?",
+    "exampleKo": "오래된 배터리는 어떻게 처분하나요?",
+    "level": 2
+  },
+  {
+    "id": "x2-058",
+    "word": "distort",
+    "pos": "동사",
+    "meaning": "왜곡하다",
+    "example": "The news report distorted the facts.",
+    "exampleKo": "그 뉴스 보도는 사실을 왜곡했다.",
+    "level": 2
+  },
+  {
+    "id": "x2-059",
+    "word": "disturb",
+    "pos": "동사",
+    "meaning": "방해하다",
+    "example": "Sorry to disturb you so late.",
+    "exampleKo": "이렇게 늦게 방해해서 죄송합니다.",
+    "level": 2
+  },
+  {
+    "id": "x2-060",
+    "word": "doctrine",
+    "pos": "명사",
+    "meaning": "교리, 신조",
+    "example": "The party changed its basic doctrine.",
+    "exampleKo": "그 정당은 기본 신조를 바꿨다.",
+    "level": 4
+  },
+  {
+    "id": "x2-061",
+    "word": "dwell",
+    "pos": "동사",
+    "meaning": "거주하다, 곱씹다",
+    "example": "Don't dwell on past mistakes.",
+    "exampleKo": "지난 실수를 곱씹지 마라.",
+    "level": 2
+  },
+  {
+    "id": "x2-062",
+    "word": "elevate",
+    "pos": "동사",
+    "meaning": "높이다",
+    "example": "Good food can elevate your mood.",
+    "exampleKo": "좋은 음식은 기분을 끌어올릴 수 있다.",
+    "level": 2
+  },
+  {
+    "id": "x2-063",
+    "word": "embrace",
+    "pos": "동사",
+    "meaning": "껴안다, 받아들이다",
+    "example": "The company embraced new technology.",
+    "exampleKo": "그 회사는 신기술을 받아들였다.",
+    "level": 2
+  },
+  {
+    "id": "x2-064",
+    "word": "endorse",
+    "pos": "동사",
+    "meaning": "지지하다, 보증하다",
+    "example": "The singer endorsed the new sneakers.",
+    "exampleKo": "그 가수는 새 운동화를 보증했다.",
+    "level": 2
+  },
+  {
+    "id": "x2-065",
+    "word": "endure",
+    "pos": "동사",
+    "meaning": "견디다",
+    "example": "They had to endure a long winter.",
+    "exampleKo": "그들은 긴 겨울을 견뎌야 했다.",
+    "level": 2
+  },
+  {
+    "id": "x2-066",
+    "word": "enlighten",
+    "pos": "동사",
+    "meaning": "깨우치다",
+    "example": "The lecture enlightened the students.",
+    "exampleKo": "그 강의는 학생들을 깨우쳐 주었다.",
+    "level": 4
+  },
+  {
+    "id": "x2-067",
+    "word": "entitle",
+    "pos": "동사",
+    "meaning": "자격을 주다",
+    "example": "This ticket entitles you to a free drink.",
+    "exampleKo": "이 표로 음료 한 잔을 무료로 받을 수 있다.",
+    "level": 2
+  },
+  {
+    "id": "x2-068",
+    "word": "erode",
+    "pos": "동사",
+    "meaning": "침식하다",
+    "example": "Rain slowly eroded the cliff.",
+    "exampleKo": "비가 절벽을 서서히 침식했다.",
+    "level": 2
+  },
+  {
+    "id": "x2-069",
+    "word": "evacuate",
+    "pos": "동사",
+    "meaning": "대피시키다",
+    "example": "Residents were evacuated before the storm.",
+    "exampleKo": "주민들은 폭풍 전에 대피했다.",
+    "level": 2
+  },
+  {
+    "id": "x2-070",
+    "word": "evoke",
+    "pos": "동사",
+    "meaning": "불러일으키다",
+    "example": "The smell evoked childhood memories.",
+    "exampleKo": "그 냄새는 어린 시절의 기억을 불러일으켰다.",
+    "level": 4
+  },
+  {
+    "id": "x2-071",
+    "word": "exclude",
+    "pos": "동사",
+    "meaning": "제외하다",
+    "example": "The price excludes tax.",
+    "exampleKo": "그 가격은 세금을 제외한 것이다.",
+    "level": 2
+  },
+  {
+    "id": "x2-072",
+    "word": "exert",
+    "pos": "동사",
+    "meaning": "(힘을) 가하다",
+    "example": "He had to exert great effort to lift the box.",
+    "exampleKo": "그는 상자를 들려고 큰 힘을 써야 했다.",
+    "level": 2
+  },
+  {
+    "id": "x2-073",
+    "word": "exploit",
+    "pos": "동사",
+    "meaning": "이용하다, 착취하다",
+    "example": "Some firms exploit cheap labor.",
+    "exampleKo": "일부 기업은 값싼 노동력을 착취한다.",
+    "level": 2
+  },
+  {
+    "id": "x2-074",
+    "word": "fragile",
+    "pos": "형용사",
+    "meaning": "깨지기 쉬운",
+    "example": "Be careful, the vase is fragile.",
+    "exampleKo": "조심해, 그 꽃병은 깨지기 쉬워.",
+    "level": 2
+  },
+  {
+    "id": "x2-075",
+    "word": "fraud",
+    "pos": "명사",
+    "meaning": "사기",
+    "example": "He was arrested for credit card fraud.",
+    "exampleKo": "그는 신용카드 사기로 체포되었다.",
+    "level": 2
+  },
+  {
+    "id": "x2-076",
+    "word": "gloomy",
+    "pos": "형용사",
+    "meaning": "우울한, 어두침침한",
+    "example": "It was a cold and gloomy morning.",
+    "exampleKo": "춥고 우울한 아침이었다.",
+    "level": 2
+  },
+  {
+    "id": "x2-077",
+    "word": "grasp",
+    "pos": "동사",
+    "meaning": "이해하다, 움켜잡다",
+    "example": "I couldn't grasp the main idea.",
+    "exampleKo": "나는 요점을 이해하지 못했다.",
+    "level": 2
+  },
+  {
+    "id": "x2-078",
+    "word": "grumble",
+    "pos": "동사",
+    "meaning": "투덜거리다",
+    "example": "The workers grumbled about the long hours.",
+    "exampleKo": "일꾼들은 긴 근무 시간에 대해 투덜거렸다.",
+    "level": 2
+  },
+  {
+    "id": "x2-079",
+    "word": "harassment",
+    "pos": "명사",
+    "meaning": "괴롭힘",
+    "example": "The company has a strict harassment policy.",
+    "exampleKo": "그 회사에는 엄격한 괴롭힘 방지 방침이 있다.",
+    "level": 2
+  },
+  {
+    "id": "x2-080",
+    "word": "haunt",
+    "pos": "동사",
+    "meaning": "(생각이) 떠나지 않다",
+    "example": "The memory of the accident still haunts him.",
+    "exampleKo": "그 사고의 기억이 아직도 그를 괴롭힌다.",
+    "level": 4
+  },
+  {
+    "id": "x2-081",
+    "word": "hazard",
+    "pos": "명사",
+    "meaning": "위험 요소",
+    "example": "Loose wires are a fire hazard.",
+    "exampleKo": "느슨한 전선은 화재 위험 요소이다.",
+    "level": 2
+  },
+  {
+    "id": "x2-082",
+    "word": "heritage",
+    "pos": "명사",
+    "meaning": "유산",
+    "example": "The old town is part of our cultural heritage.",
+    "exampleKo": "그 옛 마을은 우리 문화유산의 일부이다.",
+    "level": 2
+  },
+  {
+    "id": "x2-083",
+    "word": "humble",
+    "pos": "형용사",
+    "meaning": "겸손한",
+    "example": "Despite his fame, he remains humble.",
+    "exampleKo": "유명하지만 그는 겸손함을 유지한다.",
+    "level": 2
+  },
+  {
+    "id": "x2-084",
+    "word": "illuminate",
+    "pos": "동사",
+    "meaning": "밝히다",
+    "example": "Candles illuminated the dark room.",
+    "exampleKo": "촛불이 어두운 방을 밝혔다.",
+    "level": 2
+  },
+  {
+    "id": "x2-085",
+    "word": "immerse",
+    "pos": "동사",
+    "meaning": "몰두시키다, 담그다",
+    "example": "She immersed herself in her studies.",
+    "exampleKo": "그녀는 공부에 몰두했다.",
+    "level": 4
+  },
+  {
+    "id": "x2-086",
+    "word": "impose",
+    "pos": "동사",
+    "meaning": "부과하다",
+    "example": "The government imposed a new tax.",
+    "exampleKo": "정부는 새 세금을 부과했다.",
+    "level": 2
+  },
+  {
+    "id": "x2-087",
+    "word": "impulse",
+    "pos": "명사",
+    "meaning": "충동",
+    "example": "He bought the watch on impulse.",
+    "exampleKo": "그는 충동적으로 그 시계를 샀다.",
+    "level": 2
+  },
+  {
+    "id": "x2-088",
+    "word": "inclined",
+    "pos": "형용사",
+    "meaning": "~하는 경향이 있는",
+    "example": "I am inclined to agree with you.",
+    "exampleKo": "나는 당신에게 동의하는 쪽이다.",
+    "level": 2
+  },
+  {
+    "id": "x2-089",
+    "word": "inflict",
+    "pos": "동사",
+    "meaning": "입히다, 가하다",
+    "example": "The storm inflicted heavy damage on the coast.",
+    "exampleKo": "폭풍은 해안에 큰 피해를 입혔다.",
+    "level": 4
+  },
+  {
+    "id": "x2-090",
+    "word": "infrastructure",
+    "pos": "명사",
+    "meaning": "사회 기반 시설",
+    "example": "The city is investing in infrastructure.",
+    "exampleKo": "그 도시는 사회 기반 시설에 투자하고 있다.",
+    "level": 2
+  },
+  {
+    "id": "x2-091",
+    "word": "ingredient",
+    "pos": "명사",
+    "meaning": "재료",
+    "example": "Fresh herbs are the key ingredient.",
+    "exampleKo": "신선한 허브가 핵심 재료이다.",
+    "level": 2
+  },
+  {
+    "id": "x2-092",
+    "word": "initiative",
+    "pos": "명사",
+    "meaning": "주도권, 계획",
+    "example": "She took the initiative to organize the event.",
+    "exampleKo": "그녀는 주도적으로 행사를 준비했다.",
+    "level": 2
+  },
+  {
+    "id": "x2-093",
+    "word": "innovative",
+    "pos": "형용사",
+    "meaning": "혁신적인",
+    "example": "The firm is known for innovative designs.",
+    "exampleKo": "그 회사는 혁신적인 디자인으로 유명하다.",
+    "level": 2
+  },
+  {
+    "id": "x2-094",
+    "word": "insight",
+    "pos": "명사",
+    "meaning": "통찰",
+    "example": "The book offers valuable insight into history.",
+    "exampleKo": "그 책은 역사에 대한 귀중한 통찰을 준다.",
+    "level": 2
+  },
+  {
+    "id": "x2-095",
+    "word": "inspect",
+    "pos": "동사",
+    "meaning": "검사하다",
+    "example": "Officers inspect every package.",
+    "exampleKo": "직원들이 모든 소포를 검사한다.",
+    "level": 2
+  },
+  {
+    "id": "x2-096",
+    "word": "instinct",
+    "pos": "명사",
+    "meaning": "본능",
+    "example": "Animals follow their instinct.",
+    "exampleKo": "동물은 본능을 따른다.",
+    "level": 2
+  },
+  {
+    "id": "x2-097",
+    "word": "intact",
+    "pos": "형용사",
+    "meaning": "온전한",
+    "example": "The ancient vase was found intact.",
+    "exampleKo": "그 고대 꽃병은 온전한 상태로 발견되었다.",
+    "level": 2
+  },
+  {
+    "id": "x2-098",
+    "word": "intervene",
+    "pos": "동사",
+    "meaning": "개입하다",
+    "example": "The teacher intervened in the argument.",
+    "exampleKo": "선생님이 그 말다툼에 개입했다.",
+    "level": 2
+  },
+  {
+    "id": "x2-099",
+    "word": "invade",
+    "pos": "동사",
+    "meaning": "침략하다",
+    "example": "The army invaded the neighboring country.",
+    "exampleKo": "군대가 이웃 나라를 침략했다.",
+    "level": 2
+  },
+  {
+    "id": "x2-100",
+    "word": "irritate",
+    "pos": "동사",
+    "meaning": "짜증나게 하다",
+    "example": "The loud noise began to irritate me.",
+    "exampleKo": "시끄러운 소리가 나를 짜증나게 하기 시작했다.",
+    "level": 2
+  },
+  {
+    "id": "x2-101",
+    "word": "jargon",
+    "pos": "명사",
+    "meaning": "전문 용어",
+    "example": "The manual is full of technical jargon.",
+    "exampleKo": "그 설명서는 전문 용어로 가득하다.",
+    "level": 4
+  },
+  {
+    "id": "x2-102",
+    "word": "lawsuit",
+    "pos": "명사",
+    "meaning": "소송",
+    "example": "He filed a lawsuit against the company.",
+    "exampleKo": "그는 그 회사를 상대로 소송을 제기했다.",
+    "level": 2
+  },
+  {
+    "id": "x2-103",
+    "word": "legacy",
+    "pos": "명사",
+    "meaning": "유산",
+    "example": "The author left a lasting legacy.",
+    "exampleKo": "그 작가는 길이 남을 유산을 남겼다.",
+    "level": 2
+  },
+  {
+    "id": "x2-104",
+    "word": "liberate",
+    "pos": "동사",
+    "meaning": "해방하다",
+    "example": "Soldiers liberated the town.",
+    "exampleKo": "군인들이 마을을 해방했다.",
+    "level": 2
+  },
+  {
+    "id": "x2-105",
+    "word": "loyalty",
+    "pos": "명사",
+    "meaning": "충성",
+    "example": "The dog showed great loyalty to its owner.",
+    "exampleKo": "그 개는 주인에게 큰 충성심을 보였다.",
+    "level": 2
+  },
+  {
+    "id": "x2-106",
+    "word": "meager",
+    "pos": "형용사",
+    "meaning": "빈약한",
+    "example": "He lived on a meager income.",
+    "exampleKo": "그는 빈약한 수입으로 살았다.",
+    "level": 4
+  },
+  {
+    "id": "x2-107",
+    "word": "medieval",
+    "pos": "형용사",
+    "meaning": "중세의",
+    "example": "We visited a medieval castle.",
+    "exampleKo": "우리는 중세 성을 방문했다.",
+    "level": 2
+  },
+  {
+    "id": "x2-108",
+    "word": "merit",
+    "pos": "명사",
+    "meaning": "장점, 가치",
+    "example": "The idea has some merit.",
+    "exampleKo": "그 아이디어에는 나름의 장점이 있다.",
+    "level": 2
+  },
+  {
+    "id": "x2-109",
+    "word": "migrate",
+    "pos": "동사",
+    "meaning": "이주하다",
+    "example": "Birds migrate south in winter.",
+    "exampleKo": "새들은 겨울에 남쪽으로 이동한다.",
+    "level": 2
+  },
+  {
+    "id": "x2-110",
+    "word": "mock",
+    "pos": "동사",
+    "meaning": "조롱하다",
+    "example": "The children mocked his accent.",
+    "exampleKo": "아이들은 그의 말투를 놀렸다.",
+    "level": 2
+  },
+  {
+    "id": "x2-111",
+    "word": "modest",
+    "pos": "형용사",
+    "meaning": "겸손한, 소박한",
+    "example": "They lead a modest life.",
+    "exampleKo": "그들은 소박하게 산다.",
+    "level": 2
+  },
+  {
+    "id": "x2-112",
+    "word": "monotonous",
+    "pos": "형용사",
+    "meaning": "단조로운",
+    "example": "The work was boring and monotonous.",
+    "exampleKo": "그 일은 지루하고 단조로웠다.",
+    "level": 2
+  },
+  {
+    "id": "x2-113",
+    "word": "mourn",
+    "pos": "동사",
+    "meaning": "애도하다",
+    "example": "The nation mourned the loss of the leader.",
+    "exampleKo": "온 나라가 지도자의 죽음을 애도했다.",
+    "level": 4
+  },
+  {
+    "id": "x2-114",
+    "word": "nurture",
+    "pos": "동사",
+    "meaning": "기르다, 육성하다",
+    "example": "Good teachers nurture young talent.",
+    "exampleKo": "좋은 교사는 젊은 재능을 키운다.",
+    "level": 2
+  },
+  {
+    "id": "x2-115",
+    "word": "obstinate",
+    "pos": "형용사",
+    "meaning": "고집 센",
+    "example": "He is too obstinate to listen.",
+    "exampleKo": "그는 너무 고집이 세서 듣지 않는다.",
+    "level": 4
+  },
+  {
+    "id": "x2-116",
+    "word": "offspring",
+    "pos": "명사",
+    "meaning": "자손",
+    "example": "The mother protects her offspring.",
+    "exampleKo": "어미는 새끼를 보호한다.",
+    "level": 2
+  },
+  {
+    "id": "x2-117",
+    "word": "oppress",
+    "pos": "동사",
+    "meaning": "억압하다",
+    "example": "The regime oppressed its people.",
+    "exampleKo": "그 정권은 국민을 억압했다.",
+    "level": 4
+  },
+  {
+    "id": "x2-118",
+    "word": "outrage",
+    "pos": "명사",
+    "meaning": "분노",
+    "example": "The decision caused public outrage.",
+    "exampleKo": "그 결정은 대중의 분노를 일으켰다.",
+    "level": 2
+  },
+  {
+    "id": "x2-119",
+    "word": "overwhelm",
+    "pos": "동사",
+    "meaning": "압도하다",
+    "example": "The sheer number of emails overwhelmed her.",
+    "exampleKo": "엄청난 이메일 수에 그녀는 압도되었다.",
+    "level": 2
+  },
+  {
+    "id": "x2-120",
+    "word": "partial",
+    "pos": "형용사",
+    "meaning": "부분적인, 편파적인",
+    "example": "He gave only a partial answer.",
+    "exampleKo": "그는 부분적인 대답만 했다.",
+    "level": 2
+  },
+  {
+    "id": "x2-121",
+    "word": "pastime",
+    "pos": "명사",
+    "meaning": "취미",
+    "example": "Reading is her favorite pastime.",
+    "exampleKo": "독서는 그녀가 가장 좋아하는 취미이다.",
+    "level": 2
+  },
+  {
+    "id": "x2-122",
+    "word": "perish",
+    "pos": "동사",
+    "meaning": "죽다, 소멸하다",
+    "example": "Many plants perished in the drought.",
+    "exampleKo": "많은 식물이 가뭄에 죽었다.",
+    "level": 4
+  },
+  {
+    "id": "x2-123",
+    "word": "pertinent",
+    "pos": "형용사",
+    "meaning": "적절한, 관련된",
+    "example": "She asked a pertinent question.",
+    "exampleKo": "그녀는 적절한 질문을 했다.",
+    "level": 4
+  },
+  {
+    "id": "x2-124",
+    "word": "plea",
+    "pos": "명사",
+    "meaning": "간청, 탄원",
+    "example": "The mayor ignored their plea for help.",
+    "exampleKo": "시장은 도와 달라는 그들의 간청을 무시했다.",
+    "level": 4
+  },
+  {
+    "id": "x2-125",
+    "word": "plunge",
+    "pos": "동사",
+    "meaning": "급락하다, 뛰어들다",
+    "example": "Stock prices plunged yesterday.",
+    "exampleKo": "어제 주가가 급락했다.",
+    "level": 2
+  },
+  {
+    "id": "x2-126",
+    "word": "ponder",
+    "pos": "동사",
+    "meaning": "곰곰이 생각하다",
+    "example": "He pondered the question for a minute.",
+    "exampleKo": "그는 그 질문을 잠시 곰곰이 생각했다.",
+    "level": 4
+  },
+  {
+    "id": "x2-127",
+    "word": "presume",
+    "pos": "동사",
+    "meaning": "추정하다",
+    "example": "I presume you have read the contract.",
+    "exampleKo": "당신이 계약서를 읽었다고 생각합니다.",
+    "level": 2
+  },
+  {
+    "id": "x2-128",
+    "word": "prevail",
+    "pos": "동사",
+    "meaning": "우세하다, 만연하다",
+    "example": "Common sense will prevail.",
+    "exampleKo": "상식이 이길 것이다.",
+    "level": 2
+  },
+  {
+    "id": "x2-129",
+    "word": "proclaim",
+    "pos": "동사",
+    "meaning": "선언하다",
+    "example": "The king proclaimed a national holiday.",
+    "exampleKo": "왕은 국경일을 선포했다.",
+    "level": 4
+  },
+  {
+    "id": "x2-130",
+    "word": "profession",
+    "pos": "명사",
+    "meaning": "직업",
+    "example": "Teaching is a noble profession.",
+    "exampleKo": "교직은 숭고한 직업이다.",
+    "level": 2
+  },
+  {
+    "id": "x2-131",
+    "word": "proficient",
+    "pos": "형용사",
+    "meaning": "능숙한",
+    "example": "She is proficient in three languages.",
+    "exampleKo": "그녀는 세 개 언어에 능숙하다.",
+    "level": 2
+  },
+  {
+    "id": "x2-132",
+    "word": "prohibit",
+    "pos": "동사",
+    "meaning": "금지하다",
+    "example": "The law prohibits smoking in offices.",
+    "exampleKo": "그 법은 사무실 내 흡연을 금지한다.",
+    "level": 2
+  },
+  {
+    "id": "x2-133",
+    "word": "prone",
+    "pos": "형용사",
+    "meaning": "~하기 쉬운",
+    "example": "He is prone to catching colds.",
+    "exampleKo": "그는 감기에 잘 걸린다.",
+    "level": 2
+  },
+  {
+    "id": "x2-134",
+    "word": "province",
+    "pos": "명사",
+    "meaning": "지방, 주",
+    "example": "She grew up in a small province.",
+    "exampleKo": "그녀는 작은 지방에서 자랐다.",
+    "level": 2
+  },
+  {
+    "id": "x2-135",
+    "word": "provoke",
+    "pos": "동사",
+    "meaning": "자극하다, 유발하다",
+    "example": "The joke provoked an angry reply.",
+    "exampleKo": "그 농담은 화난 답변을 불러왔다.",
+    "level": 2
+  },
+  {
+    "id": "x2-136",
+    "word": "pursue",
+    "pos": "동사",
+    "meaning": "추구하다",
+    "example": "He wants to pursue a career in music.",
+    "exampleKo": "그는 음악 쪽 경력을 추구하고 싶어 한다.",
+    "level": 2
+  },
+  {
+    "id": "x2-137",
+    "word": "rebel",
+    "pos": "동사",
+    "meaning": "반항하다",
+    "example": "Teenagers often rebel against rules.",
+    "exampleKo": "십 대들은 종종 규칙에 반항한다.",
+    "level": 2
+  },
+  {
+    "id": "x2-138",
+    "word": "reckless",
+    "pos": "형용사",
+    "meaning": "무모한",
+    "example": "Reckless driving causes many accidents.",
+    "exampleKo": "무모한 운전은 많은 사고를 일으킨다.",
+    "level": 2
+  },
+  {
+    "id": "x2-139",
+    "word": "reconcile",
+    "pos": "동사",
+    "meaning": "화해시키다, 조화시키다",
+    "example": "They finally reconciled after years apart.",
+    "exampleKo": "그들은 몇 년 떨어져 지낸 끝에 마침내 화해했다.",
+    "level": 4
+  },
+  {
+    "id": "x2-140",
+    "word": "refrain",
+    "pos": "동사",
+    "meaning": "삼가다",
+    "example": "Please refrain from using your phone.",
+    "exampleKo": "휴대폰 사용을 삼가 주세요.",
+    "level": 2
+  },
+  {
+    "id": "x2-141",
+    "word": "relevant",
+    "pos": "형용사",
+    "meaning": "관련된",
+    "example": "Include only relevant details.",
+    "exampleKo": "관련된 세부 사항만 포함하세요.",
+    "level": 2
+  },
+  {
+    "id": "x2-142",
+    "word": "relieve",
+    "pos": "동사",
+    "meaning": "덜어 주다",
+    "example": "This medicine can relieve the pain.",
+    "exampleKo": "이 약은 통증을 덜어 줄 수 있다.",
+    "level": 2
+  },
+  {
+    "id": "x2-143",
+    "word": "reproduce",
+    "pos": "동사",
+    "meaning": "번식하다, 복제하다",
+    "example": "Rabbits reproduce quickly.",
+    "exampleKo": "토끼는 빠르게 번식한다.",
+    "level": 2
+  },
+  {
+    "id": "x2-144",
+    "word": "resent",
+    "pos": "동사",
+    "meaning": "분개하다",
+    "example": "She resented being treated like a child.",
+    "exampleKo": "그녀는 어린애 취급을 받는 것에 분개했다.",
+    "level": 4
+  },
+  {
+    "id": "x2-145",
+    "word": "reserve",
+    "pos": "동사",
+    "meaning": "예약하다, 아껴 두다",
+    "example": "I reserved a table by the window.",
+    "exampleKo": "나는 창가 자리를 예약했다.",
+    "level": 2
+  },
+  {
+    "id": "x2-146",
+    "word": "retain",
+    "pos": "동사",
+    "meaning": "유지하다, 보유하다",
+    "example": "The old house retains its charm.",
+    "exampleKo": "그 오래된 집은 매력을 간직하고 있다.",
+    "level": 2
+  },
+  {
+    "id": "x2-147",
+    "word": "reveal",
+    "pos": "동사",
+    "meaning": "드러내다",
+    "example": "The test results revealed a problem.",
+    "exampleKo": "검사 결과가 문제를 드러냈다.",
+    "level": 2
+  },
+  {
+    "id": "x2-148",
+    "word": "revolt",
+    "pos": "명사",
+    "meaning": "반란",
+    "example": "The soldiers staged a revolt.",
+    "exampleKo": "병사들이 반란을 일으켰다.",
+    "level": 4
+  },
+  {
+    "id": "x2-149",
+    "word": "ridicule",
+    "pos": "동사",
+    "meaning": "조롱하다",
+    "example": "They ridiculed his strange idea.",
+    "exampleKo": "그들은 그의 이상한 생각을 비웃었다.",
+    "level": 4
+  },
+  {
+    "id": "x2-150",
+    "word": "rigid",
+    "pos": "형용사",
+    "meaning": "엄격한, 뻣뻣한",
+    "example": "The school has rigid rules.",
+    "exampleKo": "그 학교에는 엄격한 규칙이 있다.",
+    "level": 2
+  },
+  {
+    "id": "x2-151",
+    "word": "rural",
+    "pos": "형용사",
+    "meaning": "시골의",
+    "example": "He grew up in a rural area.",
+    "exampleKo": "그는 시골 지역에서 자랐다.",
+    "level": 2
+  },
+  {
+    "id": "x2-152",
+    "word": "sacrifice",
+    "pos": "동사",
+    "meaning": "희생하다",
+    "example": "Parents often sacrifice their own needs.",
+    "exampleKo": "부모는 종종 자신의 필요를 희생한다.",
+    "level": 2
+  },
+  {
+    "id": "x2-153",
+    "word": "scatter",
+    "pos": "동사",
+    "meaning": "흩뿌리다",
+    "example": "Seeds were scattered across the field.",
+    "exampleKo": "씨앗이 들판에 흩뿌려졌다.",
+    "level": 2
+  },
+  {
+    "id": "x2-154",
+    "word": "sever",
+    "pos": "동사",
+    "meaning": "끊다, 자르다",
+    "example": "The storm severed the power lines.",
+    "exampleKo": "폭풍이 전선을 끊어 놓았다.",
+    "level": 4
+  },
+  {
+    "id": "x2-155",
+    "word": "sibling",
+    "pos": "명사",
+    "meaning": "형제자매",
+    "example": "I have no siblings.",
+    "exampleKo": "나는 형제자매가 없다.",
+    "level": 2
+  },
+  {
+    "id": "x2-156",
+    "word": "significant",
+    "pos": "형용사",
+    "meaning": "상당한, 의미 있는",
+    "example": "There was a significant rise in prices.",
+    "exampleKo": "가격이 상당히 올랐다.",
+    "level": 2
+  },
+  {
+    "id": "x2-157",
+    "word": "slender",
+    "pos": "형용사",
+    "meaning": "호리호리한",
+    "example": "She has a slender figure.",
+    "exampleKo": "그녀는 호리호리한 체형이다.",
+    "level": 2
+  },
+  {
+    "id": "x2-158",
+    "word": "soar",
+    "pos": "동사",
+    "meaning": "치솟다",
+    "example": "Housing prices continue to soar.",
+    "exampleKo": "집값이 계속 치솟고 있다.",
+    "level": 2
+  },
+  {
+    "id": "x2-159",
+    "word": "sober",
+    "pos": "형용사",
+    "meaning": "술 취하지 않은, 진지한",
+    "example": "He stayed sober all evening.",
+    "exampleKo": "그는 저녁 내내 맨정신이었다.",
+    "level": 4
+  },
+  {
+    "id": "x2-160",
+    "word": "span",
+    "pos": "명사",
+    "meaning": "기간, 폭",
+    "example": "The bridge has a span of two hundred meters.",
+    "exampleKo": "그 다리의 길이는 200미터이다.",
+    "level": 2
+  },
+  {
+    "id": "x2-161",
+    "word": "spare",
+    "pos": "동사",
+    "meaning": "아끼다, 할애하다",
+    "example": "Can you spare a few minutes?",
+    "exampleKo": "몇 분만 시간을 내 주실 수 있나요?",
+    "level": 2
+  },
+  {
+    "id": "x2-162",
+    "word": "split",
+    "pos": "동사",
+    "meaning": "나누다, 갈라지다",
+    "example": "They split the bill equally.",
+    "exampleKo": "그들은 계산서를 똑같이 나눴다.",
+    "level": 2
+  },
+  {
+    "id": "x2-163",
+    "word": "spur",
+    "pos": "동사",
+    "meaning": "자극하다, 박차를 가하다",
+    "example": "The success spurred them to work harder.",
+    "exampleKo": "그 성공은 그들이 더 열심히 일하도록 자극했다.",
+    "level": 4
+  },
+  {
+    "id": "x2-164",
+    "word": "squeeze",
+    "pos": "동사",
+    "meaning": "짜다, 쥐다",
+    "example": "Squeeze a lemon into the water.",
+    "exampleKo": "물에 레몬을 짜 넣으세요.",
+    "level": 2
+  },
+  {
+    "id": "x2-165",
+    "word": "stable",
+    "pos": "형용사",
+    "meaning": "안정된",
+    "example": "The patient is in stable condition.",
+    "exampleKo": "환자는 안정된 상태이다.",
+    "level": 2
+  },
+  {
+    "id": "x2-166",
+    "word": "steep",
+    "pos": "형용사",
+    "meaning": "가파른, 급격한",
+    "example": "The path to the top is steep.",
+    "exampleKo": "정상으로 가는 길은 가파르다.",
+    "level": 2
+  },
+  {
+    "id": "x2-167",
+    "word": "stern",
+    "pos": "형용사",
+    "meaning": "엄한",
+    "example": "The teacher gave him a stern look.",
+    "exampleKo": "선생님은 그에게 엄한 눈빛을 보냈다.",
+    "level": 4
+  },
+  {
+    "id": "x2-168",
+    "word": "strive",
+    "pos": "동사",
+    "meaning": "노력하다",
+    "example": "We strive to improve our service.",
+    "exampleKo": "우리는 서비스를 개선하려고 노력한다.",
+    "level": 2
+  },
+  {
+    "id": "x2-169",
+    "word": "submit",
+    "pos": "동사",
+    "meaning": "제출하다",
+    "example": "Submit your application by Friday.",
+    "exampleKo": "금요일까지 지원서를 제출하세요.",
+    "level": 2
+  },
+  {
+    "id": "x2-170",
+    "word": "subordinate",
+    "pos": "명사",
+    "meaning": "부하",
+    "example": "A good boss listens to his subordinates.",
+    "exampleKo": "좋은 상사는 부하들의 말을 듣는다.",
+    "level": 4
+  },
+  {
+    "id": "x2-171",
+    "word": "substitute",
+    "pos": "동사",
+    "meaning": "대체하다",
+    "example": "You can substitute honey for sugar.",
+    "exampleKo": "설탕 대신 꿀을 쓸 수 있다.",
+    "level": 2
+  },
+  {
+    "id": "x2-172",
+    "word": "suppress",
+    "pos": "동사",
+    "meaning": "억누르다",
+    "example": "She tried to suppress her laughter.",
+    "exampleKo": "그녀는 웃음을 참으려고 했다.",
+    "level": 2
+  },
+  {
+    "id": "x2-173",
+    "word": "surrender",
+    "pos": "동사",
+    "meaning": "항복하다",
+    "example": "The army was forced to surrender.",
+    "exampleKo": "군대는 항복할 수밖에 없었다.",
+    "level": 2
+  },
+  {
+    "id": "x2-174",
+    "word": "suspend",
+    "pos": "동사",
+    "meaning": "중단하다, 매달다",
+    "example": "The company suspended production.",
+    "exampleKo": "그 회사는 생산을 중단했다.",
+    "level": 2
+  },
+  {
+    "id": "x2-175",
+    "word": "sympathy",
+    "pos": "명사",
+    "meaning": "동정",
+    "example": "She felt deep sympathy for the victims.",
+    "exampleKo": "그녀는 피해자들에게 깊은 동정을 느꼈다.",
+    "level": 2
+  },
+  {
+    "id": "x2-176",
+    "word": "tempt",
+    "pos": "동사",
+    "meaning": "유혹하다",
+    "example": "The smell of fresh bread tempted him.",
+    "exampleKo": "갓 구운 빵 냄새가 그를 유혹했다.",
+    "level": 2
+  },
+  {
+    "id": "x2-177",
+    "word": "thrive",
+    "pos": "동사",
+    "meaning": "번성하다",
+    "example": "Small shops thrive in this neighborhood.",
+    "exampleKo": "이 동네에서는 작은 가게들이 잘된다.",
+    "level": 2
+  },
+  {
+    "id": "x2-178",
+    "word": "trait",
+    "pos": "명사",
+    "meaning": "특성",
+    "example": "Kindness is her best trait.",
+    "exampleKo": "친절함이 그녀의 가장 좋은 특성이다.",
+    "level": 2
+  },
+  {
+    "id": "x2-179",
+    "word": "tremendous",
+    "pos": "형용사",
+    "meaning": "엄청난",
+    "example": "The show was a tremendous success.",
+    "exampleKo": "그 쇼는 엄청난 성공이었다.",
+    "level": 2
+  },
+  {
+    "id": "x2-180",
+    "word": "undergo",
+    "pos": "동사",
+    "meaning": "겪다",
+    "example": "He will undergo surgery next week.",
+    "exampleKo": "그는 다음 주에 수술을 받을 것이다.",
+    "level": 2
+  },
+  {
+    "id": "x2-181",
+    "word": "undermine",
+    "pos": "동사",
+    "meaning": "약화시키다",
+    "example": "Rumors undermined her confidence.",
+    "exampleKo": "소문이 그녀의 자신감을 약화시켰다.",
+    "level": 2
+  },
+  {
+    "id": "x2-182",
+    "word": "unveil",
+    "pos": "동사",
+    "meaning": "공개하다",
+    "example": "The company will unveil its new car.",
+    "exampleKo": "그 회사는 신형 차를 공개할 것이다.",
+    "level": 2
+  },
+  {
+    "id": "x2-183",
+    "word": "urge",
+    "pos": "동사",
+    "meaning": "촉구하다",
+    "example": "Doctors urge people to get vaccinated.",
+    "exampleKo": "의사들은 사람들에게 백신 접종을 촉구한다.",
+    "level": 2
+  },
+  {
+    "id": "x2-184",
+    "word": "utilize",
+    "pos": "동사",
+    "meaning": "활용하다",
+    "example": "Teachers utilize videos in class.",
+    "exampleKo": "교사들은 수업에서 영상을 활용한다.",
+    "level": 2
+  },
+  {
+    "id": "x2-185",
+    "word": "valid",
+    "pos": "형용사",
+    "meaning": "유효한",
+    "example": "Your ticket is valid for one month.",
+    "exampleKo": "표는 한 달간 유효하다.",
+    "level": 2
+  },
+  {
+    "id": "x2-186",
+    "word": "verify",
+    "pos": "동사",
+    "meaning": "확인하다",
+    "example": "Please verify your email address.",
+    "exampleKo": "이메일 주소를 확인해 주세요.",
+    "level": 2
+  },
+  {
+    "id": "x2-187",
+    "word": "vessel",
+    "pos": "명사",
+    "meaning": "선박, 그릇",
+    "example": "A large vessel entered the harbor.",
+    "exampleKo": "큰 선박이 항구로 들어왔다.",
+    "level": 2
+  },
+  {
+    "id": "x2-188",
+    "word": "viable",
+    "pos": "형용사",
+    "meaning": "실행 가능한",
+    "example": "It is not a viable solution.",
+    "exampleKo": "그것은 실행 가능한 해결책이 아니다.",
+    "level": 2
+  },
+  {
+    "id": "x2-189",
+    "word": "vow",
+    "pos": "동사",
+    "meaning": "맹세하다",
+    "example": "He vowed to never lie again.",
+    "exampleKo": "그는 다시는 거짓말하지 않겠다고 맹세했다.",
+    "level": 4
+  },
+  {
+    "id": "x2-190",
+    "word": "wholesome",
+    "pos": "형용사",
+    "meaning": "건전한, 건강에 좋은",
+    "example": "She cooks wholesome meals for her kids.",
+    "exampleKo": "그녀는 아이들에게 건강에 좋은 식사를 해 준다.",
+    "level": 2
+  },
+  {
+    "id": "x2-191",
+    "word": "yield",
+    "pos": "동사",
+    "meaning": "산출하다, 양보하다",
+    "example": "The farm yields tons of rice every year.",
+    "exampleKo": "그 농장은 해마다 쌀을 몇 톤씩 생산한다.",
+    "level": 2
+  }
+]

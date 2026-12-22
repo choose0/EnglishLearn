@@ -58,7 +58,7 @@ button:disabled { opacity: .4; cursor: default; }
 .spk { width: 44px; height: 44px; border-radius: 50%; background: var(--fill); color: var(--text); display: grid; place-items: center; flex: none; }
 
 /* 스플래시 · 환영 */
-.splash { align-items: center; justify-content: center; gap: 14px; }
+.splash { align-items: center; justify-content: flex-start; gap: 14px; padding-top: 32vh; }
 .splash h1 { font-size: 22px; font-weight: 700; letter-spacing: -.02em; }
 .welcome { padding-top: 64px; gap: 14px; }
 .welcome h1 { font-size: 28px; font-weight: 700; line-height: 1.35; letter-spacing: -.03em; margin-top: 10px; }

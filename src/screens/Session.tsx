@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useMemo, useState } from 'react'
 import { allWords, wordById } from '../data/words'
 import { buildQueue } from '../lib/queue'
 import { isCorrect, makeQuiz, type Quiz } from '../lib/quiz'
@@ -54,13 +54,6 @@ export default function Session({ state, update, today, onExit, pickKind = rando
     setPicked('')
     setI(i + 1)
   }
-  // 정답이면 잠깐 보여주고 자동으로 다음 문제로
-  useEffect(() => {
-    if (result !== true) return
-    const t = setTimeout(next, 900)
-    return () => clearTimeout(t)
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [result, i])
 
   if (!item || !word || !quiz) {
     const pct = stat.n ? Math.round((stat.ok / stat.n) * 100) : 0
