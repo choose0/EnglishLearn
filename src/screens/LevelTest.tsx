@@ -25,8 +25,8 @@ export default function LevelTest({ onDone }: { onDone: (level: Level | null) =>
     return (
       <main>
         <p className="muted">레벨 테스트 결과</p>
-        <section className="card"><h2 className="prompt">추천 단계는 {rec}단계예요</h2></section>
-        <div className="foot"><button className="primary" onClick={() => onDone(rec)}>이 단계로 시작</button></div>
+        <h2 className="lead">추천 단계는 {rec}단계예요</h2>
+        <div className="foot"><button className="primary" onClick={() => onDone(rec)}>이 단계로 시작하기</button></div>
       </main>
     )
   }
@@ -38,7 +38,7 @@ export default function LevelTest({ onDone }: { onDone: (level: Level | null) =>
         <progress value={i} max={quizzes.length} />
         <span className="muted">{i + 1} / {quizzes.length}</span>
       </div>
-      <section className="card">
+      <section className="q">
         <h2 className="word">{quiz.prompt}</h2>
         <div className="options">
           {quiz.options.map((o) => (

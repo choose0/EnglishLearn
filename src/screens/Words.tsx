@@ -44,7 +44,7 @@ export default function Words({ state }: { state: AppState }) {
         {list.map((w) => (
           <button key={w.id} className="item word-row" onClick={() => setOpen(w)}>
             <span className="wr"><b>{w.word}</b><small>{w.meaning}</small></span>
-            <span className={`badge b-${statusOf(state, w.id) === '외움' ? 'ok' : statusOf(state, w.id) === '학습중' ? 'ing' : 'new'}`}>{statusOf(state, w.id)}</span>
+            <span className={`st b-${statusOf(state, w.id) === '외움' ? 'ok' : statusOf(state, w.id) === '학습중' ? 'ing' : 'new'}`}>{statusOf(state, w.id)}</span>
           </button>
         ))}
         {list.length === 0 && <p className="empty">조건에 맞는 단어가 없어요</p>}

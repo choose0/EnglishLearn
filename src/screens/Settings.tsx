@@ -54,7 +54,7 @@ export default function Settings({ state, update, onLevelTest }: Props) {
       <h2 className="title">설정</h2>
       <p className="gh">학습</p>
       <div className="group">
-        <div className="item col">
+        <div className="item col set">
           <span>단계</span>
           <div className="seg">
             {([1, 2, 3, 4] as Level[]).map((l) => (
@@ -62,13 +62,13 @@ export default function Settings({ state, update, onLevelTest }: Props) {
             ))}
           </div>
         </div>
-        <div className="item"><span>하루 새 단어</span><Stepper label="하루 새 단어" value={st.newPerDay} min={1} max={50} step={1} onChange={(v) => set({ newPerDay: v })} /></div>
-        <div className="item"><span>하루 복습 상한</span><Stepper label="하루 복습 상한" value={st.reviewCap} min={10} max={200} step={10} onChange={(v) => set({ reviewCap: v })} /></div>
+        <div className="item set"><span>하루 새 단어</span><Stepper label="하루 새 단어" value={st.newPerDay} min={1} max={50} step={1} onChange={(v) => set({ newPerDay: v })} /></div>
+        <div className="item set"><span>하루 복습 상한</span><Stepper label="하루 복습 상한" value={st.reviewCap} min={10} max={200} step={10} onChange={(v) => set({ reviewCap: v })} /></div>
         <button className="item link" onClick={onLevelTest}>레벨 테스트 다시 보기<i className="ic ic-chev" /></button>
       </div>
       <p className="gh">알림</p>
       <div className="group">
-        <label className="item">알림 시간<input type="time" value={st.reminderTime} onChange={(e) => set({ reminderTime: e.target.value })} /></label>
+        <label className="item set">알림 시간<input type="time" value={st.reminderTime} onChange={(e) => set({ reminderTime: e.target.value })} /></label>
         <button className="item link" onClick={remind}>알림 켜기<i className="ic ic-chev" /></button>
       </div>
       <p className="gh">데이터</p>

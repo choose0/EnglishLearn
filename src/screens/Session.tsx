@@ -65,14 +65,13 @@ export default function Session({ state, update, today, onExit, pickKind = rando
       <main>
         <h2 className="title">{items.length ? '오늘 학습 끝!' : '오늘 할 것이 없어요'}</h2>
         {stat.n > 0 && (
-          <section className="card result">
-            <div className="big">{pct}<small>%</small></div>
-            <p className="meaning">{pct >= 90 ? '완벽해요' : pct >= 70 ? '잘했어요' : '복습하면 더 좋아져요'}</p>
-            <p className="muted">첫 시도 {stat.n}문제 중 {stat.ok}개 정답 · {state.streak.count}일 연속 학습</p>
+          <section className="result">
+            <div className="big">{pct}%</div>
+            <p className="muted">첫 시도 {stat.n}문제 중 {stat.ok}개 정답</p>
             {stat.wrong.length > 0 && (
               <>
-                <p className="pos">틀린 단어</p>
-                {stat.wrong.map((id) => <p key={id}><b>{wordById(id)?.word}</b> {wordById(id)?.meaning}</p>)}
+                <p className="gh">틀린 단어</p>
+                {stat.wrong.map((id) => <p key={id} className="wrow"><b>{wordById(id)?.word}</b><span>{wordById(id)?.meaning}</span></p>)}
               </>
             )}
           </section>
@@ -115,8 +114,8 @@ export default function Session({ state, update, today, onExit, pickKind = rando
         <progress value={i} max={items.length} />
         <span className="muted">{i + 1} / {items.length}</span>
       </div>
-      <section className="card q">
-        <span className="tag">{item.retry ? '다시 도전' : KIND_LABEL[quiz.kind]}</span>
+      <section className="q">
+        <p className="muted">{item.retry ? '다시 도전' : KIND_LABEL[quiz.kind]}</p>
         {quiz.kind === 'choice' ? (
           <h2 className="hw" onClick={() => speak(word.word)}>{quiz.prompt}</h2>
         ) : (
@@ -142,12 +141,12 @@ export default function Session({ state, update, today, onExit, pickKind = rando
       </section>
       {result !== null && (
         <div className={`fb ${result ? 'ok' : 'bad'}`} role="status">
-          <h3>{result ? '정답!' : '아쉬워요'}</h3>
+          <h3>{result ? '정답' : '오답'}</h3>
           {result ? (
-            <p><b>{word.word}</b> · {word.meaning}</p>
+            <p><b>{word.word}</b> = {word.meaning}</p>
           ) : (
             <>
-              <p>정답: <b>{quiz.answer}</b> · {word.meaning}</p>
+              <p><b>{word.word}</b> = {word.meaning}</p>
               <p className="ex">{word.example}</p>
               <p className="exko">{word.exampleKo}</p>
             </>
@@ -163,8 +162,8 @@ function Intro({ word, onStart, onExit }: { word: Word; onStart: () => void; onE
   useEffect(() => { speak(word.word) }, [word.word])
   return (
     <main className="session">
-      <div className="top"><button className="x" onClick={onExit} aria-label="학습 종료">×</button><span className="tag">새 단어</span></div>
-      <section className="card q">
+      <div className="top"><button className="x" onClick={onExit} aria-label="학습 종료">×</button><span className="muted">새 단어</span></div>
+      <section className="q">
         <div className="wordline"><h2 className="hw">{word.word}</h2><button className="spk" onClick={() => speak(word.word)} aria-label="발음 듣기" /></div>
         <p className="pos">{word.pos}</p>
         <p className="meaning">{word.meaning}</p>
