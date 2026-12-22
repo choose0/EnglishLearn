@@ -16,6 +16,7 @@ type Props = {
   pickKind?: () => Quiz['kind']
 }
 
+const KIND_LABEL = { choice: '뜻 고르기', spell: '스펠링', cloze: '빈칸 채우기' }
 const KINDS: Quiz['kind'][] = ['choice', 'spell', 'cloze']
 const randomKind = () => KINDS[Math.floor(Math.random() * KINDS.length)]
 
@@ -86,6 +87,7 @@ export default function Session({ state, update, today, onExit, pickKind = rando
     const ok = isCorrect(quiz, value)
     setResult(ok)
     if (!ok) speak(word.word)
+    navigator.vibrate?.(ok ? 15 : [40, 40, 40])
     if (item.retry) { if (!ok) setItems((a) => [...a, { id: item.id, isNew: false, retry: true }]); return }
     setStat((t) => ({ n: t.n + 1, ok: t.ok + (ok ? 1 : 0), wrong: ok ? t.wrong : [...t.wrong, word.id] }))
     if (!ok) setItems((a) => [...a, { id: item.id, isNew: false, retry: true }])
@@ -104,18 +106,19 @@ export default function Session({ state, update, today, onExit, pickKind = rando
     })
   }
 
-  if (item.isNew && intro) return <Intro word={word} onStart={() => setIntro(false)} />
+  if (item.isNew && intro) return <Intro word={word} onStart={() => setIntro(false)} onExit={onExit} />
 
   return (
-    <main>
+    <main className="session">
       <div className="top">
         <button className="x" onClick={onExit} aria-label="학습 종료">×</button>
         <progress value={i} max={items.length} />
         <span className="muted">{i + 1} / {items.length}</span>
       </div>
-      <section className="card">
+      <section className="card q">
+        <span className="tag">{item.retry ? '다시 도전' : KIND_LABEL[quiz.kind]}</span>
         {quiz.kind === 'choice' ? (
-          <h2 className="word" onClick={() => speak(word.word)}>{quiz.prompt}</h2>
+          <h2 className="hw" onClick={() => speak(word.word)}>{quiz.prompt}</h2>
         ) : (
           <h2 className={quiz.kind === 'cloze' ? 'cloze' : 'prompt'} onClick={() => result !== null && speak(word.word)}>{quiz.prompt}</h2>
         )}
@@ -132,35 +135,41 @@ export default function Session({ state, update, today, onExit, pickKind = rando
           </div>
         ) : (
           <form className="answer" onSubmit={(e) => { e.preventDefault(); submit(input) }}>
-            <input value={input} onChange={(e) => setInput(e.target.value)} disabled={result !== null} autoFocus autoCapitalize="none" autoCorrect="off" spellCheck={false} />
-            <button type="submit" className="primary" disabled={result !== null}>확인</button>
+            <input value={input} onChange={(e) => setInput(e.target.value)} disabled={result !== null} autoFocus autoCapitalize="none" autoCorrect="off" spellCheck={false} placeholder="영어로 입력" />
+            <button type="submit" className="primary" disabled={result !== null || !input.trim()}>확인</button>
           </form>
         )}
-        {result !== null && <p className={result ? 'fb ok' : 'fb bad'}>{result ? '정답!' : `오답 — 정답: ${quiz.answer}`}</p>}
-        {result === false && (
-          <div className="why">
-            <p><b>{word.word}</b> · {word.meaning}</p>
-            <p className="ex">{word.example}</p>
-            <p className="exko">{word.exampleKo}</p>
-          </div>
-        )}
       </section>
-      <div className="foot">{result !== null && <button className="primary" onClick={next}>다음</button>}</div>
+      {result !== null && (
+        <div className={`fb ${result ? 'ok' : 'bad'}`} role="status">
+          <h3>{result ? '정답!' : '아쉬워요'}</h3>
+          {result ? (
+            <p><b>{word.word}</b> · {word.meaning}</p>
+          ) : (
+            <>
+              <p>정답: <b>{quiz.answer}</b> · {word.meaning}</p>
+              <p className="ex">{word.example}</p>
+              <p className="exko">{word.exampleKo}</p>
+            </>
+          )}
+          <button className="primary" onClick={next}>다음</button>
+        </div>
+      )}
     </main>
   )
 }
 
-function Intro({ word, onStart }: { word: Word; onStart: () => void }) {
+function Intro({ word, onStart, onExit }: { word: Word; onStart: () => void; onExit: () => void }) {
+  useEffect(() => { speak(word.word) }, [word.word])
   return (
-    <main>
-      <p className="muted">새 단어</p>
-      <section className="card">
-        <h2 className="word" onClick={() => speak(word.word)}>{word.word}</h2>
+    <main className="session">
+      <div className="top"><button className="x" onClick={onExit} aria-label="학습 종료">×</button><span className="tag">새 단어</span></div>
+      <section className="card q">
+        <div className="wordline"><h2 className="hw">{word.word}</h2><button className="spk" onClick={() => speak(word.word)} aria-label="발음 듣기" /></div>
         <p className="pos">{word.pos}</p>
         <p className="meaning">{word.meaning}</p>
         <p className="ex">{word.example}</p>
         <p className="exko">{word.exampleKo}</p>
-        <p className="muted">단어를 누르면 발음이 나와요</p>
       </section>
       <div className="foot"><button className="primary" onClick={onStart}>퀴즈 시작</button></div>
     </main>

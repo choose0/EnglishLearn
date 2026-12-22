@@ -24,7 +24,7 @@ export default defineConfig({
           { src: 'pwa-maskable-512x512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
         ],
       },
-      injectManifest: { globPatterns: ['**/*.{js,css,html,png,svg,ico,json,webmanifest}'] },
+      injectManifest: { globPatterns: ['**/*.{js,css,html,png,svg,ico,json,webmanifest,woff2}'] },
     }),
   ],
   test: { environment: 'node' },

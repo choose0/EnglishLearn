@@ -1,4 +1,4 @@
-const TABS = [['home', '홈'], ['study', '학습'], ['settings', '설정']] as const
+const TABS = [['home', '홈'], ['words', '단어장'], ['settings', '설정']] as const
 export type Tab = (typeof TABS)[number][0]
 
 export default function Tabs({ active, onGo }: { active: Tab; onGo: (t: Tab) => void }) {
