@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import type { Level } from '../data/types'
+import { enableReminder } from '../lib/notify'
 import { exportBackup, parseBackup, type AppState } from '../lib/store'
 
 type Props = { state: AppState; update: (fn: (s: AppState) => AppState) => void; onBack: () => void; onLevelTest: () => void }
@@ -51,6 +52,7 @@ export default function Settings({ state, update, onBack, onLevelTest }: Props) 
       <label>하루 복습 상한 <input inputMode="numeric" value={reviewCap} onChange={(e) => setNum('reviewCap', e.target.value)} /></label>
       {!validCount(reviewCap) && <p role="alert">1~200 사이 숫자를 입력하세요</p>}
       <label>알림 시간 <input type="time" value={st.reminderTime} onChange={(e) => update((s) => ({ ...s, settings: { ...s.settings, reminderTime: e.target.value } }))} /></label>
+      <button onClick={async () => setMsg({ granted: '알림이 켜졌어요 (기기에 따라 시각이 다소 늦을 수 있음)', denied: '알림 권한이 거부되었어요', unsupported: '이 기기/브라우저는 백그라운드 알림을 지원하지 않아요' }[await enableReminder(st.reminderTime)])}>알림 켜기</button>
       <button onClick={download}>백업 내보내기</button>
       <label>백업 가져오기 <input type="file" accept="application/json" onChange={(e) => upload(e.target.files?.[0])} /></label>
       {msg && <p role="status">{msg}</p>}
