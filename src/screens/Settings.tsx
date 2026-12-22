@@ -1,11 +1,11 @@
 import { useEffect, useState } from 'react'
 import type { Level } from '../data/types'
+import { LEVELS, LEVEL_COUNT } from '../data/levels'
 import { enableReminder } from '../lib/notify'
 import { exportBackup, parseBackup, type AppState } from '../lib/store'
 
 type Props = { state: AppState; update: (fn: (s: AppState) => AppState) => void; onLevelTest: () => void }
 
-const LV = ['', '중학 기초', '고교', '토익', '교양·원서']
 
 function Stepper({ value, min, max, step, onChange, label }: { value: number; min: number; max: number; step: number; onChange: (v: number) => void; label: string }) {
   return (
@@ -55,12 +55,13 @@ export default function Settings({ state, update, onLevelTest }: Props) {
       <p className="gh">학습</p>
       <div className="group">
         <div className="item col set">
-          <span>단계</span>
+          <span>단계 (총 {LEVEL_COUNT}단계)</span>
           <div className="seg">
             {([1, 2, 3, 4] as Level[]).map((l) => (
-              <button key={l} className={l === st.level ? 'on' : ''} onClick={() => set({ level: l })}>{LV[l]}</button>
+              <button key={l} className={l === st.level ? 'on' : ''} onClick={() => set({ level: l })}>{LEVELS[l].name}</button>
             ))}
           </div>
+          <p className="muted">{st.level}단계: {LEVELS[st.level].desc}</p>
         </div>
         <div className="item set"><span>하루 새 단어</span><Stepper label="하루 새 단어" value={st.newPerDay} min={1} max={50} step={1} onChange={(v) => set({ newPerDay: v })} /></div>
         <div className="item set"><span>하루 복습 상한</span><Stepper label="하루 복습 상한" value={st.reviewCap} min={10} max={200} step={10} onChange={(v) => set({ reviewCap: v })} /></div>

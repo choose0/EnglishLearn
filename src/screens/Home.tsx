@@ -1,11 +1,10 @@
 import Logo from '../components/Logo'
+import { LEVELS, LEVEL_COUNT } from '../data/levels'
 import { allWords } from '../data/words'
 import { buildQueue } from '../lib/queue'
 import { addDays } from '../lib/srs'
 import type { AppState } from '../lib/store'
-import { speak } from '../lib/tts'
 
-const LEVELS = ['', '중학 기초', '고교', '토익', '교양·원서']
 
 type Props = { state: AppState; today: string; onStart: () => void }
 
@@ -22,8 +21,6 @@ export default function Home({ state, today, onStart }: Props) {
   const words = allWords.filter((w) => w.level === lv)
   const seen = words.filter((w) => state.cards[w.id]).length
   const mastered = words.filter((w) => (state.cards[w.id]?.stage ?? 0) >= 4).length
-  // 오늘의 단어: 날짜로 고정 선택
-  const wod = words[[...today].reduce((a, c) => a + c.charCodeAt(0), 0) % words.length]
   const todo = [q.review.length && `복습 ${q.review.length}개`, q.fresh.length && `새 단어 ${q.fresh.length}개`].filter(Boolean).join(', ')
   return (
     <main>
@@ -37,16 +34,9 @@ export default function Home({ state, today, onStart }: Props) {
         <p className="muted sub">{done} / {total} 완료</p>
       </div>
       <button className="primary" onClick={onStart} disabled={left === 0}>{done > 0 ? '이어서 학습' : '학습 시작'}</button>
-      {wod && (
-        <div className="group">
-          <div className="item">
-            <span className="wr"><small>오늘의 단어</small><b className="wod">{wod.word}</b><small>{wod.meaning}</small></span>
-            <button className="spk" onClick={() => speak(wod.word)} aria-label="발음 듣기" />
-          </div>
-        </div>
-      )}
       <div className="group">
-        <div className="item kv"><span>현재 단계</span><b>{lv}단계 {LEVELS[lv]}</b></div>
+        <div className="item kv"><span>현재 단계 (총 {LEVEL_COUNT}단계)</span><b>{lv}단계 {LEVELS[lv].name}</b></div>
+        <p className="item muted">{LEVELS[lv].desc}</p>
         <div className="item kv"><span>학습한 단어</span><b>{seen} / {words.length}</b></div>
         <div className="item kv"><span>외운 단어</span><b>{mastered}</b></div>
       </div>
